@@ -1,0 +1,2793 @@
+{
+  "schema_version": 1,
+  "source_id": "twitter_security_list",
+  "collect_date": "2026-12-07",
+  "collect_window": {
+    "start": "2026-12-05T20:33:44.868099+00:00",
+    "end": "2026-12-07T02:33:44.868099+00:00",
+    "hours": 30
+  },
+  "producer": {
+    "name": "soundwave",
+    "version": "1.0.0",
+    "run_id": "47736394335",
+    "commit": "89d4a21"
+  },
+  "stats": {
+    "total": 93,
+    "by_list": {
+      "sec_list": 93
+    },
+    "failed_lists": []
+  },
+  "items": [
+    {
+      "external_id": "2129762906376155309",
+      "url": "https://x.com/0xTriboulet/status/2129762906376155309",
+      "content": "RT @snehalantani: LoLLM: it’s one thing to get hacked by AI, but imagine getting the bill for the attacker’s LLM usage 30 days later! That’s what happens when attackers can steal your OpenAI or Anthropic auth tokens\n\nHere’s a real NodeZero attack path executed against a customer’s environment... It starts with an unauthenticated remote code execution against a common web stack and ends, four minutes later, with a proven compromise of an OpenAI account via a stolen API key\n\nWith that stolen API key the attacker can shift to using your LLM account. Anthropic, OpenAi, Google, Amazon and others typically have a shared responsibility model where it doesn’t matter if the tokens were “stolen”, you’re paying the bill. Often organizations won’t realize LLM abuse until their next, it’s like having a stolen credit card with no fraud alert configured \n\nHere’s a detailed walk through of the attack: \n\n1. Initial foothold via React2Shell (CVE-2025-55182)\n\n2. Persistence and control via NodeZero RAT \n\nFrom the newly compromised host the operation loads a RAT (which means the EDR was misconfigured or missing). The RAT gives reliable, interactive access so the rest of the chain can run without depending on the original RCE channel remaining open\n\n3. NodeZero pilfers resources on the host including ENV variables. In this case NodeZero pilfers the OpenAI auth token from the env \n\n4. NodeZero proves the OpenAi auth token is valid and usable, which means the attacker can shift to using your open AI attack to progress their attack\n\nThe entire attack only took a few minutes to execute, with no humans in or on the loop, and no prior knowledge of the environment \n\nSo what should defenders do? \n\nThis chain turns a routine web RCE into a direct financial exposure. Blue teams should treat AI API keys with the same rigor as cloud root or service-account credentials\n\nSpecifically for this attack path, defenders should: \n\n- Revoke the OpenAI (or Anthropic) key immediately in the provider console and issue a new one\n\n- Review usage logs for the key for the window of exposure; look for volume spikes, unusual models, or geographic/user-agent anomalies\n\n- Check the compromised host for the RAT or other persistence, then reimage or fully remediate it\n\n- Rotate any other credentials that lived in the same environment or process context\n\nOur forthcoming Blue Team agents will be able to take this attack path as input, where a planning agent will break out remediation tasks like the ones listed above, and methodically start executing those steps in order to  reduce the blast radius",
+      "author": "0xTriboulet",
+      "author_name": "Steve S.",
+      "published_at": "2026-12-07T02:20:20+00:00",
+      "collected_at": "2026-12-07T02:33:46.966321+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY5WwCnakAA8WVt.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 2,
+        "reply_count": 0,
+        "view_count": 18
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129761874438742421",
+      "url": "https://x.com/0xTriboulet/status/2129761874438742421",
+      "content": "RT @OpenSecTraining: C++ binaries are full of vtables, inheritance &amp; template mysteries. Learn to untangle them in IDA with static &amp; dynamic analysis. Level up your RE game! \"Reverse Engineering 3011: Reversing C++ Binaries\" by Gal Zaban @0xgalz https://t.co/GhQJ3tMrCY",
+      "author": "0xTriboulet",
+      "author_name": "Steve S.",
+      "published_at": "2026-12-07T02:16:14+00:00",
+      "collected_at": "2026-12-07T02:33:46.966994+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 8,
+        "reply_count": 0,
+        "view_count": 14
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129760893302960411",
+      "url": "https://x.com/nas_bench/status/2129760893302960411",
+      "content": "RT @SecurityYamato: Juntei v1.2.0 released! You can now carve evtx from anything and perform YARA scans. New parsers for defender history, windows search, powershell history, recycle bin and RDP cache. Thanks to tuttimann for the contribution! https://t.co/5rjZunr5Dt",
+      "author": "nas_bench",
+      "author_name": "Nasreddine Bencherchali",
+      "published_at": "2026-12-07T02:12:20+00:00",
+      "collected_at": "2026-12-07T02:33:46.967582+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 8,
+        "reply_count": 0,
+        "view_count": 53
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129757901707157901",
+      "url": "https://x.com/0xocdsec/status/2129757901707157901",
+      "content": "RT @nst021: It seems there’s an audience for nerdy XNU panic write-ups 🤓\n\nHere’s another one: A Panic in Apple XNU SME Handling 💥\n\nhttps://t.co/GJymm3FMov https://t.co/NXQ5rDeNg2",
+      "author": "0xocdsec",
+      "author_name": "︎",
+      "published_at": "2026-12-07T02:00:27+00:00",
+      "collected_at": "2026-12-07T02:33:46.968141+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY5GbnDW0AAbKUF.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 2,
+        "reply_count": 0,
+        "view_count": 9
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129757561960223163",
+      "url": "https://x.com/0xocdsec/status/2129757561960223163",
+      "content": "RT @IntCyberDigest: ‼️ A researcher has published a new Linux kernel exploit they say gets root on the host from inside a container.\n\nThe BPF verifier, the kernel's check on loaded programs, took a live kernel pointer for a plain number.\n\nIt needs BPF privileges. https://t.co/lyty5nYVFM",
+      "author": "0xocdsec",
+      "author_name": "︎",
+      "published_at": "2026-12-07T01:59:06+00:00",
+      "collected_at": "2026-12-07T02:33:46.968631+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY0iu4yXgAAnbup.jpg",
+          "https://pbs.twimg.com/media/HY0ixYsXIAAztCt.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 31,
+        "reply_count": 0,
+        "view_count": 9
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129754848254099658",
+      "url": "https://x.com/0xocdsec/status/2129754848254099658",
+      "content": "RT @everettjf: iOS 27 running in a window on a regular Windows PC 🪟📱\n\nvphone-windows 0.1.0 is out. Open source, x86-64, no Mac needed. Safari, Settings and Weather work, with GPU rendering through Vulkan.\n\nIt's slow (full emulation), but it boots and it's real iOS.\n\nDownload + source 👇\n\nhttps://t.co/jYlrUO1nCt",
+      "author": "0xocdsec",
+      "author_name": "︎",
+      "published_at": "2026-12-07T01:48:19+00:00",
+      "collected_at": "2026-12-07T02:33:46.969162+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": [
+          "https://video.twimg.com/amplify_video/2129426115613847552/vid/avc1/1080x1920/GJRxyfsOvXma6hAe.mp4?tag=29"
+        ]
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 861,
+        "reply_count": 0,
+        "view_count": 13
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129754475921301564",
+      "url": "https://x.com/0xocdsec/status/2129754475921301564",
+      "content": "RT @0xrootRE: What if you could turn an ESP32-S3 into a fully functional eSIM?\n\nCheck out esp32-euicc — an impressive open-source project that implements a consumer eUICC on ESP32-S3, based on the GSMA SGP.22 specification.\n\nIt supports:\nRemote SIM Provisioning (RSP)\neSIM profile download, enable, disable and deletion\nUSIM / ISIM functionality\nUSB CCID and Bluetooth LE management\nSIM Toolkit and multiple profile management\n\nEssentially, a tiny ESP32-S3 becomes a programmable eSIM platform.\n\nA fascinating project for anyone interested in cellular networks, SIM technology, eUICC research and embedded systems.\n\nGitHub: https://t.co/N4ADythy3m\n\nBy @yangyuc \n#eSIM #ESP32 #EmbeddedSystems #Telecom #OpenSource",
+      "author": "0xocdsec",
+      "author_name": "︎",
+      "published_at": "2026-12-07T01:46:50+00:00",
+      "collected_at": "2026-12-07T02:33:46.969686+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY25fQVakAE2Qan.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 77,
+        "reply_count": 0,
+        "view_count": 10
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129749502517264870",
+      "url": "https://x.com/kernullist/status/2129749502517264870",
+      "content": "RT @msuiche: In 2017 I reverse engineered WannaCry. It ran on EternalBlue, an NSA exploit leaked by TheShadowBrokers that took down hospitals worldwide. So when agencies asks AI labs to stop hunting for crypto weaknesses, I know how this ends.\n\n@RepThomasMassie is right. Yesterday I wrote that when exploits run out, the backdoor fight moves back into the standards. Today it moved into the labs.\n\nThe people actually in the know likely won't say anything. The rest of us are left to speculate, so here's my read: this is the flip side of \"going dark.\" If AI can find the weaknesses, agencies lose their access, so they want to control who gets to look. We already fought this in the 90s, in the first Crypto War.\n\nIt didn't work then and it won't work now, for two reasons.\n\nFirst, there's no backdoor or weakness only the good guys can use. If it exists, adversaries and other nation states will find it and weaponize it. EternalBlue became WannaCry. Someone re-keyed the Dual_EC backdoor in Juniper firewalls. Salt Typhoon walked through the wiretap systems. Pausing US research just means adversaries' models find them first, while their labs keep going with no restrictions.\n\nSecond, the genie is out of the bottle. PGP's code was printed as a book because you can't ban a book. Open-weight models are the book now. As @csoghoian told Reuters: \"There is no way to maintain a monopoly over math.\"\n\nThe first Crypto War was about whether civilians could have strong encryption without the government keeping a way in.\n\nThis one is about whether we can have intelligent models without the government deciding what they're allowed to think about. It's what my research and talks keep coming back to: securing access to unbounded intelligence. Nerfing what models can think about is a way to control what people can ask, therefore what they are allowed to think about.\n\nWhen the model is how you reason, a refusal is a thought you're not allowed to finish. Orwell had the Thought Police. Open models you can run, inspect and steer are becoming a basic cognitive liberty, one worth standing up for, for our generation and the next. We're going to live alongside machines. We can't be left dumber than the machines around us.\n\nIn the 90s it was make math legal. In 2026 it's legalize matmul.",
+      "author": "kernullist",
+      "author_name": "kernullist",
+      "published_at": "2026-12-07T01:27:04+00:00",
+      "collected_at": "2026-12-07T02:33:46.970323+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 51,
+        "reply_count": 0,
+        "view_count": 4
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": true
+      }
+    },
+    {
+      "external_id": "2129748039833153701",
+      "url": "https://x.com/0xpwnie/status/2129748039833153701",
+      "content": "This has to be ASMR",
+      "author": "0xpwnie",
+      "author_name": "𝕣4𝕪_𝕡3𝕟𝕓3𝕣",
+      "published_at": "2026-12-07T01:21:16+00:00",
+      "collected_at": "2026-12-07T02:33:46.971119+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 3,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 202
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": true
+      }
+    },
+    {
+      "external_id": "2129738621339254818",
+      "url": "https://x.com/0xocdsec/status/2129738621339254818",
+      "content": "RT @ifsecure: b2add16fcf89b235c839939772b8a5d9a0ab43f6c0331373927410ee16ce05be",
+      "author": "0xocdsec",
+      "author_name": "︎",
+      "published_at": "2026-12-07T00:43:50+00:00",
+      "collected_at": "2026-12-07T02:33:46.971691+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 2,
+        "reply_count": 0,
+        "view_count": 8
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129738026511425917",
+      "url": "https://x.com/0xocdsec/status/2129738026511425917",
+      "content": "RT @cazzwastaken: New RCE found in Source 1 games (CS:GO voice codec).\n\nA bad server can crash the client and run code.\n\nWrite-up + patch here:\nhttps://t.co/wgKibJQOsB\n\nShowcase video:\nhttps://t.co/E0s8JR4MYq\n\nCredits: ivg, kinija, mad, wizardballs\n\nPatch the game if you still use the old files.",
+      "author": "0xocdsec",
+      "author_name": "︎",
+      "published_at": "2026-12-07T00:41:28+00:00",
+      "collected_at": "2026-12-07T02:33:46.972197+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 26,
+        "reply_count": 0,
+        "view_count": 9
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129737884219703676",
+      "url": "https://x.com/0xocdsec/status/2129737884219703676",
+      "content": "RT @jsrailton: Trying to understand what's going on with encryption?\n\nRead this post.👇\n\nChris Soghoian, fresh from a ~decadeish working in Congress on exactly these topics, has a unique perspective you need to hear.",
+      "author": "0xocdsec",
+      "author_name": "︎",
+      "published_at": "2026-12-07T00:40:54+00:00",
+      "collected_at": "2026-12-07T02:33:46.972767+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 38,
+        "reply_count": 0,
+        "view_count": 11
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": true
+      }
+    },
+    {
+      "external_id": "2129727703607607606",
+      "url": "https://x.com/KitPloit/status/2129727703607607606",
+      "content": "bla bla-agents-3.8.1 — Hardens binaries, Electron ASAR, JS, WASM, Python, and model files against AI reverse-engineering agents using decoy metadata, budget exhaustion, and runtime-equivalent shields. https://t.co/2GgLUi4fNG https://t.co/LTjFbdFBIJ",
+      "author": "KitPloit",
+      "author_name": "☣ KitPloit - Hacker Tools",
+      "published_at": "2026-12-07T00:00:27+00:00",
+      "collected_at": "2026-12-07T02:33:46.973489+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://ktp.sh/IsmU1VSfgF"
+      ],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY5QDzaWEAATthw.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 3,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 870
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129720891877511254",
+      "url": "https://x.com/mrexodia/status/2129720891877511254",
+      "content": "On my M4 Pro it's still a 40% improvement in generation speed. Would be great if people could test and report their results: https://t.co/SUEyBWf3Dr",
+      "author": "mrexodia",
+      "author_name": "Duncan Ogilvie 🍍",
+      "published_at": "2026-12-06T23:33:23+00:00",
+      "collected_at": "2026-12-07T02:33:46.974372+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/justrach/nanoattention/pull/10"
+      ],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 4,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 219
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129720888660787317",
+      "url": "https://x.com/mrexodia/status/2129720888660787317",
+      "content": "Had some fun with Neon and rewrote nanoattention's Metal kernels for my old 2022 M1 Max. It's now 4x faster and actually correct 🥳 https://t.co/Xleu1L3xIo",
+      "author": "mrexodia",
+      "author_name": "Duncan Ogilvie 🍍",
+      "published_at": "2026-12-06T23:33:22+00:00",
+      "collected_at": "2026-12-07T02:33:46.973819+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": [
+          "https://video.twimg.com/amplify_video/2129717499620962305/vid/avc1/1920x1080/apHezblvxez-4UGa.mp4?tag=29"
+        ]
+      },
+      "metrics": {
+        "like_count": 20,
+        "retweet_count": 2,
+        "reply_count": 4,
+        "view_count": 1272
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": true
+      }
+    },
+    {
+      "external_id": "2129719923324944482",
+      "url": "https://x.com/0xocdsec/status/2129719923324944482",
+      "content": "RT @unusual_whales: BREAKING: The NSA is weighing sweeping restrictions on AI-powered cryptography research by AI companies, per Reuters.\n\nIdeas include security clearances for researchers and giving the NSA a first look at major AI code-breaking findings.\n\nGoogle, OpenAI and Anthropic have paused the work at the NSA's request.",
+      "author": "0xocdsec",
+      "author_name": "︎",
+      "published_at": "2026-12-06T23:29:32+00:00",
+      "collected_at": "2026-12-07T02:33:46.974712+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 190,
+        "reply_count": 0,
+        "view_count": 14
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129719877887782976",
+      "url": "https://x.com/0xocdsec/status/2129719877887782976",
+      "content": "RT @Lauraet: This is a major reason why I left @CIA. I was on an op sending an encrypted message. I brought along a technical officer to ensure two sets of eyes w/ the encryption protocols given how sensitive it was.\n\nWhen I asked him why we were so confident in the integrity of encryption systems, his answer did not reassure me. I joined @Infleqtion not long after to advance quantum computing and now I'm at @FuseEnergyTech because the race with China in compute, and the fundamental energy resources its needs, is critical.\n\nSo much of US national security is now in the hands of tech companies. I made the jump in one direction, but we need more people making it in both.\n\nThe USG needs people who understand the tech world and how companies function. And tech companies need people who understand the national security mission up close and how to move a bureaucracy when the inclination is to sit still. It's a big reason why I sit on the Board of Culper and write for former colleagues on how to transition into industry.",
+      "author": "0xocdsec",
+      "author_name": "︎",
+      "published_at": "2026-12-06T23:29:21+00:00",
+      "collected_at": "2026-12-07T02:33:46.975339+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 100,
+        "reply_count": 0,
+        "view_count": 13
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": true
+      }
+    },
+    {
+      "external_id": "2129712892043780182",
+      "url": "https://x.com/0xocdsec/status/2129712892043780182",
+      "content": "RT @ChinaShock3: China🇨🇳 is leading the future battlefield.🤖\n#WarRobots #ZhuhaiAirshow https://t.co/5JoYsSkAQT",
+      "author": "0xocdsec",
+      "author_name": "︎",
+      "published_at": "2026-12-06T23:01:36+00:00",
+      "collected_at": "2026-12-07T02:33:46.976156+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [
+        "WarRobots",
+        "ZhuhaiAirshow"
+      ],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": [
+          "https://video.twimg.com/amplify_video/2129458688666824704/vid/avc1/720x960/7rwjd8xuhgQBIOtT.mp4?tag=14",
+          "https://video.twimg.com/amplify_video/2129458688666824704/vid/avc1/720x960/7rwjd8xuhgQBIOtT.mp4?tag=14"
+        ]
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 79,
+        "reply_count": 0,
+        "view_count": 14
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129700207562506429",
+      "url": "https://x.com/C2IRIS/status/2129700207562506429",
+      "content": "Is math discovered or invented?",
+      "author": "C2IRIS",
+      "author_name": "IRIS C2",
+      "published_at": "2026-12-06T22:11:12+00:00",
+      "collected_at": "2026-12-07T02:33:46.976576+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 15,
+        "retweet_count": 0,
+        "reply_count": 15,
+        "view_count": 1402
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129699830146691091",
+      "url": "https://x.com/papadelospapas_/status/2129699830146691091",
+      "content": "UAC Bypass via COM Elevation Moniker\n\nNew Medium post, in this one we will see a classic UAC bypass technique that combines PEB process identity spoofing and COM Elevation Moniker abuse. \n\nhttps://t.co/u2oVygt9Bd https://t.co/xSx8kxwfer",
+      "author": "papadelospapas_",
+      "author_name": "0x12 Dark Development",
+      "published_at": "2026-12-06T22:09:42+00:00",
+      "collected_at": "2026-12-07T02:33:46.976866+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://medium.com/@s12deff/uac-bypass-via-com-elevation-moniker-b4ad0108f39c"
+      ],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY42tOaWAAA38WB.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 34,
+        "retweet_count": 6,
+        "reply_count": 0,
+        "view_count": 1098
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129696674490593723",
+      "url": "https://x.com/cyb3rops/status/2129696674490593723",
+      "content": "RT @MyDaebakCafe: $220/GB HBM replaced by $1.25/GB NVMe SSDs with zero latency loss (14.2 ms median TPOT across 768 concurrent sessions), and they open-sourced the entire engine under MIT.  \n\n​While closed U.S. labs leak fake \"we could crack encryption\" fairy tales to beg Washington for subsidies, Chinese engineers are shipping real memory-hierarchy breakthroughs to the whole world for free.  \n\nThank you @RyanLeeMiniMax !!",
+      "author": "cyb3rops",
+      "author_name": "Florian Roth ⚡️",
+      "published_at": "2026-12-06T21:57:09+00:00",
+      "collected_at": "2026-12-07T02:33:50.338917+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 43,
+        "reply_count": 0,
+        "view_count": 703
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": true
+      }
+    },
+    {
+      "external_id": "2129695290072678615",
+      "url": "https://x.com/PentesterLab/status/2129695290072678615",
+      "content": "Day 5/24 of our Advent of Code Review... Can you spot the vulnerability:\n\nSolve at least 3 Advent challenges to enter the draw for a chance to win a PentesterLab PRO subscription or access to our Web Security Code Review Training: https://t.co/Kvc7urj6FM https://t.co/N94GrqT0dS",
+      "author": "PentesterLab",
+      "author_name": "PentesterLab",
+      "published_at": "2026-12-06T21:51:39+00:00",
+      "collected_at": "2026-12-07T02:33:50.340092+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://pentesterlab.com/advent/5"
+      ],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY4ykuUakAANlcY.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 6,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 1275
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129692574252208491",
+      "url": "https://x.com/_xpn_/status/2129692574252208491",
+      "content": "@_RastaMouse Enjoy!! Beast of a movie https://t.co/wlHy5pAIF4",
+      "author": "_xpn_",
+      "author_name": "Adam Chester 🏴‍☠️",
+      "published_at": "2026-12-06T21:40:52+00:00",
+      "collected_at": "2026-12-07T02:33:50.341015+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": [
+          "https://video.twimg.com/tweet_video/HY4wGxKWQAEBCz7.mp4"
+        ]
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 188
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129692105937215586",
+      "url": "https://x.com/_xpn_/status/2129692105937215586",
+      "content": "RT @netspooky: @unsignedbytes Don't make me tap the sign https://t.co/MLBnBruKzv",
+      "author": "_xpn_",
+      "author_name": "Adam Chester 🏴‍☠️",
+      "published_at": "2026-12-06T21:39:00+00:00",
+      "collected_at": "2026-12-07T02:33:50.341652+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY4W_t8XsAAUjyM.jpg",
+          "https://pbs.twimg.com/media/HY4W_t8XsAAUjyM.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 12,
+        "reply_count": 0,
+        "view_count": 123
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129690687188955176",
+      "url": "https://x.com/morluto/status/2129690687188955176",
+      "content": "it's been an incredible few months for REA\n+ there's more ive been cooking up soon\n\nRE: the world!",
+      "author": "morluto",
+      "author_name": "morluto",
+      "published_at": "2026-12-06T21:33:22+00:00",
+      "collected_at": "2026-12-07T02:33:50.342621+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 46,
+        "retweet_count": 4,
+        "reply_count": 6,
+        "view_count": 5270
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": true
+      }
+    },
+    {
+      "external_id": "2129686133605007626",
+      "url": "https://x.com/morluto/status/2129686133605007626",
+      "content": "RT @reatools: RE: the world!",
+      "author": "morluto",
+      "author_name": "morluto",
+      "published_at": "2026-12-06T21:15:16+00:00",
+      "collected_at": "2026-12-07T02:33:50.343822+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 3,
+        "reply_count": 0,
+        "view_count": 120
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": true
+      }
+    },
+    {
+      "external_id": "2129685873252077911",
+      "url": "https://x.com/morluto/status/2129685873252077911",
+      "content": "RT @mvanhorn: Update: Reverse Engineer Anything is now on track to hit 500k GitHub stars by Tues December 15th, 6 days ahead of my December 21st call. It's at 491,293 right now (only 8,707 left) after adding 8,786 in the last 7 days. Most viral repos fall off a cliff by week 8. @morluto and @reatools are still pulling 1,200+ stars a day. Hold this pace and it could even cross Monday the 14th.",
+      "author": "morluto",
+      "author_name": "morluto",
+      "published_at": "2026-12-06T21:14:14+00:00",
+      "collected_at": "2026-12-07T02:33:50.345473+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY4mqtra0AA3m8t.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 4,
+        "reply_count": 0,
+        "view_count": 135
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": true
+      }
+    },
+    {
+      "external_id": "2129661141320077352",
+      "url": "https://x.com/0xocdsec/status/2129661141320077352",
+      "content": "RT @IntCyberDigest: ‼️ UPDATE: Router maker GL.iNet opened reverse shells on customers' routers without telling them, while investigating last month's attack on its GoodCloud cloud service.\n\nA reverse shell makes a router call out and hand over remote control. RemoteToHome Consulting, which manages GL.iNet routers for clients, says GL.iNet got in through the same flaw the attackers used.\n\nIt also says the connections were unencrypted, so anyone who intercepted them could have taken over the routers.\n\nGL.iNet says \"we should have communicated this information earlier\". It has not said how it opened the shells.",
+      "author": "0xocdsec",
+      "author_name": "︎",
+      "published_at": "2026-12-06T19:35:57+00:00",
+      "collected_at": "2026-12-07T02:33:50.346651+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY3aB9rW8AEVxcP.jpg",
+          "https://pbs.twimg.com/media/HY3aB9mXsAE-rTT.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 56,
+        "reply_count": 0,
+        "view_count": 16
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129661002556031346",
+      "url": "https://x.com/0xocdsec/status/2129661002556031346",
+      "content": "RT @nst021: New Apple bug write-up and poc.\n\nA Panic in XNU mach_memory_entry_ownership()\n\nhttps://t.co/HjmfZTA0ry\n\nAffects macOS and iOS, 27.2 and 27.3",
+      "author": "0xocdsec",
+      "author_name": "︎",
+      "published_at": "2026-12-06T19:35:24+00:00",
+      "collected_at": "2026-12-07T02:33:50.347303+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://seriot.ch/security/apple_xnu_mmeo.html"
+      ],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 9,
+        "reply_count": 0,
+        "view_count": 19
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129657419668078940",
+      "url": "https://x.com/_RastaMouse/status/2129657419668078940",
+      "content": "@_xpn_ https://t.co/Okr2Eh2yEV",
+      "author": "_RastaMouse",
+      "author_name": "Rasta Mouse",
+      "published_at": "2026-12-06T19:21:10+00:00",
+      "collected_at": "2026-12-07T02:33:50.340490+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY4QIezW0AAjcHs.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 12,
+        "retweet_count": 0,
+        "reply_count": 4,
+        "view_count": 1225
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129654112824471649",
+      "url": "https://x.com/0xpwnie/status/2129654112824471649",
+      "content": "SEMPRE is a fully automated PRE framework that replaces ad-hoc heuristics with recursive LLM reasoning grounded in fine-grained dynamic program analysis. It recovers undocumented protocol fields and semantics, proven effective on undocumented protocols including Mirai C2 traffic. The framework handles nested sub-protocols and contextual field dependencies that prior hand-written heuristics couldn't capture.\n\nhttps://t.co/FWV7OzuXbd",
+      "author": "0xpwnie",
+      "author_name": "𝕣4𝕪_𝕡3𝕟𝕓3𝕣",
+      "published_at": "2026-12-06T19:08:02+00:00",
+      "collected_at": "2026-12-07T02:33:50.348088+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://arxiv.org/abs/2610.31844"
+      ],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY4NHLHXQAAwXQm.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 12,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 514
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129649393616007212",
+      "url": "https://x.com/J3rge/status/2129649393616007212",
+      "content": "My desktop! https://t.co/S23D5Jzk69",
+      "author": "J3rge",
+      "author_name": "Claes Spett (.PrØÐiGy)",
+      "published_at": "2026-12-06T18:49:17+00:00",
+      "collected_at": "2026-12-07T02:33:50.348463+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": [
+          "https://video.twimg.com/amplify_video/2129649287835361280/vid/avc1/1280x720/F_nYPlfN8cvluISA.mp4?tag=14"
+        ]
+      },
+      "metrics": {
+        "like_count": 5,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 281
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129647930994999485",
+      "url": "https://x.com/Jean_Maes_1994/status/2129647930994999485",
+      "content": "vibe code for months using codex/claude\n\nthen have gemini take a look at the codebase... \n\n*cries* https://t.co/5SCvsnScUd",
+      "author": "Jean_Maes_1994",
+      "author_name": "Jean",
+      "published_at": "2026-12-06T18:43:28+00:00",
+      "collected_at": "2026-12-07T02:33:50.348749+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY4Heg5XoAAPGge.png"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 58,
+        "retweet_count": 1,
+        "reply_count": 10,
+        "view_count": 4784
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129647812950602081",
+      "url": "https://x.com/J3rge/status/2129647812950602081",
+      "content": "compiz! old but gold! https://t.co/WNXqU7lok5",
+      "author": "J3rge",
+      "author_name": "Claes Spett (.PrØÐiGy)",
+      "published_at": "2026-12-06T18:43:00+00:00",
+      "collected_at": "2026-12-07T02:33:50.349104+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY4HW5lWYAElutZ.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 1,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 162
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129647606993146066",
+      "url": "https://x.com/KitPloit/status/2129647606993146066",
+      "content": "CubeSandbox — Updated! — Instant, Concurrent, Secure &amp; Lightweight Sandbox for AI Agents. https://t.co/NNZOELknVQ https://t.co/iq18WUEHqT",
+      "author": "KitPloit",
+      "author_name": "☣ KitPloit - Hacker Tools",
+      "published_at": "2026-12-06T18:42:11+00:00",
+      "collected_at": "2026-12-07T02:33:50.349527+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://ktp.sh/L0GPPRwTnj"
+      ],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY4HNrVW8AEBdD7.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 8,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 1396
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129646493770318214",
+      "url": "https://x.com/0xTriboulet/status/2129646493770318214",
+      "content": "Gonna be like this, but more\n\nThanks to @ipurple for the heads-up; I missed the fact it went up on YT\n\n https://t.co/PV9tMVUdde",
+      "author": "0xTriboulet",
+      "author_name": "Steve S.",
+      "published_at": "2026-12-06T18:37:45+00:00",
+      "collected_at": "2026-12-07T02:33:50.350043+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://www.youtube.com/watch?v=TlAAG8pG6SU"
+      ],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 6,
+        "retweet_count": 1,
+        "reply_count": 0,
+        "view_count": 765
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": true
+      }
+    },
+    {
+      "external_id": "2129645296686686309",
+      "url": "https://x.com/0xTriboulet/status/2129645296686686309",
+      "content": "@ipurple Oh shit! I didn't even know it was on YouTube yet. Thanks!",
+      "author": "0xTriboulet",
+      "author_name": "Steve S.",
+      "published_at": "2026-12-06T18:33:00+00:00",
+      "collected_at": "2026-12-07T02:33:50.351206+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 35
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129641858049495341",
+      "url": "https://x.com/J3rge/status/2129641858049495341",
+      "content": "new plank theme! https://t.co/Be1MlyjCrA",
+      "author": "J3rge",
+      "author_name": "Claes Spett (.PrØÐiGy)",
+      "published_at": "2026-12-06T18:19:20+00:00",
+      "collected_at": "2026-12-07T02:33:50.351542+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY4B9IuXsAA9LGK.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 2,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 197
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129641453240582485",
+      "url": "https://x.com/whokilleddb/status/2129641453240582485",
+      "content": "Wrapping up the first iteration of BSIDES in my city and I got to yap about malware !!!! https://t.co/4vfiAUqjiQ",
+      "author": "whokilleddb",
+      "author_name": "db",
+      "published_at": "2026-12-06T18:17:43+00:00",
+      "collected_at": "2026-12-07T02:33:50.351835+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY4BnJLbQAAvzgQ.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 7,
+        "retweet_count": 1,
+        "reply_count": 0,
+        "view_count": 331
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129640776908878321",
+      "url": "https://x.com/ipurple/status/2129640776908878321",
+      "content": "@0xTriboulet Ah, I missed the talks. Guess it is time to catch up with your talk: https://t.co/98eCOSqZ4u",
+      "author": "ipurple",
+      "author_name": "Panos Gkatziroulis 🦄",
+      "published_at": "2026-12-06T18:15:02+00:00",
+      "collected_at": "2026-12-07T02:33:50.350796+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://www.youtube.com/watch?v=TlAAG8pG6SU"
+      ],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 2,
+        "retweet_count": 1,
+        "reply_count": 1,
+        "view_count": 80
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129639145563652427",
+      "url": "https://x.com/ipurple/status/2129639145563652427",
+      "content": "RT @swizzlez_: Who's using Teachable, LearnWorlds, or Skillable for training/courses?\n\nWould love to chat! DM or comment below pls :)",
+      "author": "ipurple",
+      "author_name": "Panos Gkatziroulis 🦄",
+      "published_at": "2026-12-06T18:08:33+00:00",
+      "collected_at": "2026-12-07T02:33:55.053422+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 1,
+        "reply_count": 0,
+        "view_count": 185
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129636798070718663",
+      "url": "https://x.com/whokilleddb/status/2129636798070718663",
+      "content": "RT @LunchM0n3ey9090: POC or GTFO",
+      "author": "whokilleddb",
+      "author_name": "db",
+      "published_at": "2026-12-06T17:59:14+00:00",
+      "collected_at": "2026-12-07T02:33:55.054166+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 1,
+        "reply_count": 0,
+        "view_count": 10
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129635838426587154",
+      "url": "https://x.com/0xAsm0d3us/status/2129635838426587154",
+      "content": "A VC backed company recently audited this project, and posted on X. I pointed shinigami at the project with $15 budget and ~15min later, it popped multiple high-sev findings.\n\nDisclosure soon!",
+      "author": "0xAsm0d3us",
+      "author_name": "devansh ⚡️",
+      "published_at": "2026-12-06T17:55:25+00:00",
+      "collected_at": "2026-12-07T02:33:55.054756+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY38fuCacAA-Lnm.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 35,
+        "retweet_count": 0,
+        "reply_count": 3,
+        "view_count": 1829
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": true
+      }
+    },
+    {
+      "external_id": "2129634665934041097",
+      "url": "https://x.com/0xAsm0d3us/status/2129634665934041097",
+      "content": "The kind of problems I wanna have, thanks to shinigami",
+      "author": "0xAsm0d3us",
+      "author_name": "devansh ⚡️",
+      "published_at": "2026-12-06T17:50:45+00:00",
+      "collected_at": "2026-12-07T02:33:55.055396+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY37Y6gbMAAocEy.png"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 23,
+        "retweet_count": 0,
+        "reply_count": 1,
+        "view_count": 1308
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": true
+      }
+    },
+    {
+      "external_id": "2129634516557795360",
+      "url": "https://x.com/_xpn_/status/2129634516557795360",
+      "content": "RT @kaepora: PSA: this tweet by Cloudflare CEO Matthew Price was just deleted.\n\nI’m pointing this out since it’s getting referenced a lot. https://t.co/pIHDnmZOQa",
+      "author": "_xpn_",
+      "author_name": "Adam Chester 🏴‍☠️",
+      "published_at": "2026-12-06T17:50:10+00:00",
+      "collected_at": "2026-12-07T02:33:55.055919+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HYmKGcTWsAAUlsL.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 223,
+        "reply_count": 0,
+        "view_count": 169
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129634375192994208",
+      "url": "https://x.com/FuzzySec/status/2129634375192994208",
+      "content": "I was doing some pipeline development work and while I was waiting for research to complete I asked my AI to scan for recent issues in oMLX.\n\nIt found a commit that fixes a checkpoint trust bypass prior to v0.8.4 where the vision loader could execute a malicious checkpoint's python model_file even when \"Trust Remote Code\" was disabled leading to code execution in the context of the oMLX server process.\n\nCommit: https://t.co/wYDfYlOzhO\n\nAnyway v0.8.5 is already out and this requires you to be able to load checkpoints so ¯\\_(ツ)_/¯",
+      "author": "FuzzySec",
+      "author_name": "b33f | 🇺🇦✊",
+      "published_at": "2026-12-06T17:49:36+00:00",
+      "collected_at": "2026-12-07T02:33:55.056406+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/jundot/omlx/pull/5645"
+      ],
+      "media": {
+        "photos": [],
+        "videos": [
+          "https://video.twimg.com/amplify_video/2129631690737713152/vid/avc1/1098x890/ckjZ2jXsofGD-b4B.mp4?tag=29"
+        ]
+      },
+      "metrics": {
+        "like_count": 15,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 1806
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129626278902878661",
+      "url": "https://x.com/0xTriboulet/status/2129626278902878661",
+      "content": "Gotta love when Claude hits you with\n\n\"I didn't check &lt;criticial piece of information&gt;\"\n\nThanks dog.",
+      "author": "0xTriboulet",
+      "author_name": "Steve S.",
+      "published_at": "2026-12-06T17:17:26+00:00",
+      "collected_at": "2026-12-07T02:33:55.056774+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 11,
+        "retweet_count": 0,
+        "reply_count": 2,
+        "view_count": 511
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129626266697715997",
+      "url": "https://x.com/alkalinesec/status/2129626266697715997",
+      "content": "RT @ada95ftw: Give GPT 5.5 Ghidra and Binary Ninja, and it rebuilds working source for up to 91.7% of obfuscated binaries. Even virtualization, the strongest method tested, only cut the pass rate to 78.8%. Hiding code in a binary buys much less than it used to.\n\nhttps://t.co/1LLXI3onsN",
+      "author": "alkalinesec",
+      "author_name": "𝚊𝚕𝚔𝚊𝚕𝚒",
+      "published_at": "2026-12-06T17:17:23+00:00",
+      "collected_at": "2026-12-07T02:33:55.057267+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 38,
+        "reply_count": 0,
+        "view_count": 15
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129623054800019625",
+      "url": "https://x.com/0xor0ne/status/2129623054800019625",
+      "content": "Use LLMs for vulnerability research (@ZephrFish)\n\nMCP: https://t.co/MT4LbPOVGU\nHarness: https://t.co/Boa1uD5BQu\n\n#infosec #llm https://t.co/ENMSouztRc",
+      "author": "0xor0ne",
+      "author_name": "0xor0ne",
+      "published_at": "2026-12-06T17:04:37+00:00",
+      "collected_at": "2026-12-07T02:33:55.057703+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [
+        "infosec",
+        "llm"
+      ],
+      "links": [
+        "https://blog.zsec.uk/bullyingllms/",
+        "https://blog.zsec.uk/harnessing-harnesses/"
+      ],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY3w4eyWUAAYpt9.jpg",
+          "https://pbs.twimg.com/media/HY3w4eUWkAE9Q65.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 221,
+        "retweet_count": 32,
+        "reply_count": 6,
+        "view_count": 10371
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129619939032224254",
+      "url": "https://x.com/cyb3rops/status/2129619939032224254",
+      "content": "RT @eyalsela: My most important claim is that agentic attacks are qualitatively different from human-conducted ones, rather than merely faster.\n\nThey implement techniques that have not previously been documented as being used in the wild. Some of them are entirely new, while others implement techniques that were only documented as potential attacks or were written about by security vendors as potentially feasible but were never picked up by any threat actor.\n\nSome would require a specialist or a long time to perform, thus making them rare in human-conducted attacks.\n\nThe reaction of other security researchers when hearing about specific techniques is amazement - not because of the speed, but because of the cleverness, innovation, aggressiveness, or because it was just weird to do. Sometimes the chaining of multiple known ones brings the qualitative change.",
+      "author": "cyb3rops",
+      "author_name": "Florian Roth ⚡️",
+      "published_at": "2026-12-06T16:52:14+00:00",
+      "collected_at": "2026-12-07T02:33:55.058119+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY3i4xeWsAEUFlZ.jpg",
+          "https://pbs.twimg.com/media/HY3jE18XMAEJQL2.jpg",
+          "https://pbs.twimg.com/media/HY3jKusWgAA5Zr3.jpg",
+          "https://pbs.twimg.com/media/HY3jTwoXIAApyB9.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 11,
+        "reply_count": 0,
+        "view_count": 975
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129619773340176793",
+      "url": "https://x.com/cyb3rops/status/2129619773340176793",
+      "content": "Almost two weeks ago, I published “The Age of Defensive Minimalism”, in which I described what I think the rise of Agentic Offensive Frameworks (AOFs) will mean for cyber defense.\n\nEyal has now published what is probably the best collection of real-world examples of AOFs in action that I’ve read so far.\n\nHe goes into great detail on many of the aspects that I only briefly touched on in my article. Much of what he describes is also consistent with what I’ve heard from others investigating these attacks.\n\nHighly recommended reading.",
+      "author": "cyb3rops",
+      "author_name": "Florian Roth ⚡️",
+      "published_at": "2026-12-06T16:51:35+00:00",
+      "collected_at": "2026-12-07T02:33:55.058752+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 190,
+        "retweet_count": 27,
+        "reply_count": 5,
+        "view_count": 14920
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": true
+      }
+    },
+    {
+      "external_id": "2129613470710788454",
+      "url": "https://x.com/pentest_swissky/status/2129613470710788454",
+      "content": "RT @HackingLZ: Cool resource if you have a spark(s)\n\nhttps://t.co/esOima9nBw",
+      "author": "pentest_swissky",
+      "author_name": "Swissky",
+      "published_at": "2026-12-06T16:26:32+00:00",
+      "collected_at": "2026-12-07T02:33:55.059471+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://enntity.github.io/sparkmodelbench/?model=Qwen4-35B-A3B"
+      ],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 1,
+        "reply_count": 0,
+        "view_count": 151
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129607530712269248",
+      "url": "https://x.com/GuidedHacking/status/2129607530712269248",
+      "content": "How to Detect DLL Injection &amp; Shellcode Injection\n👉 https://t.co/we1UEmxnpb https://t.co/oo1H6ZS51S",
+      "author": "GuidedHacking",
+      "author_name": "GuidedHacking",
+      "published_at": "2026-12-06T16:02:56+00:00",
+      "collected_at": "2026-12-07T02:34:22.847804+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://guidedhacking.com/threads/how-to-detect-dll-injection-shellcode.20886/"
+      ],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY3itueWsAA1Y_l.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 50,
+        "retweet_count": 7,
+        "reply_count": 0,
+        "view_count": 2143
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129607283562701196",
+      "url": "https://x.com/KitPloit/status/2129607283562701196",
+      "content": "ForumPentest — Isolated gray-box pentest lab simulating an event portal with forum, API, Gitea and Windows badge service, including 60 documented web vulnerabilities with PoC writeups. https://t.co/4wmJ5xX5tS https://t.co/Pfj8cnkaRA",
+      "author": "KitPloit",
+      "author_name": "☣ KitPloit - Hacker Tools",
+      "published_at": "2026-12-06T16:01:57+00:00",
+      "collected_at": "2026-12-07T02:33:55.059894+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://ktp.sh/QnpwcdDLFL"
+      ],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY3iiipXAAAXhOG.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 12,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 2113
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129602444640620948",
+      "url": "https://x.com/NetAskari/status/2129602444640620948",
+      "content": "RT @sysxplore: GL.iNet has admitted that root shells found on its customers' hacked routers were opened by GL.iNet itself.\n\nResearchers had blamed them on the attackers behind last month's GoodCloud breach. GL.iNet now says the connections on 20–21 November were \"part of our investigation and remediation\".\n\n\"We should have communicated this information earlier,\" the company said.\n\nRemoteToHome Consulting says GL.iNet got in through the same router flaw the attackers used. The shells were unencrypted and gave root to whatever answered. It found no evidence that anyone else took them.\n\nGL.iNet's own security notice still calls one of those shells \"unauthorized remote command access\".",
+      "author": "NetAskari",
+      "author_name": "NetAskari",
+      "published_at": "2026-12-06T15:42:43+00:00",
+      "collected_at": "2026-12-07T02:33:55.060339+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HYyoQCJX0AA7c37.jpg",
+          "https://pbs.twimg.com/media/HYyoQCHXUAATkXg.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 35,
+        "reply_count": 0,
+        "view_count": 89
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129601256343883878",
+      "url": "https://x.com/pentest_swissky/status/2129601256343883878",
+      "content": "ArtexPot: the honeypots that hack Artex back - @nebusecurity\nhttps://t.co/p1hmv7oNqF",
+      "author": "pentest_swissky",
+      "author_name": "Swissky",
+      "published_at": "2026-12-06T15:38:00+00:00",
+      "collected_at": "2026-12-07T02:33:55.060895+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://nebusec.ai/research/artexpot/"
+      ],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 7,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 1089
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129600075307569588",
+      "url": "https://x.com/rad9800/status/2129600075307569588",
+      "content": "If you want to learn how to get Opus to stop lying to you about your ideas- what has worked great for me were the ideas from the first few chapters of The Mom Test.",
+      "author": "rad9800",
+      "author_name": "Rad",
+      "published_at": "2026-12-06T15:33:18+00:00",
+      "collected_at": "2026-12-07T02:33:55.061248+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 432
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129591384252227782",
+      "url": "https://x.com/alkalinesec/status/2129591384252227782",
+      "content": "RT @uz56764: 🚨 My **MiraclePtr Bypass** report is now public:\nhttps://t.co/8N5ev65RSE\n\nAfter receiving the $250,000 Chrome Full Chain Exploit Bonus, I began researching toward the $250,128 MiraclePtr Bypass Bonus. This report is the result. The reward decision is still pending, but I hope it becomes the first MiraclePtr Bypass Bonus of 2026.\n\nYou may remember Micky's excellent 2024 report, which received a $100,115 reward for demonstrating a MiraclePtr bypass by racing the PtrCount increment against its overflow validation:\nhttps://t.co/dCzrNbbPhg\n\nAs a mitigation, Chrome reserved the upper half of the PtrCount range as safety headroom for overflow detection. Once the count reached this boundary, Chrome would terminate before an overflow could be completed within the short race window.\n\nPA_CHECK((old_count & kCountMask) != kMaxCount);\n\nHowever, the existing PA_CHECK rejected only the exact moment when PtrCount equaled kMaxCount. Because the increment became visible before the check, another thread could advance PtrCount beyond kMaxCount while the thread at the boundary was entering fatal handling. Values beyond the boundary would then pass the check again.\n\nThe reserved upper half still meant that completing the overflow required another 2^28 increments within that short race window, rather than just one.\n\nI was able to demonstrate this in a rather interesting way. When PA_CHECK fires, the affected thread enters Crashpad’s fatal-error handling, after which the browser process would normally terminate almost immediately.\n\nA compromised renderer can instead send many valid Crashpad requests and leave their replies unread, filling the request and reply queues. This delays the fatal handling long enough to complete the overflow. Meanwhile, other browser threads remain able to run and continue incrementing PtrCount.\n\nAs a result, even after PA_CHECK was triggered, the browser did not terminate immediately, and PtrCount could be successfully overflowed.\n\nPA_CHECK(old_masked_count < kMaxCount);\n\nThe new mitigation rejects every state at or above the boundary, rather than only the exact boundary value. Even if the first PA_CHECK is delayed, every subsequent increment beyond the boundary now triggers another PA_CHECK, preventing the same technique from completing the PtrCount overflow.",
+      "author": "alkalinesec",
+      "author_name": "𝚊𝚕𝚔𝚊𝚕𝚒",
+      "published_at": "2026-12-06T14:58:46+00:00",
+      "collected_at": "2026-12-07T02:33:55.061642+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://issues.chromium.org/issues/577445653"
+      ],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 43,
+        "reply_count": 0,
+        "view_count": 21
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129588701785362751",
+      "url": "https://x.com/0xocdsec/status/2129588701785362751",
+      "content": "RT @matrosov: I'm hiring offensive security researchers focused on firmware and hardware. AI infrastructure is one of the most critical places for this work. The supply chain introduces a lot of security challenges, and the threat model is different for every vendor.\n\nI'm looking for people who want to expose security weaknesses in blackbox environments, then help fix them or build compensating controls. The role also includes contributing to internal automation and building next-generation agentic solutions for scalable security assessments.\n\nThis role isn't about theoretical problems or guessing about the risk. I'm looking for candidates with a public track record of finding and mitigating complex vulnerabilities in firmware and hardware.\n\nIf this sounds like you, let's chat.\n\nhttps://t.co/4prwJjppib",
+      "author": "0xocdsec",
+      "author_name": "︎",
+      "published_at": "2026-12-06T14:48:07+00:00",
+      "collected_at": "2026-12-07T02:33:55.062252+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 100,
+        "reply_count": 0,
+        "view_count": 23
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129587090975232126",
+      "url": "https://x.com/morluto/status/2129587090975232126",
+      "content": "RT @r00tth3w0r1d: One reason I wanted to reconstruct TH09 was 源流懐古 — easily one of my top 3 Touhou tracks.\n\nI first heard it during a transition in osu!memories. Such a beautiful, evocative atmosphere.\n\nFunny how a short musical passage eventually led to a reconstruction project. :) https://t.co/0lxEiHy4JG",
+      "author": "morluto",
+      "author_name": "morluto",
+      "published_at": "2026-12-06T14:41:42+00:00",
+      "collected_at": "2026-12-07T02:33:55.062955+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": [
+          "https://video.twimg.com/amplify_video/2129586659268218880/vid/avc1/1280x720/8VFTW4biJ8B-FMKT.mp4?tag=14"
+        ]
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 2,
+        "reply_count": 0,
+        "view_count": 187
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": true
+      }
+    },
+    {
+      "external_id": "2129583650182205940",
+      "url": "https://x.com/CyberWarship/status/2129583650182205940",
+      "content": "''SANSAR Linux Cryptomining Malware Uses Modified NVIDIA Library to Hide GPU Activity''\n\n#infosec #pentest #redteam #blueteam\nhttps://t.co/Mpf0kLGoqq",
+      "author": "CyberWarship",
+      "author_name": "Florian Hansemann",
+      "published_at": "2026-12-06T14:28:02+00:00",
+      "collected_at": "2026-12-07T02:33:55.063649+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [
+        "infosec",
+        "pentest",
+        "redteam",
+        "blueteam"
+      ],
+      "links": [
+        "https://thehackernews.com/2026/11/sansar-linux-cryptomining-malware-uses.html"
+      ],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 1,
+        "retweet_count": 1,
+        "reply_count": 0,
+        "view_count": 1411
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129577777720434765",
+      "url": "https://x.com/morluto/status/2129577777720434765",
+      "content": "RT @TouhouLab: Another piece of Gensokyo is playable again! This time: Touhou 9 — Phantasmagoria of Flower View :)\n\nFull Sakuya Lunatic Story Mode run on the reconstructed Windows build (Practice Patch).\n\nGameplay: https://t.co/KidHUPkeRe\nCode + build notes: https://t.co/TKv2pcOXgW https://t.co/bGyZKov259",
+      "author": "morluto",
+      "author_name": "morluto",
+      "published_at": "2026-12-06T14:04:42+00:00",
+      "collected_at": "2026-12-07T02:34:15.466737+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY3FqO8bIAEWZmb.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 1,
+        "reply_count": 0,
+        "view_count": 189
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129574686271197267",
+      "url": "https://x.com/pentest_swissky/status/2129574686271197267",
+      "content": "RT @FlUxIuS: 🔗 Machines, software and bench results: https://t.co/w5FqfH13GS\n\nStay tuned for our next blog post 😋\n\nQuestions welcome, I answer here. https://t.co/9dV9xdArpu",
+      "author": "pentest_swissky",
+      "author_name": "Swissky",
+      "published_at": "2026-12-06T13:52:25+00:00",
+      "collected_at": "2026-12-07T02:34:15.467384+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://penthertz.ai/"
+      ],
+      "media": {
+        "photos": [],
+        "videos": [
+          "https://video.twimg.com/amplify_video/2129255941468012544/vid/avc1/1166x720/B1JoSkMcEmsWBoxg.mp4?tag=29"
+        ]
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 2,
+        "reply_count": 0,
+        "view_count": 207
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129570414246392004",
+      "url": "https://x.com/papadelospapas_/status/2129570414246392004",
+      "content": "This function creates a Windows network share using the NetShareAdd API. It takes a directory path, share name, description, and optional password, fills a SHARE_INFO_2 struct, and calls NetShareAdd to expose that directory as an SMB share on the network. Classic worm technique https://t.co/WgsPQomOBU",
+      "author": "papadelospapas_",
+      "author_name": "0x12 Dark Development",
+      "published_at": "2026-12-06T13:35:26+00:00",
+      "collected_at": "2026-12-07T02:34:15.468051+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY3BAMpWwAASYXX.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 76,
+        "retweet_count": 7,
+        "reply_count": 1,
+        "view_count": 2045
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129566909523787895",
+      "url": "https://x.com/KitPloit/status/2129566909523787895",
+      "content": "wBlock v4.0.0 — Free, open-source Safari ad blocker for macOS, iOS, iPadOS and visionOS. Up to 750,000 rules, custom filter lists, userscripts and userstyles. No subscription. https://t.co/9NftwGDb6D https://t.co/2K2t5jI1uI",
+      "author": "KitPloit",
+      "author_name": "☣ KitPloit - Hacker Tools",
+      "published_at": "2026-12-06T13:21:31+00:00",
+      "collected_at": "2026-12-07T02:34:15.468421+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://ktp.sh/s87kThNFOj"
+      ],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY290doW4AAaLIi.png"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 8,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 2204
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129553479614271700",
+      "url": "https://x.com/weezerOSINT/status/2129553479614271700",
+      "content": "nice and snug https://t.co/o34Hh5JtDZ",
+      "author": "weezerOSINT",
+      "author_name": "impulsive",
+      "published_at": "2026-12-06T12:28:09+00:00",
+      "collected_at": "2026-12-07T02:34:15.469570+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY2xma3aoAAm2vW.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 6,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 670
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129553300056162809",
+      "url": "https://x.com/weezerOSINT/status/2129553300056162809",
+      "content": "I honestly thought i threw $12,000 in the bin when buying this but the new Qwen model has changed my mind.\n\nI’ve been using it as main orchestrator and GLM / Ergo / Deepseek as sub agents the last two days.\nThe model performs well and fast able to manage large engagements / tool calls / harness tools and workflows.\n\nI’m hitting over 100 tps at 1m context,\nyou can also use an adapter called looped to make the model think more and achieve better results.",
+      "author": "weezerOSINT",
+      "author_name": "impulsive",
+      "published_at": "2026-12-06T12:27:26+00:00",
+      "collected_at": "2026-12-07T02:34:15.468862+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 108,
+        "retweet_count": 0,
+        "reply_count": 12,
+        "view_count": 7747
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": true
+      }
+    },
+    {
+      "external_id": "2129542171963621862",
+      "url": "https://x.com/SquiblydooBlog/status/2129542171963621862",
+      "content": "We're now tracking it as GhostPulse based on the developers naming. https://t.co/TDcL9h3lIq",
+      "author": "SquiblydooBlog",
+      "author_name": "Squiblydoo",
+      "published_at": "2026-12-06T11:43:13+00:00",
+      "collected_at": "2026-12-07T02:34:15.470205+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY2nLsAawAEm8UD.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 13,
+        "retweet_count": 5,
+        "reply_count": 0,
+        "view_count": 614
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": true
+      }
+    },
+    {
+      "external_id": "2129540791282630965",
+      "url": "https://x.com/0xAsm0d3us/status/2129540791282630965",
+      "content": "@schwepervezence I believe the core should not be caged in anyway, and sandbox limits it in many way, same goes for approvals. No need to worry about it, just use kvm microvms,",
+      "author": "0xAsm0d3us",
+      "author_name": "devansh ⚡️",
+      "published_at": "2026-12-06T11:37:44+00:00",
+      "collected_at": "2026-12-07T02:34:15.472155+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 0,
+        "reply_count": 1,
+        "view_count": 224
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129540527838437606",
+      "url": "https://x.com/0xAsm0d3us/status/2129540527838437606",
+      "content": "@schwepervezence Guardrails are present, but they are not part of the core harness system. I have injectable guardrails, which get injected in the form of a proxy and block malicious intents (rm -rf / delete prod etc).",
+      "author": "0xAsm0d3us",
+      "author_name": "devansh ⚡️",
+      "published_at": "2026-12-06T11:36:41+00:00",
+      "collected_at": "2026-12-07T02:34:15.471763+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 1,
+        "retweet_count": 0,
+        "reply_count": 1,
+        "view_count": 369
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129540486155374862",
+      "url": "https://x.com/artem_i_baranov/status/2129540486155374862",
+      "content": "RT @0xdabbad00: 2 more AWS services now have PQC key exchange! 🔥❤️  That makes 228 of 449 services compliant. This scan is now my favorite thing to refresh. I love how quickly AWS is doing this. If they can, you can!",
+      "author": "artem_i_baranov",
+      "author_name": "Artem I. Baranov",
+      "published_at": "2026-12-06T11:36:31+00:00",
+      "collected_at": "2026-12-07T02:34:15.472768+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 11,
+        "reply_count": 0,
+        "view_count": 17
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": true
+      }
+    },
+    {
+      "external_id": "2129536732366250328",
+      "url": "https://x.com/Jean_Maes_1994/status/2129536732366250328",
+      "content": "@grok i hear a lot about gemini neon but not about carbon and the others. Why is that? Influencers being paid to promote neon?",
+      "author": "Jean_Maes_1994",
+      "author_name": "Jean",
+      "published_at": "2026-12-06T11:21:36+00:00",
+      "collected_at": "2026-12-07T02:34:15.474000+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 0,
+        "reply_count": 1,
+        "view_count": 1036
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129529260914225469",
+      "url": "https://x.com/0xocdsec/status/2129529260914225469",
+      "content": "RT @Drone_Wars_: More from China",
+      "author": "0xocdsec",
+      "author_name": "︎",
+      "published_at": "2026-12-06T10:51:55+00:00",
+      "collected_at": "2026-12-07T02:34:15.474568+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 2,
+        "reply_count": 0,
+        "view_count": 31
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": true
+      }
+    },
+    {
+      "external_id": "2129528973612703861",
+      "url": "https://x.com/0xocdsec/status/2129528973612703861",
+      "content": "RT @sysxplore: Intel has confirmed a Hyper-Threading bug in its 12th, 13th and 14th Gen Core chips, and every affected part is marked \"No Fix.\"\n\nWith Hyper-Threading on, one thread can be held up by long-latency instructions running on its sibling thread on the same core. Intel says system software may then not behave as expected.\n\nIt hits Raptor Lake (including the i9-14900K and i9-13900K), Alder Lake, Meteor Lake and some Core Ultra 200U chips.\n\nIntel's erratum is titled \"Unexpected System Software Behavior on Systems With Intel Hyper-Threading Technology Enabled.\" It says a BIOS update may mitigate it, but hasn't said how often it happens.",
+      "author": "0xocdsec",
+      "author_name": "︎",
+      "published_at": "2026-12-06T10:50:46+00:00",
+      "collected_at": "2026-12-07T02:34:15.475325+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY2ahRGXoAAnId1.jpg",
+          "https://pbs.twimg.com/media/HY2ahRFXoAAuppW.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 92,
+        "reply_count": 0,
+        "view_count": 20
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129528756893253883",
+      "url": "https://x.com/0xocdsec/status/2129528756893253883",
+      "content": "RT @jurgen_nauditt: Russia has acquired Nvidia products worth over 100 million euros by circumventing sanctions—with some shipments even passing through the European Union.\n\nSince February 2022, Russia has imported Nvidia products valued at more than 100 million euros, https://t.co/WVekh5ff1i",
+      "author": "0xocdsec",
+      "author_name": "︎",
+      "published_at": "2026-12-06T10:49:55+00:00",
+      "collected_at": "2026-12-07T02:34:15.475786+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY2UO_yWMAA9OnN.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 241,
+        "reply_count": 0,
+        "view_count": 25
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129527684833395015",
+      "url": "https://x.com/0xocdsec/status/2129527684833395015",
+      "content": "RT @hashbreaker: @perrymetzger P-384 has a bunch of implementation traps such as https://t.co/OjxZzfRgCb; more broadly, see https://t.co/pdAxNNZ9B4. Ed448 is easier to implement and lower risk. Ed25519 is similar at a smaller size (obvious pros and cons), plus a better-developed software ecosystem.",
+      "author": "0xocdsec",
+      "author_name": "︎",
+      "published_at": "2026-12-06T10:45:39+00:00",
+      "collected_at": "2026-12-07T02:34:15.476287+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://www.cve.org/CVERecord?id=CVE-2023-6135"
+      ],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 61,
+        "reply_count": 0,
+        "view_count": 31
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129526986888355932",
+      "url": "https://x.com/FuzzySec/status/2129526986888355932",
+      "content": "Unto Ivorn of Lossarnach, in the White City, from Faelion of the Greenwood, scout of the eastern marches. Written on the western shore of Anduin, at Cair Andros, in the dark of Girithron.\n\nIvorn, my friend, greetings.\n\nI write to thee from the western bank of the river, and I shall not cross it again. The last of my company came over at dusk. Behind us Ithilien lies silent under the smoke of the Mountains of Shadow. Thou art dear to me, and I would not have these tidings reach thee first by fire. For long years the Dark Lord looked only upon his own black land. Now, he looks outward.\n\nIt began with words. Messengers came down out of Udûn, soft of voice and fair of face. They said that wherever the tongue of Mordor is spoken, the Dark Lord's own people dwell, and are longing to be set free. They go in sweetly and work slowly, and by the time the sickness shows, it has already reached the heart. None asked to be set free. Yet the freeing came, clad in iron, smelling of ash, and it has not gone home.\n\nThen came the Counting, at the Cross-roads, beneath the old stone king whose head they have struck from his shoulders. Would the people be joined unto Mordor, or no? Orcs stood about with blades bare, and the tally was written ere the first was asked. Those who would not choose were not counted, and are not seen again.\n\nThen they changed the names. Thou knowest the tale of Minas Ithil, the Tower of the Moon, whose white walls once caught the moonrise and gave it back to Gondor as a promise. I passed beneath it in the night. Its walls shine still, but with a pale light, like a candle among the dead. The flowers of its vale are white and lovely and smell of the grave. Minas Morgul they call it now, and the new name spreads like a stain in water. The milestones of the South Road are chiselled smooth and written over in red, and the children of the hills are taught that the old names were always lies. Some of them believe it.\n\nThere is a sickness in all of it. The wells taste of iron, and the leaves grey before their season. Worse is the Black Breath that passes from house to house, so that those who breathe it forget they were ever otherwise. It spreads like blight in the root, slowly and then not slowly. No wall has stayed it, and it crosses rivers as mist does. Kingsfoil grows by every road in Ithilien, yet no one there has the hands to wake its virtue.\n\nThy lords may tell thee that if Sauron is given this little, he will be content. Do not believe them. Such a hunger is not stilled by feeding.\n\nCarry my words to all who will listen. Elves and Men, the Dwarves beneath their mountains and the horse-lords of Rohan: all the free peoples of Middle-earth must stand together now, willing or no. The darkness asks no realm's leave before it enters. If we do not end it, it will consume all things.\n\nKeep thy children within the walls, my friend, and a lamp in thy window. Remember Ithilien as it was, and speak its true names aloud sometimes, so that they are not forgotten.\n\nAiya Eärendil elenion ancalima! Thine, while there is light, Faelion",
+      "author": "FuzzySec",
+      "author_name": "b33f | 🇺🇦✊",
+      "published_at": "2026-12-06T10:42:53+00:00",
+      "collected_at": "2026-12-07T02:34:15.476785+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 1,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 1015
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": true
+      }
+    },
+    {
+      "external_id": "2129526565541187584",
+      "url": "https://x.com/KitPloit/status/2129526565541187584",
+      "content": "lamda v10.15 — Android Full-Stack Device Control Platform: WebRTC/H.264 remote desktop, UI/OCR/image-matching automation, one-click MITM, built-in Frida, proxy/VPN/frp/P2P networking, MCP/Agent, 160+ APIs, designed for multi-device clusters and... https://t.co/l5xHPP6UWI https://t.co/GxHvSFzyIA",
+      "author": "KitPloit",
+      "author_name": "☣ KitPloit - Hacker Tools",
+      "published_at": "2026-12-06T10:41:12+00:00",
+      "collected_at": "2026-12-07T02:34:15.477235+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://ktp.sh/uJ241t4OEh"
+      ],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY2ZIHYXoAEcuCx.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 34,
+        "retweet_count": 3,
+        "reply_count": 3,
+        "view_count": 3236
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129523218029687264",
+      "url": "https://x.com/0xocdsec/status/2129523218029687264",
+      "content": "RT @meowkoteeq: people in cryptography be like:\noh yeah just use BomBom67-gay4218469-XQKFH#1280 (hybrid sklop1337m-wgUAAAGA9)",
+      "author": "0xocdsec",
+      "author_name": "︎",
+      "published_at": "2026-12-06T10:27:54+00:00",
+      "collected_at": "2026-12-07T02:34:15.477544+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 166,
+        "reply_count": 0,
+        "view_count": 33
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129523102690189518",
+      "url": "https://x.com/0xocdsec/status/2129523102690189518",
+      "content": "RT @lyq_sqsp: Okay, so if 256-bit ECC really breaks NOW, those MFs are getting f*cked too. https://t.co/r53I8Xm57E",
+      "author": "0xocdsec",
+      "author_name": "︎",
+      "published_at": "2026-12-06T10:27:26+00:00",
+      "collected_at": "2026-12-07T02:34:15.478083+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY1c1Mka8AEaXAx.jpg",
+          "https://pbs.twimg.com/media/HY1c1Mka8AEaXAx.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 1,
+        "reply_count": 0,
+        "view_count": 29
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": true
+      }
+    },
+    {
+      "external_id": "2129522857550233924",
+      "url": "https://x.com/0xocdsec/status/2129522857550233924",
+      "content": "RT @YosimetiSam2: @paulmillr because No Such Agency has a backdoor to p384",
+      "author": "0xocdsec",
+      "author_name": "︎",
+      "published_at": "2026-12-06T10:26:28+00:00",
+      "collected_at": "2026-12-07T02:34:22.842724+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 1,
+        "reply_count": 0,
+        "view_count": 31
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129522023676403901",
+      "url": "https://x.com/0xAsm0d3us/status/2129522023676403901",
+      "content": "a bunch of harness engineering sorcery I do to keep things token efficient. it's a very degenerate implementation, but it works for my usecase.   \n\n- 100% model driven, no scaffolding, just one 300 word system prompt. \n- just tool i.e. bash \n- entire context is just one JSON file, which the model edits itself (similar to https://t.co/7dKuW59eop)  \n- A smaller local model which keeps the JSON context file tidy and keeps summarizing in the background without losing many details.  \n- a codemode like implementation but in pure bash (technically it isn't a codemode, but behaves similarly)  \n- entire harness is stateless by nature, no db, no daemon, no plugin loader.  \n- a small tidy skill loader which throws away all the slop and only loads skills when they are truly needed \n- highly durable, run anyway, cloud, local, or compile it to WASM and insider browser \n- no sandboxing (it's all yolo)  \n\nThis is the base layer ^, I built my swarm system on top of it.   \n\nThe more capable the model is, the better the harness behaves as it is 100% model driven. Core is <2k lines, swarm system is 15k lines on top of it.",
+      "author": "0xAsm0d3us",
+      "author_name": "devansh ⚡️",
+      "published_at": "2026-12-06T10:23:09+00:00",
+      "collected_at": "2026-12-07T02:34:15.471085+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://microsoft.github.io/FreeHand/"
+      ],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 156,
+        "retweet_count": 8,
+        "reply_count": 10,
+        "view_count": 6410
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": true
+      }
+    },
+    {
+      "external_id": "2129521459743928772",
+      "url": "https://x.com/kernelstub/status/2129521459743928772",
+      "content": "Also will run trial for 1 day!",
+      "author": "kernelstub",
+      "author_name": "kernelstub (Prepakis Georgios)",
+      "published_at": "2026-12-06T10:20:55+00:00",
+      "collected_at": "2026-12-07T02:34:22.843667+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 5,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 320
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129520545310052819",
+      "url": "https://x.com/0xocdsec/status/2129520545310052819",
+      "content": "RT @TrinityAshcroft: https://t.co/dQAQkb48wD",
+      "author": "0xocdsec",
+      "author_name": "︎",
+      "published_at": "2026-12-06T10:17:17+00:00",
+      "collected_at": "2026-12-07T02:34:22.844175+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": [
+          "https://video.twimg.com/amplify_video/2128611021384282113/vid/avc1/1920x1080/PUPZOOjFjBnSlDzm.mp4?tag=29",
+          "https://video.twimg.com/amplify_video/2128611021384282113/vid/avc1/1920x1080/PUPZOOjFjBnSlDzm.mp4?tag=29"
+        ]
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 2068,
+        "reply_count": 0,
+        "view_count": 30
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129519773209743490",
+      "url": "https://x.com/0xocdsec/status/2129519773209743490",
+      "content": "RT @Defence_blog: A missile that weighs about as much as a laptop and a half. Spain's FOX is 3 kg and 90 cm long, and it's designed to be fired from small drones at targets up to 4 km away.\n\nSpecs here: https://t.co/q7qjTHdfan",
+      "author": "0xocdsec",
+      "author_name": "︎",
+      "published_at": "2026-12-06T10:14:13+00:00",
+      "collected_at": "2026-12-07T02:34:22.844803+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 29,
+        "reply_count": 0,
+        "view_count": 27
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129518507436171606",
+      "url": "https://x.com/0xocdsec/status/2129518507436171606",
+      "content": "RT @blackorbird: Security researcher's discovery that a second-hand Telstra 5G Modem 2, purchased from a Czech classifieds site, arrived pre-configured with a Tailscale backdoor that granted an unknown third party persistent remote access to the buyer's home network.‌\nhttps://t.co/viYETOdGPI https://t.co/z19HSfvcju",
+      "author": "0xocdsec",
+      "author_name": "︎",
+      "published_at": "2026-12-06T10:09:11+00:00",
+      "collected_at": "2026-12-07T02:34:22.845333+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HYxbn0VbcAEgvo4.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 18,
+        "reply_count": 0,
+        "view_count": 24
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129518459524403635",
+      "url": "https://x.com/0xocdsec/status/2129518459524403635",
+      "content": "RT @arkaydeus: We're in a terrible position with SSH right now. Ed448 was standardised years ago and it still isn't in OpenSSH. Over 10 years since Curve448 was published and you can't use it.\n\nYesterday OpenSSH switched its default to 384 bit ecdsa. It's an inferior curve to ed25519 but it's the only way to get from 256 to 384.\n\nWe wouldn't be here if OpenSSH supported ed448. It's ridiculous that we don't have the better curves in place years before we need them, for exactly the reason we're now seeing. Sometimes a curve gets weakened and you need to move quickly.\n\nApple is REALLY poor here too IMHO. Every Apple device uses OpenSSH and the version in the latest macOS:\n\n1. Doesn't support the hybrid keys that are now recommended, an approach Chrome was testing back in 2016\n\n2. Has an altered handshake order that puts the insecure option first, even though standard OpenSSH prefers the secure one\n\nThey could have pushed a macOS update this week reverting to the standard OpenSSH ordering. They could have updated to OpenSSH 10.6, which adds support for the new hybrid keys. Both have already been tested on millions of linux machines.\n\nThey haven't done it.",
+      "author": "0xocdsec",
+      "author_name": "︎",
+      "published_at": "2026-12-06T10:08:59+00:00",
+      "collected_at": "2026-12-07T02:34:22.845853+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 74,
+        "reply_count": 0,
+        "view_count": 25
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129516500138496348",
+      "url": "https://x.com/kernelstub/status/2129516500138496348",
+      "content": "Exciting news!\n\nOur agentic code auditing software, which has already helped us discover numerous 0-days and security vulnerabilities, is almost ready for release!\n\nWe’re aiming to launch by Friday.\n\nTo celebrate our first launch, we’re hosting a giveaway for our customers!\n\nAmong our subscribers, we’ll randomly select 5 lucky customers:\n\n2 will receive 6 months of Pro for FREE\n3 will receive 3 months of Pro for FREE\n\nHelp us spread the word!\nLike and repost this post, and share it with others to support us on our first launch. Every bit of support means a lot!\n\nMore details coming soon. Stay tuned!",
+      "author": "kernelstub",
+      "author_name": "kernelstub (Prepakis Georgios)",
+      "published_at": "2026-12-06T10:01:12+00:00",
+      "collected_at": "2026-12-07T02:34:22.843296+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 101,
+        "retweet_count": 26,
+        "reply_count": 18,
+        "view_count": 4390
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129504462750220506",
+      "url": "https://x.com/FuzzySec/status/2129504462750220506",
+      "content": "RT @MKinniment: OpenAI perplexity data shows a trend break in late 2025, but ECI doesn’t.\n\nWe (@slimshetty_ , @briangoodrich and I) wrote up a possible explanation: OpenAI models' ability to effectively use many tokens on benchmarks increased,  during a period when log perplexity changed little https://t.co/3OF0lCsVS6",
+      "author": "FuzzySec",
+      "author_name": "b33f | 🇺🇦✊",
+      "published_at": "2026-12-06T09:13:22+00:00",
+      "collected_at": "2026-12-07T02:34:22.846391+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY0qi2Aa0AATQfl.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 47,
+        "reply_count": 0,
+        "view_count": 131
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129492566303531357",
+      "url": "https://x.com/PentesterLab/status/2129492566303531357",
+      "content": "RT @Cyber_Wolfe01: &gt;wake up\n&gt;jump to the PC\n&gt;start doing Advent of Code Review\n&gt;SQLi in ruby? Seems interesting\nDay 6 of PentesterLab's Advent of Code Review. One snippet, one bug. Can you find the line? https://t.co/QB4jOMDiSs via @PentesterLab",
+      "author": "PentesterLab",
+      "author_name": "PentesterLab",
+      "published_at": "2026-12-06T08:26:06+00:00",
+      "collected_at": "2026-12-07T02:34:23.647338+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 1,
+        "reply_count": 0,
+        "view_count": 960
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129487901360832548",
+      "url": "https://x.com/domchell/status/2129487901360832548",
+      "content": "RT @Mandiant: Today, the @FBICyberBranch warned that threat actors are deploying agentic offensive frameworks like ARTEX to automate intrusions at machine speed.\n\nMandiant and GTIG are seeing this in incident response engagements. Five layers to prioritize right now:\n\n1️⃣ Protect control planes: Restrict cloud admin APIs, consoles, SCM, and CI/CD interfaces to trusted networks, and disable unnecessary basic publishing auth.\n\n2️⃣ Restrict identities and keys: Replace static secrets with short-lived, least-privilege workload credentials, and enforce federation and IAM conditions.\n\n3️⃣ Harden configurations: Run continuous vulnerability scanning and block internet-facing workloads from initiating unnecessary internal auth protocols (Kerberos, NTLM, LDAP, SMB, WinRM, RDP).\n\n4️⃣ Strengthen app protections: Add rate limits, recipient limits, and abuse controls to high-impact business APIs and notification channels.\n\n5️⃣ Detect behavioral change: Monitor management APIs, programmatic identities, and cloud storage for 2–25 second execution bursts, permission dry-runs, sub-second test writes/deletes, and noisy iterative trial-and-error logs.\n\nHardening guide & ARTEX analysis: https://t.co/aJmPbi4GQT\n\nGTIG’s Threat Tracker (CAIRN, PentAGI & automated n-day exploitation): https://t.co/BgngvplXAp\n\nFBI IC3 advisory: https://t.co/RLYFQB0aE4",
+      "author": "domchell",
+      "author_name": "Dominic Chell 👻",
+      "published_at": "2026-12-06T08:07:34+00:00",
+      "collected_at": "2026-12-07T02:34:23.647914+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HYzxxevXMAAuwy3.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 127,
+        "reply_count": 0,
+        "view_count": 87
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129486188339671355",
+      "url": "https://x.com/KitPloit/status/2129486188339671355",
+      "content": "playwright-blocker — A plugin library for any Playwright-based library that allows blocking ads, domains, and resource types through injectors. https://t.co/CMO21TdgUC https://t.co/GmfIo5bMyx",
+      "author": "KitPloit",
+      "author_name": "☣ KitPloit - Hacker Tools",
+      "published_at": "2026-12-06T08:00:45+00:00",
+      "collected_at": "2026-12-07T02:34:23.648328+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://ktp.sh/8K4T57Jpwd"
+      ],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HY10Z2qX0AAi8mb.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 10,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 2033
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2129478774773469486",
+      "url": "https://x.com/cyb3rops/status/2129478774773469486",
+      "content": "RT @abbeyroad1124: They don't need to crack cryptography to read internet traffic. They have the CA root certs by law. They read everything because they have relationships with the companies that make the core routers that are the backbone of the internet and relationships with Mozilla, Microsoft, and Apple. They \"own\" the software at the client end and in the middle, by law since congressional acts passes after the WTC attacks under Bush. All of this is public information.",
+      "author": "cyb3rops",
+      "author_name": "Florian Roth ⚡️",
+      "published_at": "2026-12-06T07:31:18+00:00",
+      "collected_at": "2026-12-07T02:34:23.648653+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 15,
+        "reply_count": 0,
+        "view_count": 1055
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    }
+  ]
+}
