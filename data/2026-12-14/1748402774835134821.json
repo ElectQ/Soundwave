@@ -1,0 +1,4526 @@
+{
+  "date": "2026-12-14",
+  "list_id": "1748402774835134821",
+  "list_name": "sec_list",
+  "crawled_at": "2026-12-14T09:30:42.733491+00:00",
+  "count": 31,
+  "tweets": [
+    {
+      "id": "2132404747261165620",
+      "list_name": "sec_list",
+      "author_handle": "0xAsm0d3us",
+      "author_name": "devansh ⚡️",
+      "content": "This was probably one of the most impactful findings shinigami's earliest version produced, it was still v early back then, and I was just testing out the first version. \n\nUnauthenticated Remote Code Execution in Gemini CLI CI/CD Workflows (CVSS 10.0)\n\nMalicious PR (.gemini/.env) → headless CI auto-trusts workspace → env loaded → command injection in launcher → pre-sandbox host RCE",
+      "url": "https://x.com/0xAsm0d3us/status/2132404747261165620",
+      "published_at": "2026-12-14 09:18:04+00:00",
+      "collected_at": "2026-12-14 09:30:37.767907+00:00",
+      "like_count": 11,
+      "retweet_count": 0,
+      "reply_count": 4,
+      "view_count": 364,
+      "hashtags": [],
+      "urls": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HZfSrC3asAAImmc.jpg"
+        ],
+        "videos": [],
+        "thumbnails": []
+      },
+      "is_retweet": false,
+      "is_quote": true,
+      "raw": {
+        "id": 2132404747261165620,
+        "id_str": "2132404747261165620",
+        "url": "https://x.com/0xAsm0d3us/status/2132404747261165620",
+        "date": "2026-12-14 09:18:04+00:00",
+        "user": {
+          "id": 1211536002382041088,
+          "id_str": "1211536002382041088",
+          "url": "https://x.com/0xAsm0d3us",
+          "username": "0xAsm0d3us",
+          "displayname": "devansh ⚡️",
+          "rawDescription": "staff security researcher, polymath’ing",
+          "created": "2019-12-30 06:34:43+00:00",
+          "followersCount": 18860,
+          "friendsCount": 4236,
+          "statusesCount": 2125,
+          "favouritesCount": 6847,
+          "listedCount": 0,
+          "mediaCount": 597,
+          "location": "📍blr/himalayas",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/2108155925416820737/WM9_SbBg_normal.jpg",
+          "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1211536002382041088/1689832036",
+          "protected": false,
+          "verified": false,
+          "blue": true,
+          "blueType": null,
+          "descriptionLinks": [
+            {
+              "url": "https://devansh.bearblog.dev/",
+              "text": "devansh.bearblog.dev",
+              "tcourl": "https://t.co/z5peYAUolS"
+            }
+          ],
+          "pinnedIds": [
+            2095479505100145004
+          ],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "en",
+        "rawContent": "This was probably one of the most impactful findings shinigami's earliest version produced, it was still v early back then, and I was just testing out the first version. \n\nUnauthenticated Remote Code Execution in Gemini CLI CI/CD Workflows (CVSS 10.0)\n\nMalicious PR (.gemini/.env) → headless CI auto-trusts workspace → env loaded → command injection in launcher → pre-sandbox host RCE",
+        "replyCount": 4,
+        "retweetCount": 0,
+        "likeCount": 11,
+        "quoteCount": 0,
+        "bookmarkedCount": 1,
+        "conversationId": 2132404747261165620,
+        "conversationIdStr": "2132404747261165620",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [],
+        "links": [],
+        "media": {
+          "photos": [
+            {
+              "url": "https://pbs.twimg.com/media/HZfSrC3asAAImmc.jpg"
+            }
+          ],
+          "videos": [],
+          "animated": []
+        },
+        "viewCount": 364,
+        "retweetedTweet": null,
+        "quotedTweet": {
+          "id": 2129500981662810256,
+          "id_str": "2129500981662810256",
+          "url": "https://x.com/0xAsm0d3us/status/2129500981662810256",
+          "date": "2026-12-06 08:59:32+00:00",
+          "user": {
+            "id": 1211536002382041088,
+            "id_str": "1211536002382041088",
+            "url": "https://x.com/0xAsm0d3us",
+            "username": "0xAsm0d3us",
+            "displayname": "devansh ⚡️",
+            "rawDescription": "staff security researcher, polymath’ing",
+            "created": "2019-12-30 06:34:43+00:00",
+            "followersCount": 18860,
+            "friendsCount": 4236,
+            "statusesCount": 2125,
+            "favouritesCount": 6847,
+            "listedCount": 0,
+            "mediaCount": 597,
+            "location": "📍blr/himalayas",
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/2108155925416820737/WM9_SbBg_normal.jpg",
+            "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1211536002382041088/1689832036",
+            "protected": false,
+            "verified": false,
+            "blue": true,
+            "blueType": null,
+            "descriptionLinks": [
+              {
+                "url": "https://devansh.bearblog.dev/",
+                "text": "devansh.bearblog.dev",
+                "tcourl": "https://t.co/z5peYAUolS"
+              }
+            ],
+            "pinnedIds": [
+              2095479505100145004
+            ],
+            "_type": "snscrape.modules.twitter.User"
+          },
+          "lang": "en",
+          "rawContent": "oh, harness doesn't matter? My harness with deepseek-v4.1-flash is on par with Astra/Opus/Mythos (and even beating them sometimes) on recall % (precision is still an issue, but a more capable model for verification solves it). \n\nPushing test-time compute to it's limit + self-coordinating swarm system really is the way. In last ~6 months I have probably made a dozen harnesses and discarded them till I landed on this implemented which works really work. Will share some of the findings it produced in real and important codebases v soon. \n\nOh btw, I named my swarm system \"shinigami\" for obv reasons.",
+          "replyCount": 14,
+          "retweetCount": 5,
+          "likeCount": 174,
+          "quoteCount": 1,
+          "bookmarkedCount": 117,
+          "conversationId": 2129500981662810256,
+          "conversationIdStr": "2129500981662810256",
+          "hashtags": [],
+          "cashtags": [],
+          "mentionedUsers": [],
+          "links": [],
+          "media": {
+            "photos": [
+              {
+                "url": "https://pbs.twimg.com/media/HY2BjowbkAA_86f.jpg"
+              }
+            ],
+            "videos": [],
+            "animated": []
+          },
+          "viewCount": 37686,
+          "retweetedTweet": null,
+          "quotedTweet": null,
+          "place": null,
+          "coordinates": null,
+          "inReplyToTweetId": null,
+          "inReplyToTweetIdStr": null,
+          "inReplyToUser": null,
+          "source": null,
+          "sourceUrl": null,
+          "sourceLabel": null,
+          "card": null,
+          "possibly_sensitive": false,
+          "isQuoteStatus": false,
+          "isTranslatable": false,
+          "displayTextRange": [
+            0,
+            270
+          ],
+          "inReplyToScreenName": null,
+          "editControl": {
+            "edit_tweet_ids": [
+              "2129500981662810256"
+            ],
+            "editable_until_msecs": "1796551172000",
+            "edits_remaining": "5",
+            "is_edit_eligible": true
+          },
+          "voiceInfo": null,
+          "_type": "snscrape.modules.twitter.Tweet"
+        },
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": null,
+        "inReplyToTweetIdStr": null,
+        "inReplyToUser": null,
+        "source": null,
+        "sourceUrl": null,
+        "sourceLabel": null,
+        "card": null,
+        "possibly_sensitive": false,
+        "isQuoteStatus": true,
+        "isTranslatable": false,
+        "displayTextRange": [
+          0,
+          280
+        ],
+        "inReplyToScreenName": null,
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132404747261165620"
+          ],
+          "editable_until_msecs": "1797243484000",
+          "edits_remaining": "5",
+          "is_edit_eligible": false
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    },
+    {
+      "id": "2132404977960423433",
+      "list_name": "sec_list",
+      "author_handle": "0xAsm0d3us",
+      "author_name": "devansh ⚡️",
+      "content": "btw it was assigned, CVE-2026-12537\n\nhttps://t.co/Vvoo3wW5RO",
+      "url": "https://x.com/0xAsm0d3us/status/2132404977960423433",
+      "published_at": "2026-12-14 09:18:59+00:00",
+      "collected_at": "2026-12-14 09:30:37.768345+00:00",
+      "like_count": 1,
+      "retweet_count": 0,
+      "reply_count": 1,
+      "view_count": 40,
+      "hashtags": [],
+      "urls": [
+        "https://www.cve.org/CVERecord?id=CVE-2026-12537"
+      ],
+      "media": {
+        "photos": [],
+        "videos": [],
+        "thumbnails": []
+      },
+      "is_retweet": false,
+      "is_quote": false,
+      "raw": {
+        "id": 2132404977960423433,
+        "id_str": "2132404977960423433",
+        "url": "https://x.com/0xAsm0d3us/status/2132404977960423433",
+        "date": "2026-12-14 09:18:59+00:00",
+        "user": {
+          "id": 1211536002382041088,
+          "id_str": "1211536002382041088",
+          "url": "https://x.com/0xAsm0d3us",
+          "username": "0xAsm0d3us",
+          "displayname": "devansh ⚡️",
+          "rawDescription": "staff security researcher, polymath’ing",
+          "created": "2019-12-30 06:34:43+00:00",
+          "followersCount": 18860,
+          "friendsCount": 4236,
+          "statusesCount": 2125,
+          "favouritesCount": 6847,
+          "listedCount": 0,
+          "mediaCount": 597,
+          "location": "📍blr/himalayas",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/2108155925416820737/WM9_SbBg_normal.jpg",
+          "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1211536002382041088/1689832036",
+          "protected": false,
+          "verified": false,
+          "blue": true,
+          "blueType": null,
+          "descriptionLinks": [
+            {
+              "url": "https://devansh.bearblog.dev/",
+              "text": "devansh.bearblog.dev",
+              "tcourl": "https://t.co/z5peYAUolS"
+            }
+          ],
+          "pinnedIds": [
+            2095479505100145004
+          ],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "en",
+        "rawContent": "btw it was assigned, CVE-2026-12537\n\nhttps://t.co/Vvoo3wW5RO",
+        "replyCount": 1,
+        "retweetCount": 0,
+        "likeCount": 1,
+        "quoteCount": 0,
+        "bookmarkedCount": 0,
+        "conversationId": 2132404747261165620,
+        "conversationIdStr": "2132404747261165620",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [],
+        "links": [
+          {
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-12537",
+            "text": "cve.org/CVERecord?id=C…",
+            "tcourl": "https://t.co/Vvoo3wW5RO"
+          }
+        ],
+        "media": {
+          "photos": [],
+          "videos": [],
+          "animated": []
+        },
+        "viewCount": 40,
+        "retweetedTweet": null,
+        "quotedTweet": null,
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": 2132404747261165620,
+        "inReplyToTweetIdStr": "2132404747261165620",
+        "inReplyToUser": {
+          "id": 1211536002382041088,
+          "id_str": "1211536002382041088",
+          "username": "0xAsm0d3us",
+          "displayname": "devansh ⚡️",
+          "_type": "snscrape.modules.twitter.UserRef"
+        },
+        "source": null,
+        "sourceUrl": null,
+        "sourceLabel": null,
+        "card": null,
+        "possibly_sensitive": false,
+        "isQuoteStatus": false,
+        "isTranslatable": false,
+        "displayTextRange": [
+          0,
+          60
+        ],
+        "inReplyToScreenName": "0xAsm0d3us",
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132404977960423433"
+          ],
+          "editable_until_msecs": "1797243539000",
+          "edits_remaining": "5",
+          "is_edit_eligible": false
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    },
+    {
+      "id": "2132405386649186366",
+      "list_name": "sec_list",
+      "author_handle": "0xAsm0d3us",
+      "author_name": "devansh ⚡️",
+      "content": "back then I was not using deepseek models, it was some cheap flash-style model I don't even recall now.",
+      "url": "https://x.com/0xAsm0d3us/status/2132405386649186366",
+      "published_at": "2026-12-14 09:20:37+00:00",
+      "collected_at": "2026-12-14 09:30:37.768602+00:00",
+      "like_count": 1,
+      "retweet_count": 0,
+      "reply_count": 0,
+      "view_count": 47,
+      "hashtags": [],
+      "urls": [],
+      "media": {
+        "photos": [],
+        "videos": [],
+        "thumbnails": []
+      },
+      "is_retweet": false,
+      "is_quote": false,
+      "raw": {
+        "id": 2132405386649186366,
+        "id_str": "2132405386649186366",
+        "url": "https://x.com/0xAsm0d3us/status/2132405386649186366",
+        "date": "2026-12-14 09:20:37+00:00",
+        "user": {
+          "id": 1211536002382041088,
+          "id_str": "1211536002382041088",
+          "url": "https://x.com/0xAsm0d3us",
+          "username": "0xAsm0d3us",
+          "displayname": "devansh ⚡️",
+          "rawDescription": "staff security researcher, polymath’ing",
+          "created": "2019-12-30 06:34:43+00:00",
+          "followersCount": 18860,
+          "friendsCount": 4236,
+          "statusesCount": 2125,
+          "favouritesCount": 6847,
+          "listedCount": 0,
+          "mediaCount": 597,
+          "location": "📍blr/himalayas",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/2108155925416820737/WM9_SbBg_normal.jpg",
+          "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1211536002382041088/1689832036",
+          "protected": false,
+          "verified": false,
+          "blue": true,
+          "blueType": null,
+          "descriptionLinks": [
+            {
+              "url": "https://devansh.bearblog.dev/",
+              "text": "devansh.bearblog.dev",
+              "tcourl": "https://t.co/z5peYAUolS"
+            }
+          ],
+          "pinnedIds": [
+            2095479505100145004
+          ],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "en",
+        "rawContent": "back then I was not using deepseek models, it was some cheap flash-style model I don't even recall now.",
+        "replyCount": 0,
+        "retweetCount": 0,
+        "likeCount": 1,
+        "quoteCount": 0,
+        "bookmarkedCount": 0,
+        "conversationId": 2132404747261165620,
+        "conversationIdStr": "2132404747261165620",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [],
+        "links": [],
+        "media": {
+          "photos": [],
+          "videos": [],
+          "animated": []
+        },
+        "viewCount": 47,
+        "retweetedTweet": null,
+        "quotedTweet": null,
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": 2132404977960423433,
+        "inReplyToTweetIdStr": "2132404977960423433",
+        "inReplyToUser": {
+          "id": 1211536002382041088,
+          "id_str": "1211536002382041088",
+          "username": "0xAsm0d3us",
+          "displayname": "devansh ⚡️",
+          "_type": "snscrape.modules.twitter.UserRef"
+        },
+        "source": null,
+        "sourceUrl": null,
+        "sourceLabel": null,
+        "card": null,
+        "possibly_sensitive": null,
+        "isQuoteStatus": false,
+        "isTranslatable": false,
+        "displayTextRange": [
+          0,
+          103
+        ],
+        "inReplyToScreenName": "0xAsm0d3us",
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132405386649186366"
+          ],
+          "editable_until_msecs": "1797243637000",
+          "edits_remaining": "5",
+          "is_edit_eligible": false
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    },
+    {
+      "id": "2132405371583299740",
+      "list_name": "sec_list",
+      "author_handle": "5mukx",
+      "author_name": "Smukx.E",
+      "content": "Deep into the SunBurst Attack\n\nBlog:- https://t.co/OPQZHuKZYU",
+      "url": "https://x.com/5mukx/status/2132405371583299740",
+      "published_at": "2026-12-14 09:20:33+00:00",
+      "collected_at": "2026-12-14 09:30:37.768967+00:00",
+      "like_count": 6,
+      "retweet_count": 0,
+      "reply_count": 0,
+      "view_count": 318,
+      "hashtags": [],
+      "urls": [
+        "https://research.checkpoint.com/2021/deep-into-the-sunburst-attack"
+      ],
+      "media": {
+        "photos": [],
+        "videos": [],
+        "thumbnails": []
+      },
+      "is_retweet": false,
+      "is_quote": true,
+      "raw": {
+        "id": 2132405371583299740,
+        "id_str": "2132405371583299740",
+        "url": "https://x.com/5mukx/status/2132405371583299740",
+        "date": "2026-12-14 09:20:33+00:00",
+        "user": {
+          "id": 1601163325198389248,
+          "id_str": "1601163325198389248",
+          "url": "https://x.com/5mukx",
+          "username": "5mukx",
+          "displayname": "Smukx.E",
+          "rawDescription": "Adversary Simulation & Malware Research Lead | Creator of Vanguard Framework | Malware Developer | 22 Y/o...",
+          "created": "2022-12-09 10:34:32+00:00",
+          "followersCount": 27088,
+          "friendsCount": 219,
+          "statusesCount": 6508,
+          "favouritesCount": 20893,
+          "listedCount": 0,
+          "mediaCount": 2219,
+          "location": "Kernel Land",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/2091240145597149184/VgritadL_normal.jpg",
+          "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1601163325198389248/1787425266",
+          "protected": false,
+          "verified": false,
+          "blue": true,
+          "blueType": null,
+          "descriptionLinks": [
+            {
+              "url": "https://git.smukx.site",
+              "text": "git.smukx.site",
+              "tcourl": "https://t.co/uLUg1Ttt5Q"
+            }
+          ],
+          "pinnedIds": [
+            1927796297123221904
+          ],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "en",
+        "rawContent": "Deep into the SunBurst Attack\n\nBlog:- https://t.co/OPQZHuKZYU",
+        "replyCount": 0,
+        "retweetCount": 0,
+        "likeCount": 6,
+        "quoteCount": 0,
+        "bookmarkedCount": 1,
+        "conversationId": 2132405371583299740,
+        "conversationIdStr": "2132405371583299740",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [],
+        "links": [
+          {
+            "url": "https://research.checkpoint.com/2021/deep-into-the-sunburst-attack",
+            "text": "research.checkpoint.com/2021/deep-into…",
+            "tcourl": "https://t.co/OPQZHuKZYU"
+          }
+        ],
+        "media": {
+          "photos": [],
+          "videos": [],
+          "animated": []
+        },
+        "viewCount": 318,
+        "retweetedTweet": null,
+        "quotedTweet": {
+          "id": 2132295224139337913,
+          "id_str": "2132295224139337913",
+          "url": "https://x.com/stvemillertime/status/2132295224139337913",
+          "date": "2026-12-14 02:02:52+00:00",
+          "user": {
+            "id": 19564532,
+            "id_str": "19564532",
+            "url": "https://x.com/stvemillertime",
+            "username": "stvemillertime",
+            "displayname": "Steve YARA Synapse Miller",
+            "rawDescription": "wizard with a technical staff @greynoiseio\n\nwriting & sharing on adversary tradecraft, malware, threat detection, cyber-physical intel and all things #yara",
+            "created": "2009-01-26 23:03:07+00:00",
+            "followersCount": 18102,
+            "friendsCount": 1309,
+            "statusesCount": 5678,
+            "favouritesCount": 19879,
+            "listedCount": 0,
+            "mediaCount": 818,
+            "location": "121.5mhz",
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1527475007235948554/cBGfY5mU_normal.jpg",
+            "profileBannerUrl": "https://pbs.twimg.com/profile_banners/19564532/1533880954",
+            "protected": false,
+            "verified": false,
+            "blue": false,
+            "blueType": null,
+            "descriptionLinks": [
+              {
+                "url": "https://bsky.app/profile/stvemillertime.bsky.social",
+                "text": "bsky.app/profile/stvemi…",
+                "tcourl": "https://t.co/IfNYo2uDb4"
+              }
+            ],
+            "pinnedIds": [],
+            "_type": "snscrape.modules.twitter.User"
+          },
+          "lang": "en",
+          "rawContent": "Six years since SUNBURST and SolarWinds",
+          "replyCount": 2,
+          "retweetCount": 4,
+          "likeCount": 42,
+          "quoteCount": 0,
+          "bookmarkedCount": 1,
+          "conversationId": 2132295224139337913,
+          "conversationIdStr": "2132295224139337913",
+          "hashtags": [],
+          "cashtags": [],
+          "mentionedUsers": [],
+          "links": [],
+          "media": {
+            "photos": [],
+            "videos": [],
+            "animated": []
+          },
+          "viewCount": 2044,
+          "retweetedTweet": null,
+          "quotedTweet": null,
+          "place": null,
+          "coordinates": null,
+          "inReplyToTweetId": null,
+          "inReplyToTweetIdStr": null,
+          "inReplyToUser": null,
+          "source": null,
+          "sourceUrl": null,
+          "sourceLabel": null,
+          "card": null,
+          "possibly_sensitive": null,
+          "isQuoteStatus": false,
+          "isTranslatable": false,
+          "displayTextRange": [
+            0,
+            39
+          ],
+          "inReplyToScreenName": null,
+          "editControl": {
+            "edit_tweet_ids": [
+              "2132295224139337913"
+            ],
+            "editable_until_msecs": "1797217372000",
+            "edits_remaining": "5",
+            "is_edit_eligible": true
+          },
+          "voiceInfo": null,
+          "_type": "snscrape.modules.twitter.Tweet"
+        },
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": null,
+        "inReplyToTweetIdStr": null,
+        "inReplyToUser": null,
+        "source": null,
+        "sourceUrl": null,
+        "sourceLabel": null,
+        "card": {
+          "title": "Deep into the SunBurst Attack - Check Point Research",
+          "description": "By Lior Sonntag During the week of December 13th, we witnessed what many are calling one of the biggest cyberattacks in recent times.  SunBurst, the malware installed on SolarWinds’ Orion product,...",
+          "vanityUrl": "research.checkpoint.com",
+          "url": "https://t.co/OPQZHuKZYU",
+          "photo": {
+            "url": "https://pbs.twimg.com/card_img/2132405500939730944/VnQMiLpc?format=jpg&name=orig"
+          },
+          "video": null,
+          "_type": "summary"
+        },
+        "possibly_sensitive": false,
+        "isQuoteStatus": true,
+        "isTranslatable": false,
+        "displayTextRange": [
+          0,
+          61
+        ],
+        "inReplyToScreenName": null,
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132405371583299740"
+          ],
+          "editable_until_msecs": "1797243633000",
+          "edits_remaining": "5",
+          "is_edit_eligible": true
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    },
+    {
+      "id": "2132404257131520156",
+      "list_name": "sec_list",
+      "author_handle": "5mukx",
+      "author_name": "Smukx.E",
+      "content": "Hmmm. Interesting Chinese repo: Local security review workbench for Android apps and backend APIs\n\nhttps://t.co/sWllzCXs5x https://t.co/jTte47mAv5",
+      "url": "https://x.com/5mukx/status/2132404257131520156",
+      "published_at": "2026-12-14 09:16:07+00:00",
+      "collected_at": "2026-12-14 09:30:37.769311+00:00",
+      "like_count": 4,
+      "retweet_count": 0,
+      "reply_count": 0,
+      "view_count": 342,
+      "hashtags": [],
+      "urls": [
+        "https://github.com/Seren0721/Biaz.git"
+      ],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HZfSIIma0AE0ClJ.jpg",
+          "https://pbs.twimg.com/media/HZfSOriaYAAVFiw.jpg"
+        ],
+        "videos": [],
+        "thumbnails": []
+      },
+      "is_retweet": false,
+      "is_quote": false,
+      "raw": {
+        "id": 2132404257131520156,
+        "id_str": "2132404257131520156",
+        "url": "https://x.com/5mukx/status/2132404257131520156",
+        "date": "2026-12-14 09:16:07+00:00",
+        "user": {
+          "id": 1601163325198389248,
+          "id_str": "1601163325198389248",
+          "url": "https://x.com/5mukx",
+          "username": "5mukx",
+          "displayname": "Smukx.E",
+          "rawDescription": "Adversary Simulation & Malware Research Lead | Creator of Vanguard Framework | Malware Developer | 22 Y/o...",
+          "created": "2022-12-09 10:34:32+00:00",
+          "followersCount": 27088,
+          "friendsCount": 219,
+          "statusesCount": 6508,
+          "favouritesCount": 20893,
+          "listedCount": 0,
+          "mediaCount": 2219,
+          "location": "Kernel Land",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/2091240145597149184/VgritadL_normal.jpg",
+          "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1601163325198389248/1787425266",
+          "protected": false,
+          "verified": false,
+          "blue": true,
+          "blueType": null,
+          "descriptionLinks": [
+            {
+              "url": "https://git.smukx.site",
+              "text": "git.smukx.site",
+              "tcourl": "https://t.co/uLUg1Ttt5Q"
+            }
+          ],
+          "pinnedIds": [
+            1927796297123221904
+          ],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "en",
+        "rawContent": "Hmmm. Interesting Chinese repo: Local security review workbench for Android apps and backend APIs\n\nhttps://t.co/sWllzCXs5x https://t.co/jTte47mAv5",
+        "replyCount": 0,
+        "retweetCount": 0,
+        "likeCount": 4,
+        "quoteCount": 0,
+        "bookmarkedCount": 2,
+        "conversationId": 2132404257131520156,
+        "conversationIdStr": "2132404257131520156",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [],
+        "links": [
+          {
+            "url": "https://github.com/Seren0721/Biaz.git",
+            "text": "github.com/Seren0721/Biaz…",
+            "tcourl": "https://t.co/sWllzCXs5x"
+          }
+        ],
+        "media": {
+          "photos": [
+            {
+              "url": "https://pbs.twimg.com/media/HZfSIIma0AE0ClJ.jpg"
+            },
+            {
+              "url": "https://pbs.twimg.com/media/HZfSOriaYAAVFiw.jpg"
+            }
+          ],
+          "videos": [],
+          "animated": []
+        },
+        "viewCount": 342,
+        "retweetedTweet": null,
+        "quotedTweet": null,
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": null,
+        "inReplyToTweetIdStr": null,
+        "inReplyToUser": null,
+        "source": null,
+        "sourceUrl": null,
+        "sourceLabel": null,
+        "card": null,
+        "possibly_sensitive": false,
+        "isQuoteStatus": false,
+        "isTranslatable": false,
+        "displayTextRange": [
+          0,
+          122
+        ],
+        "inReplyToScreenName": null,
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132404257131520156"
+          ],
+          "editable_until_msecs": "1797243367000",
+          "edits_remaining": "5",
+          "is_edit_eligible": true
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    },
+    {
+      "id": "2132395296344940637",
+      "list_name": "sec_list",
+      "author_handle": "5mukx",
+      "author_name": "Smukx.E",
+      "content": "We are hiring Red team operator at @zerotracelab. Interested operators can dm at @zerotracelab or can apply here: \n\nhttps://t.co/WTXYtjG6Nf",
+      "url": "https://x.com/5mukx/status/2132395296344940637",
+      "published_at": "2026-12-14 08:40:31+00:00",
+      "collected_at": "2026-12-14 09:30:37.769493+00:00",
+      "like_count": 24,
+      "retweet_count": 2,
+      "reply_count": 5,
+      "view_count": 1232,
+      "hashtags": [],
+      "urls": [
+        "https://www.linkedin.com/jobs/view/4500125220"
+      ],
+      "media": {
+        "photos": [],
+        "videos": [],
+        "thumbnails": []
+      },
+      "is_retweet": false,
+      "is_quote": false,
+      "raw": {
+        "id": 2132395296344940637,
+        "id_str": "2132395296344940637",
+        "url": "https://x.com/5mukx/status/2132395296344940637",
+        "date": "2026-12-14 08:40:31+00:00",
+        "user": {
+          "id": 1601163325198389248,
+          "id_str": "1601163325198389248",
+          "url": "https://x.com/5mukx",
+          "username": "5mukx",
+          "displayname": "Smukx.E",
+          "rawDescription": "Adversary Simulation & Malware Research Lead | Creator of Vanguard Framework | Malware Developer | 22 Y/o...",
+          "created": "2022-12-09 10:34:32+00:00",
+          "followersCount": 27088,
+          "friendsCount": 219,
+          "statusesCount": 6508,
+          "favouritesCount": 20893,
+          "listedCount": 0,
+          "mediaCount": 2219,
+          "location": "Kernel Land",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/2091240145597149184/VgritadL_normal.jpg",
+          "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1601163325198389248/1787425266",
+          "protected": false,
+          "verified": false,
+          "blue": true,
+          "blueType": null,
+          "descriptionLinks": [
+            {
+              "url": "https://git.smukx.site",
+              "text": "git.smukx.site",
+              "tcourl": "https://t.co/uLUg1Ttt5Q"
+            }
+          ],
+          "pinnedIds": [
+            1927796297123221904
+          ],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "en",
+        "rawContent": "We are hiring Red team operator at @zerotracelab. Interested operators can dm at @zerotracelab or can apply here: \n\nhttps://t.co/WTXYtjG6Nf",
+        "replyCount": 5,
+        "retweetCount": 2,
+        "likeCount": 24,
+        "quoteCount": 0,
+        "bookmarkedCount": 8,
+        "conversationId": 2132395296344940637,
+        "conversationIdStr": "2132395296344940637",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [
+          {
+            "id": 1894309113003204608,
+            "id_str": "1894309113003204608",
+            "username": "zerotracelab",
+            "displayname": "ZEROTRACE LAB",
+            "_type": "snscrape.modules.twitter.UserRef"
+          },
+          {
+            "id": 1894309113003204608,
+            "id_str": "1894309113003204608",
+            "username": "zerotracelab",
+            "displayname": "ZEROTRACE LAB",
+            "_type": "snscrape.modules.twitter.UserRef"
+          }
+        ],
+        "links": [
+          {
+            "url": "https://www.linkedin.com/jobs/view/4500125220",
+            "text": "linkedin.com/jobs/view/4500…",
+            "tcourl": "https://t.co/WTXYtjG6Nf"
+          }
+        ],
+        "media": {
+          "photos": [],
+          "videos": [],
+          "animated": []
+        },
+        "viewCount": 1232,
+        "retweetedTweet": null,
+        "quotedTweet": null,
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": null,
+        "inReplyToTweetIdStr": null,
+        "inReplyToUser": null,
+        "source": null,
+        "sourceUrl": null,
+        "sourceLabel": null,
+        "card": null,
+        "possibly_sensitive": false,
+        "isQuoteStatus": false,
+        "isTranslatable": false,
+        "displayTextRange": [
+          0,
+          139
+        ],
+        "inReplyToScreenName": null,
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132395296344940637"
+          ],
+          "editable_until_msecs": "1797241231000",
+          "edits_remaining": "5",
+          "is_edit_eligible": true
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    },
+    {
+      "id": "2132404083562590381",
+      "list_name": "sec_list",
+      "author_handle": "0xpwnie",
+      "author_name": "𝕣4𝕪_𝕡3𝕟𝕓3𝕣",
+      "content": "@5mukx @zerotracelab @SpiderMorpheus",
+      "url": "https://x.com/0xpwnie/status/2132404083562590381",
+      "published_at": "2026-12-14 09:15:26+00:00",
+      "collected_at": "2026-12-14 09:30:37.769819+00:00",
+      "like_count": 1,
+      "retweet_count": 0,
+      "reply_count": 1,
+      "view_count": 41,
+      "hashtags": [],
+      "urls": [],
+      "media": {
+        "photos": [],
+        "videos": [],
+        "thumbnails": []
+      },
+      "is_retweet": false,
+      "is_quote": false,
+      "raw": {
+        "id": 2132404083562590381,
+        "id_str": "2132404083562590381",
+        "url": "https://x.com/0xpwnie/status/2132404083562590381",
+        "date": "2026-12-14 09:15:26+00:00",
+        "user": {
+          "id": 1635049512682094598,
+          "id_str": "1635049512682094598",
+          "url": "https://x.com/0xpwnie",
+          "username": "0xpwnie",
+          "displayname": "𝕣4𝕪_𝕡3𝕟𝕓3𝕣",
+          "rawDescription": "low-level like underground like under-the-hood.",
+          "created": "2023-03-12 22:47:49+00:00",
+          "followersCount": 6964,
+          "friendsCount": 919,
+          "statusesCount": 15694,
+          "favouritesCount": 111223,
+          "listedCount": 0,
+          "mediaCount": 1048,
+          "location": "Hueco Mundo ",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/2107160295143559169/Rm7-Re2i_normal.jpg",
+          "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1635049512682094598/1776556852",
+          "protected": false,
+          "verified": false,
+          "blue": true,
+          "blueType": null,
+          "descriptionLinks": [],
+          "pinnedIds": [
+            2056401654501568910
+          ],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "qam",
+        "rawContent": "@5mukx @zerotracelab @SpiderMorpheus",
+        "replyCount": 1,
+        "retweetCount": 0,
+        "likeCount": 1,
+        "quoteCount": 0,
+        "bookmarkedCount": 0,
+        "conversationId": 2132395296344940637,
+        "conversationIdStr": "2132395296344940637",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [
+          {
+            "id": 1601163325198389248,
+            "id_str": "1601163325198389248",
+            "username": "5mukx",
+            "displayname": "Smukx.E",
+            "_type": "snscrape.modules.twitter.UserRef"
+          },
+          {
+            "id": 1894309113003204608,
+            "id_str": "1894309113003204608",
+            "username": "zerotracelab",
+            "displayname": "ZEROTRACE LAB",
+            "_type": "snscrape.modules.twitter.UserRef"
+          },
+          {
+            "id": 1636563726454095872,
+            "id_str": "1636563726454095872",
+            "username": "SpiderMorpheus",
+            "displayname": "SpiderM_*^!",
+            "_type": "snscrape.modules.twitter.UserRef"
+          }
+        ],
+        "links": [],
+        "media": {
+          "photos": [],
+          "videos": [],
+          "animated": []
+        },
+        "viewCount": 41,
+        "retweetedTweet": null,
+        "quotedTweet": null,
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": 2132395296344940637,
+        "inReplyToTweetIdStr": "2132395296344940637",
+        "inReplyToUser": {
+          "id": 1601163325198389248,
+          "id_str": "1601163325198389248",
+          "username": "5mukx",
+          "displayname": "Smukx.E",
+          "_type": "snscrape.modules.twitter.UserRef"
+        },
+        "source": null,
+        "sourceUrl": null,
+        "sourceLabel": null,
+        "card": null,
+        "possibly_sensitive": null,
+        "isQuoteStatus": false,
+        "isTranslatable": false,
+        "displayTextRange": [
+          21,
+          36
+        ],
+        "inReplyToScreenName": "5mukx",
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132404083562590381"
+          ],
+          "editable_until_msecs": "1797243326000",
+          "edits_remaining": "5",
+          "is_edit_eligible": false
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    },
+    {
+      "id": "2132394824783589427",
+      "list_name": "sec_list",
+      "author_handle": "0x534c",
+      "author_name": "Steven Lim",
+      "content": "⚠️ 𝗔𝗹𝗹 𝗘𝘆𝗲𝘀 𝗼𝗻 𝗡𝗲𝗺𝗲𝘀𝗜𝗜𝗦, 𝗕𝘂𝘁 𝗗𝗼𝗻'𝘁 𝗠𝗶𝘀𝘀 𝘁𝗵𝗲 𝗢𝘁𝗵𝗲𝗿 𝗧𝗵𝗿𝗲𝗮𝘁!\n​\nBeyond the ongoing focus on 𝗡𝗲𝗺𝗲𝘀𝗜𝗜𝗦, newly registered Microsoft-themed domains highlight potential phishing risks.\n​\nExamples: 𝚖𝚒𝚌𝚛𝚘𝚜𝚘𝚏𝚝-𝚒𝚒𝚜[.]𝚌𝚘𝚖, 𝚖𝚒𝚌𝚛𝚘𝚜𝚘𝚏𝚝-𝚝𝚎𝚊𝚖𝚜-𝚘𝚗𝚕𝚒𝚗𝚎[.]𝚌𝚘𝚖, 𝚖𝚒𝚌𝚛𝚘𝚜𝚘𝚏𝚝-𝚌𝚕𝚘𝚞𝚍𝚒𝚗𝚏𝚛𝚊[.]𝚌𝚘𝚖\n​\n🛡️ 𝗗𝗲𝗳𝗲𝗻𝗱𝗲𝗿𝘀: 𝗦𝘁𝗮𝘆 𝘃𝗶𝗴𝗶𝗹𝗮𝗻𝘁, 𝗶𝗻𝘃𝗲𝘀𝘁𝗶𝗴𝗮𝘁𝗲 𝘀𝘂𝘀𝗽𝗶𝗰𝗶𝗼𝘂𝘀 𝗱𝗼𝗺𝗮𝗶𝗻𝘀, 𝗮𝗻𝗱 𝗱𝗼𝗻'𝘁 𝗹𝗲𝘁 𝗲𝗺𝗲𝗿𝗴𝗶𝗻𝗴 𝘁𝗵𝗿𝗲𝗮𝘁𝘀 𝗳𝗹𝘆 𝘂𝗻𝗱𝗲𝗿 𝘁𝗵𝗲 𝗿𝗮𝗱𝗮𝗿!🫡\n​\n#NemesIIS #ThreatHunting #KQL #SilentPush #DomainIntelligence",
+      "url": "https://x.com/0x534c/status/2132394824783589427",
+      "published_at": "2026-12-14 08:38:38+00:00",
+      "collected_at": "2026-12-14 09:30:37.770124+00:00",
+      "like_count": 15,
+      "retweet_count": 3,
+      "reply_count": 1,
+      "view_count": 727,
+      "hashtags": [],
+      "urls": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HZfJshHa8AAxnGc.jpg"
+        ],
+        "videos": [],
+        "thumbnails": []
+      },
+      "is_retweet": false,
+      "is_quote": false,
+      "raw": {
+        "id": 2132394824783589427,
+        "id_str": "2132394824783589427",
+        "url": "https://x.com/0x534c/status/2132394824783589427",
+        "date": "2026-12-14 08:38:38+00:00",
+        "user": {
+          "id": 42794499,
+          "id_str": "42794499",
+          "url": "https://x.com/0x534c",
+          "username": "0x534c",
+          "displayname": "Steven Lim",
+          "rawDescription": "Microsoft Security MVP · Global Top 50 Cybersecurity Professional · KQLWizard · Favikon Authenticity Score: 99.5/100",
+          "created": "2009-05-27 02:33:40+00:00",
+          "followersCount": 8331,
+          "friendsCount": 998,
+          "statusesCount": 997,
+          "favouritesCount": 504,
+          "listedCount": 0,
+          "mediaCount": 687,
+          "location": "Singapore",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/2094110589723488256/BuszsLvy_normal.jpg",
+          "profileBannerUrl": "https://pbs.twimg.com/profile_banners/42794499/1792479116",
+          "protected": false,
+          "verified": false,
+          "blue": true,
+          "blueType": null,
+          "descriptionLinks": [
+            {
+              "url": "https://www.krown.me/steven-lim",
+              "text": "krown.me/steven-lim",
+              "tcourl": "https://t.co/lv2HZAiCLF"
+            }
+          ],
+          "pinnedIds": [
+            2017922961261691334
+          ],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "en",
+        "rawContent": "⚠️ 𝗔𝗹𝗹 𝗘𝘆𝗲𝘀 𝗼𝗻 𝗡𝗲𝗺𝗲𝘀𝗜𝗜𝗦, 𝗕𝘂𝘁 𝗗𝗼𝗻'𝘁 𝗠𝗶𝘀𝘀 𝘁𝗵𝗲 𝗢𝘁𝗵𝗲𝗿 𝗧𝗵𝗿𝗲𝗮𝘁!\n​\nBeyond the ongoing focus on 𝗡𝗲𝗺𝗲𝘀𝗜𝗜𝗦, newly registered Microsoft-themed domains highlight potential phishing risks.\n​\nExamples: 𝚖𝚒𝚌𝚛𝚘𝚜𝚘𝚏𝚝-𝚒𝚒𝚜[.]𝚌𝚘𝚖, 𝚖𝚒𝚌𝚛𝚘𝚜𝚘𝚏𝚝-𝚝𝚎𝚊𝚖𝚜-𝚘𝚗𝚕𝚒𝚗𝚎[.]𝚌𝚘𝚖, 𝚖𝚒𝚌𝚛𝚘𝚜𝚘𝚏𝚝-𝚌𝚕𝚘𝚞𝚍𝚒𝚗𝚏𝚛𝚊[.]𝚌𝚘𝚖\n​\n🛡️ 𝗗𝗲𝗳𝗲𝗻𝗱𝗲𝗿𝘀: 𝗦𝘁𝗮𝘆 𝘃𝗶𝗴𝗶𝗹𝗮𝗻𝘁, 𝗶𝗻𝘃𝗲𝘀𝘁𝗶𝗴𝗮𝘁𝗲 𝘀𝘂𝘀𝗽𝗶𝗰𝗶𝗼𝘂𝘀 𝗱𝗼𝗺𝗮𝗶𝗻𝘀, 𝗮𝗻𝗱 𝗱𝗼𝗻'𝘁 𝗹𝗲𝘁 𝗲𝗺𝗲𝗿𝗴𝗶𝗻𝗴 𝘁𝗵𝗿𝗲𝗮𝘁𝘀 𝗳𝗹𝘆 𝘂𝗻𝗱𝗲𝗿 𝘁𝗵𝗲 𝗿𝗮𝗱𝗮𝗿!🫡\n​\n#NemesIIS #ThreatHunting #KQL #SilentPush #DomainIntelligence",
+        "replyCount": 1,
+        "retweetCount": 3,
+        "likeCount": 15,
+        "quoteCount": 0,
+        "bookmarkedCount": 7,
+        "conversationId": 2132394824783589427,
+        "conversationIdStr": "2132394824783589427",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [],
+        "links": [],
+        "media": {
+          "photos": [
+            {
+              "url": "https://pbs.twimg.com/media/HZfJshHa8AAxnGc.jpg"
+            }
+          ],
+          "videos": [],
+          "animated": []
+        },
+        "viewCount": 727,
+        "retweetedTweet": null,
+        "quotedTweet": null,
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": null,
+        "inReplyToTweetIdStr": null,
+        "inReplyToUser": null,
+        "source": null,
+        "sourceUrl": null,
+        "sourceLabel": null,
+        "card": null,
+        "possibly_sensitive": false,
+        "isQuoteStatus": false,
+        "isTranslatable": false,
+        "displayTextRange": [
+          0,
+          208
+        ],
+        "inReplyToScreenName": null,
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132394824783589427"
+          ],
+          "editable_until_msecs": "1797241118000",
+          "edits_remaining": "5",
+          "is_edit_eligible": false
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    },
+    {
+      "id": "2132401899098067203",
+      "list_name": "sec_list",
+      "author_handle": "0x534c",
+      "author_name": "Steven Lim",
+      "content": "microsoft-cloudinfra[.]com\nmicrosoft-vpshosting[.]com\nmicrosoft-teams-online[.]com\nmicrosoft-teams-web[.]com\nmicrosoft-webteams[.]com\nmicrosoft-cloudresources[.]com\nmicrosoft-computeservices[.]com\nmicrosoft-cloudplatform[.]com\nmicrosoft-virtualservers[.]com\nmicrosoft-virtualcompute[.]com\nmicrosoft-serverinfra[.]com\nmicrosoft-service-center[.]online\nmicrosoft-iis[.]com\nmicrosoft-vn[.]com",
+      "url": "https://x.com/0x534c/status/2132401899098067203",
+      "published_at": "2026-12-14 09:06:45+00:00",
+      "collected_at": "2026-12-14 09:30:37.770400+00:00",
+      "like_count": 1,
+      "retweet_count": 0,
+      "reply_count": 0,
+      "view_count": 67,
+      "hashtags": [],
+      "urls": [],
+      "media": {
+        "photos": [],
+        "videos": [],
+        "thumbnails": []
+      },
+      "is_retweet": false,
+      "is_quote": false,
+      "raw": {
+        "id": 2132401899098067203,
+        "id_str": "2132401899098067203",
+        "url": "https://x.com/0x534c/status/2132401899098067203",
+        "date": "2026-12-14 09:06:45+00:00",
+        "user": {
+          "id": 42794499,
+          "id_str": "42794499",
+          "url": "https://x.com/0x534c",
+          "username": "0x534c",
+          "displayname": "Steven Lim",
+          "rawDescription": "Microsoft Security MVP · Global Top 50 Cybersecurity Professional · KQLWizard · Favikon Authenticity Score: 99.5/100",
+          "created": "2009-05-27 02:33:40+00:00",
+          "followersCount": 8331,
+          "friendsCount": 998,
+          "statusesCount": 997,
+          "favouritesCount": 504,
+          "listedCount": 0,
+          "mediaCount": 687,
+          "location": "Singapore",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/2094110589723488256/BuszsLvy_normal.jpg",
+          "profileBannerUrl": "https://pbs.twimg.com/profile_banners/42794499/1792479116",
+          "protected": false,
+          "verified": false,
+          "blue": true,
+          "blueType": null,
+          "descriptionLinks": [
+            {
+              "url": "https://www.krown.me/steven-lim",
+              "text": "krown.me/steven-lim",
+              "tcourl": "https://t.co/lv2HZAiCLF"
+            }
+          ],
+          "pinnedIds": [
+            2017922961261691334
+          ],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "de",
+        "rawContent": "microsoft-cloudinfra[.]com\nmicrosoft-vpshosting[.]com\nmicrosoft-teams-online[.]com\nmicrosoft-teams-web[.]com\nmicrosoft-webteams[.]com\nmicrosoft-cloudresources[.]com\nmicrosoft-computeservices[.]com\nmicrosoft-cloudplatform[.]com\nmicrosoft-virtualservers[.]com\nmicrosoft-virtualcompute[.]com\nmicrosoft-serverinfra[.]com\nmicrosoft-service-center[.]online\nmicrosoft-iis[.]com\nmicrosoft-vn[.]com",
+        "replyCount": 0,
+        "retweetCount": 0,
+        "likeCount": 1,
+        "quoteCount": 0,
+        "bookmarkedCount": 0,
+        "conversationId": 2132394824783589427,
+        "conversationIdStr": "2132394824783589427",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [],
+        "links": [],
+        "media": {
+          "photos": [],
+          "videos": [],
+          "animated": []
+        },
+        "viewCount": 67,
+        "retweetedTweet": null,
+        "quotedTweet": null,
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": 2132394824783589427,
+        "inReplyToTweetIdStr": "2132394824783589427",
+        "inReplyToUser": {
+          "id": 42794499,
+          "id_str": "42794499",
+          "username": "0x534c",
+          "displayname": "Steven Lim",
+          "_type": "snscrape.modules.twitter.UserRef"
+        },
+        "source": null,
+        "sourceUrl": null,
+        "sourceLabel": null,
+        "card": null,
+        "possibly_sensitive": null,
+        "isQuoteStatus": false,
+        "isTranslatable": false,
+        "displayTextRange": [
+          0,
+          257
+        ],
+        "inReplyToScreenName": "0x534c",
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132401899098067203"
+          ],
+          "editable_until_msecs": "1797242805000",
+          "edits_remaining": "5",
+          "is_edit_eligible": false
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    },
+    {
+      "id": "2132149396620075122",
+      "list_name": "sec_list",
+      "author_handle": "Octoberfest73",
+      "author_name": "Octoberfest7",
+      "content": "Never meet your heroes",
+      "url": "https://x.com/Octoberfest73/status/2132149396620075122",
+      "published_at": "2026-12-13 16:23:24+00:00",
+      "collected_at": "2026-12-14 09:30:37.770685+00:00",
+      "like_count": 50,
+      "retweet_count": 1,
+      "reply_count": 9,
+      "view_count": 5767,
+      "hashtags": [],
+      "urls": [],
+      "media": {
+        "photos": [],
+        "videos": [],
+        "thumbnails": []
+      },
+      "is_retweet": false,
+      "is_quote": false,
+      "raw": {
+        "id": 2132149396620075122,
+        "id_str": "2132149396620075122",
+        "url": "https://x.com/Octoberfest73/status/2132149396620075122",
+        "date": "2026-12-13 16:23:24+00:00",
+        "user": {
+          "id": 1493389501036695552,
+          "id_str": "1493389501036695552",
+          "url": "https://x.com/Octoberfest73",
+          "username": "Octoberfest73",
+          "displayname": "Octoberfest7",
+          "rawDescription": "Red Team | Offensive Tool Dev | 2x Course Author @ Zero-Point Security",
+          "created": "2022-02-15 00:59:47+00:00",
+          "followersCount": 9125,
+          "friendsCount": 194,
+          "statusesCount": 1355,
+          "favouritesCount": 4800,
+          "listedCount": 0,
+          "mediaCount": 118,
+          "location": "",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/1642307475289395200/ZcfffyJA_normal.jpg",
+          "profileBannerUrl": "",
+          "protected": false,
+          "verified": false,
+          "blue": false,
+          "blueType": null,
+          "descriptionLinks": [
+            {
+              "url": "https://www.linkedin.com/in/alex-reid-2b5360222/",
+              "text": "linkedin.com/in/alex-reid-2…",
+              "tcourl": "https://t.co/uKacINBIjC"
+            }
+          ],
+          "pinnedIds": [
+            2007426390556033053
+          ],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "en",
+        "rawContent": "Never meet your heroes",
+        "replyCount": 9,
+        "retweetCount": 1,
+        "likeCount": 50,
+        "quoteCount": 1,
+        "bookmarkedCount": 2,
+        "conversationId": 2132149396620075122,
+        "conversationIdStr": "2132149396620075122",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [],
+        "links": [],
+        "media": {
+          "photos": [],
+          "videos": [],
+          "animated": []
+        },
+        "viewCount": 5767,
+        "retweetedTweet": null,
+        "quotedTweet": null,
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": null,
+        "inReplyToTweetIdStr": null,
+        "inReplyToUser": null,
+        "source": null,
+        "sourceUrl": null,
+        "sourceLabel": null,
+        "card": null,
+        "possibly_sensitive": null,
+        "isQuoteStatus": false,
+        "isTranslatable": false,
+        "displayTextRange": [
+          0,
+          22
+        ],
+        "inReplyToScreenName": null,
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132149396620075122"
+          ],
+          "editable_until_msecs": "1797182604000",
+          "edits_remaining": "5",
+          "is_edit_eligible": true
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    },
+    {
+      "id": "2132369242800500909",
+      "list_name": "sec_list",
+      "author_handle": "C5pider",
+      "author_name": "5pider",
+      "content": "@2ourc3 @cod3nym @kism3t_09 @Octoberfest73 Who needs enemies when I got @2ourc3 and @cod3nym 🫪",
+      "url": "https://x.com/C5pider/status/2132369242800500909",
+      "published_at": "2026-12-14 06:56:59+00:00",
+      "collected_at": "2026-12-14 09:30:37.770960+00:00",
+      "like_count": 1,
+      "retweet_count": 0,
+      "reply_count": 1,
+      "view_count": 31,
+      "hashtags": [],
+      "urls": [],
+      "media": {
+        "photos": [],
+        "videos": [],
+        "thumbnails": []
+      },
+      "is_retweet": false,
+      "is_quote": false,
+      "raw": {
+        "id": 2132369242800500909,
+        "id_str": "2132369242800500909",
+        "url": "https://x.com/C5pider/status/2132369242800500909",
+        "date": "2026-12-14 06:56:59+00:00",
+        "user": {
+          "id": 1114558827133898757,
+          "id_str": "1114558827133898757",
+          "url": "https://x.com/C5pider",
+          "username": "C5pider",
+          "displayname": "5pider",
+          "rawDescription": "Founder @InfinityXCurve | R&D | Personal Blog: https://t.co/4gzLz0Z26z",
+          "created": "2019-04-06 16:01:46+00:00",
+          "followersCount": 37010,
+          "friendsCount": 160,
+          "statusesCount": 3150,
+          "favouritesCount": 20586,
+          "listedCount": 0,
+          "mediaCount": 283,
+          "location": "",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/2100722247870623744/cXmx7LPx_normal.jpg",
+          "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1114558827133898757/1785951108",
+          "protected": false,
+          "verified": false,
+          "blue": true,
+          "blueType": null,
+          "descriptionLinks": [
+            {
+              "url": "https://5pider.net",
+              "text": "5pider.net",
+              "tcourl": "https://t.co/4gzLz0Z26z"
+            },
+            {
+              "url": "http://infinitycurve.org",
+              "text": "infinitycurve.org",
+              "tcourl": "https://t.co/N9iyaAU6wc"
+            }
+          ],
+          "pinnedIds": [
+            2100598546021953653
+          ],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "en",
+        "rawContent": "@2ourc3 @cod3nym @kism3t_09 @Octoberfest73 Who needs enemies when I got @2ourc3 and @cod3nym 🫪",
+        "replyCount": 1,
+        "retweetCount": 0,
+        "likeCount": 1,
+        "quoteCount": 0,
+        "bookmarkedCount": 0,
+        "conversationId": 2132149396620075122,
+        "conversationIdStr": "2132149396620075122",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [
+          {
+            "id": 1362014920561278976,
+            "id_str": "1362014920561278976",
+            "username": "2ourc3",
+            "displayname": "2OURC3",
+            "_type": "snscrape.modules.twitter.UserRef"
+          },
+          {
+            "id": 1695738489973735424,
+            "id_str": "1695738489973735424",
+            "username": "cod3nym",
+            "displayname": "Jonathan Peters",
+            "_type": "snscrape.modules.twitter.UserRef"
+          },
+          {
+            "id": 1271421738459463681,
+            "id_str": "1271421738459463681",
+            "username": "kism3t_09",
+            "displayname": "Ҝ丨丂爪乇ㄒ🐈",
+            "_type": "snscrape.modules.twitter.UserRef"
+          },
+          {
+            "id": 1493389501036695552,
+            "id_str": "1493389501036695552",
+            "username": "Octoberfest73",
+            "displayname": "Octoberfest7",
+            "_type": "snscrape.modules.twitter.UserRef"
+          },
+          {
+            "id": 1362014920561278976,
+            "id_str": "1362014920561278976",
+            "username": "2ourc3",
+            "displayname": "2OURC3",
+            "_type": "snscrape.modules.twitter.UserRef"
+          },
+          {
+            "id": 1695738489973735424,
+            "id_str": "1695738489973735424",
+            "username": "cod3nym",
+            "displayname": "Jonathan Peters",
+            "_type": "snscrape.modules.twitter.UserRef"
+          }
+        ],
+        "links": [],
+        "media": {
+          "photos": [],
+          "videos": [],
+          "animated": []
+        },
+        "viewCount": 31,
+        "retweetedTweet": null,
+        "quotedTweet": null,
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": 2132239029521326589,
+        "inReplyToTweetIdStr": "2132239029521326589",
+        "inReplyToUser": {
+          "id": 1362014920561278976,
+          "id_str": "1362014920561278976",
+          "username": "2ourc3",
+          "displayname": "2OURC3",
+          "_type": "snscrape.modules.twitter.UserRef"
+        },
+        "source": null,
+        "sourceUrl": null,
+        "sourceLabel": null,
+        "card": null,
+        "possibly_sensitive": null,
+        "isQuoteStatus": false,
+        "isTranslatable": false,
+        "displayTextRange": [
+          43,
+          94
+        ],
+        "inReplyToScreenName": "2ourc3",
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132369242800500909"
+          ],
+          "editable_until_msecs": "1797235019000",
+          "edits_remaining": "5",
+          "is_edit_eligible": false
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    },
+    {
+      "id": "2132400404650680639",
+      "list_name": "sec_list",
+      "author_handle": "cod3nym",
+      "author_name": "Jonathan Peters",
+      "content": "@C5pider @2ourc3 @kism3t_09 @Octoberfest73 https://t.co/PsYGeWQMgc",
+      "url": "https://x.com/cod3nym/status/2132400404650680639",
+      "published_at": "2026-12-14 09:00:49+00:00",
+      "collected_at": "2026-12-14 09:30:37.771254+00:00",
+      "like_count": 0,
+      "retweet_count": 0,
+      "reply_count": 0,
+      "view_count": 7,
+      "hashtags": [],
+      "urls": [],
+      "media": {
+        "photos": [],
+        "videos": [
+          "https://video.twimg.com/tweet_video/HZfO3JnXcAAEhc2.mp4"
+        ],
+        "thumbnails": [
+          "https://pbs.twimg.com/tweet_video_thumb/HZfO3JnXcAAEhc2.jpg"
+        ]
+      },
+      "is_retweet": false,
+      "is_quote": false,
+      "raw": {
+        "id": 2132400404650680639,
+        "id_str": "2132400404650680639",
+        "url": "https://x.com/cod3nym/status/2132400404650680639",
+        "date": "2026-12-14 09:00:49+00:00",
+        "user": {
+          "id": 1695738489973735424,
+          "id_str": "1695738489973735424",
+          "url": "https://x.com/cod3nym",
+          "username": "cod3nym",
+          "displayname": "Jonathan Peters",
+          "rawDescription": "Threat Researcher | Detection Engineer @nextronsystems @nextronresearch\n\n#Yara enthusiast | C# Developer",
+          "created": "2023-08-27 10:02:36+00:00",
+          "followersCount": 881,
+          "friendsCount": 112,
+          "statusesCount": 450,
+          "favouritesCount": 5005,
+          "listedCount": 0,
+          "mediaCount": 77,
+          "location": "Germany",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/1801980523998253056/Ju8igyc-_normal.jpg",
+          "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1695738489973735424/1708703166",
+          "protected": false,
+          "verified": false,
+          "blue": false,
+          "blueType": null,
+          "descriptionLinks": [
+            {
+              "url": "https://github.com/cod3nym",
+              "text": "github.com/cod3nym",
+              "tcourl": "https://t.co/8JvFrg4Ror"
+            }
+          ],
+          "pinnedIds": [],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "qme",
+        "rawContent": "@C5pider @2ourc3 @kism3t_09 @Octoberfest73 https://t.co/PsYGeWQMgc",
+        "replyCount": 0,
+        "retweetCount": 0,
+        "likeCount": 0,
+        "quoteCount": 0,
+        "bookmarkedCount": 0,
+        "conversationId": 2132149396620075122,
+        "conversationIdStr": "2132149396620075122",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [
+          {
+            "id": 1114558827133898757,
+            "id_str": "1114558827133898757",
+            "username": "C5pider",
+            "displayname": "5pider",
+            "_type": "snscrape.modules.twitter.UserRef"
+          },
+          {
+            "id": 1362014920561278976,
+            "id_str": "1362014920561278976",
+            "username": "2ourc3",
+            "displayname": "2OURC3",
+            "_type": "snscrape.modules.twitter.UserRef"
+          },
+          {
+            "id": 1271421738459463681,
+            "id_str": "1271421738459463681",
+            "username": "kism3t_09",
+            "displayname": "Ҝ丨丂爪乇ㄒ🐈",
+            "_type": "snscrape.modules.twitter.UserRef"
+          },
+          {
+            "id": 1493389501036695552,
+            "id_str": "1493389501036695552",
+            "username": "Octoberfest73",
+            "displayname": "Octoberfest7",
+            "_type": "snscrape.modules.twitter.UserRef"
+          }
+        ],
+        "links": [],
+        "media": {
+          "photos": [],
+          "videos": [],
+          "animated": [
+            {
+              "thumbnailUrl": "https://pbs.twimg.com/tweet_video_thumb/HZfO3JnXcAAEhc2.jpg",
+              "videoUrl": "https://video.twimg.com/tweet_video/HZfO3JnXcAAEhc2.mp4"
+            }
+          ]
+        },
+        "viewCount": 7,
+        "retweetedTweet": null,
+        "quotedTweet": null,
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": 2132369242800500909,
+        "inReplyToTweetIdStr": "2132369242800500909",
+        "inReplyToUser": {
+          "id": 1114558827133898757,
+          "id_str": "1114558827133898757",
+          "username": "C5pider",
+          "displayname": "5pider",
+          "_type": "snscrape.modules.twitter.UserRef"
+        },
+        "source": null,
+        "sourceUrl": null,
+        "sourceLabel": null,
+        "card": null,
+        "possibly_sensitive": false,
+        "isQuoteStatus": false,
+        "isTranslatable": false,
+        "displayTextRange": [
+          42,
+          42
+        ],
+        "inReplyToScreenName": "C5pider",
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132400404650680639"
+          ],
+          "editable_until_msecs": "1797242449000",
+          "edits_remaining": "5",
+          "is_edit_eligible": false
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    },
+    {
+      "id": "2132400201856176498",
+      "list_name": "sec_list",
+      "author_handle": "HacktronAI",
+      "author_name": "Hacktron AI",
+      "content": "Happy holidays! Go kick some snow around on https://t.co/hkx1I3nkgE ☃️ https://t.co/Iz3EtbYXSb",
+      "url": "https://x.com/HacktronAI/status/2132400201856176498",
+      "published_at": "2026-12-14 09:00:00+00:00",
+      "collected_at": "2026-12-14 09:30:37.771601+00:00",
+      "like_count": 2,
+      "retweet_count": 1,
+      "reply_count": 0,
+      "view_count": 196,
+      "hashtags": [],
+      "urls": [
+        "https://hacktron.ai"
+      ],
+      "media": {
+        "photos": [],
+        "videos": [
+          "https://video.twimg.com/amplify_video/2132283126021869568/vid/avc1/1920x1080/Dvw5a6o18n5u-KSe.mp4?tag=29"
+        ],
+        "thumbnails": [
+          "https://pbs.twimg.com/amplify_video_thumb/2132283126021869568/img/DBUWTPIrbuCot8O8.jpg"
+        ]
+      },
+      "is_retweet": false,
+      "is_quote": false,
+      "raw": {
+        "id": 2132400201856176498,
+        "id_str": "2132400201856176498",
+        "url": "https://x.com/HacktronAI/status/2132400201856176498",
+        "date": "2026-12-14 09:00:00+00:00",
+        "user": {
+          "id": 1911297586859798528,
+          "id_str": "1911297586859798528",
+          "url": "https://x.com/HacktronAI",
+          "username": "HacktronAI",
+          "displayname": "Hacktron AI",
+          "rawDescription": "Security for the age of AI-powered threats. Built by world-class researchers to show what attackers can exploit, from attack surface to every PR. PoC || GTFO",
+          "created": "2025-04-13 05:57:22+00:00",
+          "followersCount": 11269,
+          "friendsCount": 13,
+          "statusesCount": 304,
+          "favouritesCount": 269,
+          "listedCount": 0,
+          "mediaCount": 82,
+          "location": "Latent Space ",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/2105766608803364864/3HYpvDr6_normal.jpg",
+          "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1911297586859798528/1795629897",
+          "protected": false,
+          "verified": false,
+          "blue": true,
+          "blueType": "Business",
+          "descriptionLinks": [
+            {
+              "url": "https://hacktron.ai",
+              "text": "hacktron.ai",
+              "tcourl": "https://t.co/wjXxaHQuqM"
+            }
+          ],
+          "pinnedIds": [
+            2118778928265638000
+          ],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "en",
+        "rawContent": "Happy holidays! Go kick some snow around on https://t.co/hkx1I3nkgE ☃️ https://t.co/Iz3EtbYXSb",
+        "replyCount": 0,
+        "retweetCount": 1,
+        "likeCount": 2,
+        "quoteCount": 0,
+        "bookmarkedCount": 1,
+        "conversationId": 2132400201856176498,
+        "conversationIdStr": "2132400201856176498",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [],
+        "links": [
+          {
+            "url": "https://hacktron.ai",
+            "text": "hacktron.ai",
+            "tcourl": "https://t.co/hkx1I3nkgE"
+          }
+        ],
+        "media": {
+          "photos": [],
+          "videos": [
+            {
+              "thumbnailUrl": "https://pbs.twimg.com/amplify_video_thumb/2132283126021869568/img/DBUWTPIrbuCot8O8.jpg",
+              "variants": [
+                {
+                  "contentType": "video/mp4",
+                  "bitrate": 256000,
+                  "url": "https://video.twimg.com/amplify_video/2132283126021869568/vid/avc1/480x270/-r4WQb5rlnfaU1oe.mp4?tag=29"
+                },
+                {
+                  "contentType": "video/mp4",
+                  "bitrate": 832000,
+                  "url": "https://video.twimg.com/amplify_video/2132283126021869568/vid/avc1/640x360/yOix3phGmG8SMNu_.mp4?tag=29"
+                },
+                {
+                  "contentType": "video/mp4",
+                  "bitrate": 2176000,
+                  "url": "https://video.twimg.com/amplify_video/2132283126021869568/vid/avc1/1280x720/r_CX9XWW2qJoHmt6.mp4?tag=29"
+                },
+                {
+                  "contentType": "video/mp4",
+                  "bitrate": 10368000,
+                  "url": "https://video.twimg.com/amplify_video/2132283126021869568/vid/avc1/1920x1080/Dvw5a6o18n5u-KSe.mp4?tag=29"
+                }
+              ],
+              "duration": 22200,
+              "views": null
+            }
+          ],
+          "animated": []
+        },
+        "viewCount": 196,
+        "retweetedTweet": null,
+        "quotedTweet": null,
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": null,
+        "inReplyToTweetIdStr": null,
+        "inReplyToUser": null,
+        "source": null,
+        "sourceUrl": null,
+        "sourceLabel": null,
+        "card": null,
+        "possibly_sensitive": false,
+        "isQuoteStatus": false,
+        "isTranslatable": false,
+        "displayTextRange": [
+          0,
+          70
+        ],
+        "inReplyToScreenName": null,
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132400201856176498"
+          ],
+          "editable_until_msecs": "1797242400000",
+          "edits_remaining": "5",
+          "is_edit_eligible": true
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    },
+    {
+      "id": "2132399687692906854",
+      "list_name": "sec_list",
+      "author_handle": "artem_i_baranov",
+      "author_name": "Artem I. Baranov",
+      "content": "RT @zodiacon: New video: DLL injection with an APC, 2nd edition. QueueUserAPC2 and special user mode APCs drop the alertable wait requirement, so it works where the classic QueueUserAPC does not. But a thread waiting in the kernel still will not run it until it returns to user mode.\nhttps://t.co/CfY0FLzthc",
+      "url": "https://x.com/artem_i_baranov/status/2132399687692906854",
+      "published_at": "2026-12-14 08:57:58+00:00",
+      "collected_at": "2026-12-14 09:30:37.772197+00:00",
+      "like_count": 0,
+      "retweet_count": 18,
+      "reply_count": 0,
+      "view_count": 3,
+      "hashtags": [],
+      "urls": [],
+      "media": {
+        "photos": [],
+        "videos": [],
+        "thumbnails": []
+      },
+      "is_retweet": true,
+      "is_quote": false,
+      "raw": {
+        "id": 2132399687692906854,
+        "id_str": "2132399687692906854",
+        "url": "https://x.com/artem_i_baranov/status/2132399687692906854",
+        "date": "2026-12-14 08:57:58+00:00",
+        "user": {
+          "id": 221318932,
+          "id_str": "221318932",
+          "url": "https://x.com/artem_i_baranov",
+          "username": "artem_i_baranov",
+          "displayname": "Artem I. Baranov",
+          "rawDescription": "Your personal guide on cybersecurity and Tenet physics (human, not AI 👋)",
+          "created": "2010-11-30 10:09:00+00:00",
+          "followersCount": 6781,
+          "friendsCount": 366,
+          "statusesCount": 23528,
+          "favouritesCount": 9271,
+          "listedCount": 0,
+          "mediaCount": 1187,
+          "location": "Moscow, Russia",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/2020534490825625600/S9Dei2L7_normal.jpg",
+          "profileBannerUrl": "https://pbs.twimg.com/profile_banners/221318932/1770571087",
+          "protected": false,
+          "verified": false,
+          "blue": false,
+          "blueType": null,
+          "descriptionLinks": [
+            {
+              "url": "https://aibaranov.github.io",
+              "text": "aibaranov.github.io",
+              "tcourl": "https://t.co/edKujrmY6C"
+            }
+          ],
+          "pinnedIds": [
+            2038533292207583437
+          ],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "en",
+        "rawContent": "RT @zodiacon: New video: DLL injection with an APC, 2nd edition. QueueUserAPC2 and special user mode APCs drop the alertable wait requirement, so it works where the classic QueueUserAPC does not. But a thread waiting in the kernel still will not run it until it returns to user mode.\nhttps://t.co/CfY0FLzthc",
+        "replyCount": 0,
+        "retweetCount": 18,
+        "likeCount": 0,
+        "quoteCount": 0,
+        "bookmarkedCount": 0,
+        "conversationId": 2132399687692906854,
+        "conversationIdStr": "2132399687692906854",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [
+          {
+            "id": 16851859,
+            "id_str": "16851859",
+            "username": "zodiacon",
+            "displayname": "Pavel Yosifovich",
+            "_type": "snscrape.modules.twitter.UserRef"
+          }
+        ],
+        "links": [],
+        "media": {
+          "photos": [],
+          "videos": [],
+          "animated": []
+        },
+        "viewCount": 3,
+        "retweetedTweet": {
+          "id": 2132200219018146130,
+          "id_str": "2132200219018146130",
+          "url": "https://x.com/zodiacon/status/2132200219018146130",
+          "date": "2026-12-13 19:45:21+00:00",
+          "user": {
+            "id": 16851859,
+            "id_str": "16851859",
+            "url": "https://x.com/zodiacon",
+            "username": "zodiacon",
+            "displayname": "Pavel Yosifovich",
+            "rawDescription": "Windows Internals expert, author, and trainer. Teaching system programming & debugging at TrainSec. Check out my books & courses! 🚀 #WindowsInternals #TrainSec",
+            "created": "2008-10-19 14:59:19+00:00",
+            "followersCount": 15964,
+            "friendsCount": 916,
+            "statusesCount": 2835,
+            "favouritesCount": 5157,
+            "listedCount": 0,
+            "mediaCount": 120,
+            "location": "New Jersey, USA",
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1894419469654482944/JROYQo4E_normal.jpg",
+            "profileBannerUrl": "https://pbs.twimg.com/profile_banners/16851859/1736377403",
+            "protected": false,
+            "verified": false,
+            "blue": true,
+            "blueType": null,
+            "descriptionLinks": [
+              {
+                "url": "https://trainsec.net",
+                "text": "trainsec.net",
+                "tcourl": "https://t.co/N5c9uFtNLI"
+              }
+            ],
+            "pinnedIds": [
+              1912969523776356391
+            ],
+            "_type": "snscrape.modules.twitter.User"
+          },
+          "lang": "en",
+          "rawContent": "New video: DLL injection with an APC, 2nd edition. QueueUserAPC2 and special user mode APCs drop the alertable wait requirement, so it works where the classic QueueUserAPC does not. But a thread waiting in the kernel still will not run it until it returns to user mode.\nhttps://t.co/CfY0FLzthc",
+          "replyCount": 2,
+          "retweetCount": 18,
+          "likeCount": 106,
+          "quoteCount": 0,
+          "bookmarkedCount": 53,
+          "conversationId": 2132200219018146130,
+          "conversationIdStr": "2132200219018146130",
+          "hashtags": [],
+          "cashtags": [],
+          "mentionedUsers": [],
+          "links": [
+            {
+              "url": "https://trainsec.net/library/windows-internals/dll-injection-with-queueuserapc2-special-user-mode-apcs-explained/",
+              "text": "trainsec.net/library/window…",
+              "tcourl": "https://t.co/CfY0FLzthc"
+            }
+          ],
+          "media": {
+            "photos": [],
+            "videos": [],
+            "animated": []
+          },
+          "viewCount": 2961,
+          "retweetedTweet": null,
+          "quotedTweet": null,
+          "place": null,
+          "coordinates": null,
+          "inReplyToTweetId": null,
+          "inReplyToTweetIdStr": null,
+          "inReplyToUser": null,
+          "source": null,
+          "sourceUrl": null,
+          "sourceLabel": null,
+          "card": {
+            "title": "DLL Injection with QueueUserAPC2: Special User Mode APCs Explained » TrainSec",
+            "description": "Pavel Yosifovich revisits APC DLL injection with QueueUserAPC2 and special user mode APCs: no alertable wait needed, and the kernel wait catch that remains.",
+            "vanityUrl": "trainsec.net",
+            "url": "https://t.co/CfY0FLzthc",
+            "photo": {
+              "url": "https://pbs.twimg.com/card_img/2132200219081105409/S3Qv6wW4?format=jpg&name=orig"
+            },
+            "video": null,
+            "_type": "summary"
+          },
+          "possibly_sensitive": null,
+          "isQuoteStatus": false,
+          "isTranslatable": false,
+          "displayTextRange": [
+            0,
+            269
+          ],
+          "inReplyToScreenName": null,
+          "editControl": {
+            "edit_tweet_ids": [
+              "2132200219018146130"
+            ],
+            "editable_until_msecs": "1797194721000",
+            "edits_remaining": "5",
+            "is_edit_eligible": true
+          },
+          "voiceInfo": null,
+          "_type": "snscrape.modules.twitter.Tweet"
+        },
+        "quotedTweet": null,
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": null,
+        "inReplyToTweetIdStr": null,
+        "inReplyToUser": null,
+        "source": "<a href=\"http://twitter.com/download/android\" rel=\"nofollow\">Twitter for Android</a>",
+        "sourceUrl": "http://twitter.com/download/android",
+        "sourceLabel": "Twitter for Android",
+        "card": {
+          "title": "DLL Injection with QueueUserAPC2: Special User Mode APCs Explained » TrainSec",
+          "description": "Pavel Yosifovich revisits APC DLL injection with QueueUserAPC2 and special user mode APCs: no alertable wait needed, and the kernel wait catch that remains.",
+          "vanityUrl": "trainsec.net",
+          "url": "https://t.co/CfY0FLzthc",
+          "photo": {
+            "url": "https://pbs.twimg.com/card_img/2132200219081105409/S3Qv6wW4?format=jpg&name=orig"
+          },
+          "video": null,
+          "_type": "summary"
+        },
+        "possibly_sensitive": null,
+        "isQuoteStatus": false,
+        "isTranslatable": false,
+        "displayTextRange": [
+          0,
+          140
+        ],
+        "inReplyToScreenName": null,
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132399687692906854"
+          ],
+          "editable_until_msecs": "1797242278273",
+          "edits_remaining": "5",
+          "is_edit_eligible": false
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    },
+    {
+      "id": "2132398534540357919",
+      "list_name": "sec_list",
+      "author_handle": "papadelospapas_",
+      "author_name": "0x12 Dark Development",
+      "content": "Funny week coming... https://t.co/BSoQQpN0kM",
+      "url": "https://x.com/papadelospapas_/status/2132398534540357919",
+      "published_at": "2026-12-14 08:53:23+00:00",
+      "collected_at": "2026-12-14 09:30:37.772495+00:00",
+      "like_count": 2,
+      "retweet_count": 0,
+      "reply_count": 0,
+      "view_count": 157,
+      "hashtags": [],
+      "urls": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HZfNApOWQAAtlRr.jpg"
+        ],
+        "videos": [],
+        "thumbnails": []
+      },
+      "is_retweet": false,
+      "is_quote": false,
+      "raw": {
+        "id": 2132398534540357919,
+        "id_str": "2132398534540357919",
+        "url": "https://x.com/papadelospapas_/status/2132398534540357919",
+        "date": "2026-12-14 08:53:23+00:00",
+        "user": {
+          "id": 1497201686963707911,
+          "id_str": "1497201686963707911",
+          "url": "https://x.com/papadelospapas_",
+          "username": "papadelospapas_",
+          "displayname": "0x12 Dark Development",
+          "rawDescription": "Offensive Security",
+          "created": "2022-02-25 13:28:12+00:00",
+          "followersCount": 4468,
+          "friendsCount": 331,
+          "statusesCount": 1653,
+          "favouritesCount": 5885,
+          "listedCount": 0,
+          "mediaCount": 895,
+          "location": "Barcelona, Spain",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/1975914887755743232/yff5ckwM_normal.jpg",
+          "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1497201686963707911/1716410566",
+          "protected": false,
+          "verified": false,
+          "blue": false,
+          "blueType": null,
+          "descriptionLinks": [
+            {
+              "url": "https://0x12darkdev.net",
+              "text": "0x12darkdev.net",
+              "tcourl": "https://t.co/ZjbiJABu9h"
+            }
+          ],
+          "pinnedIds": [],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "en",
+        "rawContent": "Funny week coming... https://t.co/BSoQQpN0kM",
+        "replyCount": 0,
+        "retweetCount": 0,
+        "likeCount": 2,
+        "quoteCount": 0,
+        "bookmarkedCount": 1,
+        "conversationId": 2132398534540357919,
+        "conversationIdStr": "2132398534540357919",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [],
+        "links": [],
+        "media": {
+          "photos": [
+            {
+              "url": "https://pbs.twimg.com/media/HZfNApOWQAAtlRr.jpg"
+            }
+          ],
+          "videos": [],
+          "animated": []
+        },
+        "viewCount": 157,
+        "retweetedTweet": null,
+        "quotedTweet": null,
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": null,
+        "inReplyToTweetIdStr": null,
+        "inReplyToUser": null,
+        "source": null,
+        "sourceUrl": null,
+        "sourceLabel": null,
+        "card": null,
+        "possibly_sensitive": false,
+        "isQuoteStatus": false,
+        "isTranslatable": false,
+        "displayTextRange": [
+          0,
+          20
+        ],
+        "inReplyToScreenName": null,
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132398534540357919"
+          ],
+          "editable_until_msecs": "1797242003000",
+          "edits_remaining": "5",
+          "is_edit_eligible": true
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    },
+    {
+      "id": "2132396117555880280",
+      "list_name": "sec_list",
+      "author_handle": "cyb3rops",
+      "author_name": "Florian Roth ⚡️",
+      "content": "I’ve had a few discussions lately about whether Agentic Offensive Frameworks (AOFs) like ARTEX represent a qualitative or merely a quantitative change in offensive capabilities.\n\nThe argument I keep hearing is that a human attacker would have done the same things, just much more slowly.\n\nI disagree.\n\nSomething Eyal Sela and I discussed recently and that he also mentions in his excellent blog post is the sheer breadth of knowledge these models have.\n\nAn attacker may be extremely knowledgeable about Java, JMX, JSPs, Tomcat etc. and may never have touched an IBM Domino server or an SAP system in his life.\n\nWhen encountering such a system during an intrusion, he’d either have to spend a considerable amount of time familiarizing himself with it or simply look for opportunities to move laterally in areas he’s more familiar with.\n\nHe may not even recognize an opportunity when presented with one.\n\nLLMs are remarkably good generalists. They have knowledge of an incredible variety of operating systems, software products, programming languages, architectures and protocols, including some pretty exotic and legacy technologies. And they can quickly expand that knowledge by consulting documentation and source code when needed.\n\nOf course, you could assemble a team of specialists with a similar breadth of knowledge. Even then, I wouldn’t be surprised if you were missing someone familiar with Lotus Notes and Domino. 😉\n\nI think when we say that a human attacker could have done everything an AI agent did during a particular intrusion, we often mentally combine the expertise of quite a few different human attackers.\n\nAnd there’s a considerable difference between what a human attacker theoretically COULD have done and what that particular attacker actually WOULD have done.\n\nTo me, that’s already a qualitative change in attacker behavior, even if every single technique employed during the attack has been known for 20 years.",
+      "url": "https://x.com/cyb3rops/status/2132396117555880280",
+      "published_at": "2026-12-14 08:43:47+00:00",
+      "collected_at": "2026-12-14 09:30:37.772725+00:00",
+      "like_count": 47,
+      "retweet_count": 6,
+      "reply_count": 10,
+      "view_count": 2240,
+      "hashtags": [],
+      "urls": [],
+      "media": {
+        "photos": [],
+        "videos": [],
+        "thumbnails": []
+      },
+      "is_retweet": false,
+      "is_quote": false,
+      "raw": {
+        "id": 2132396117555880280,
+        "id_str": "2132396117555880280",
+        "url": "https://x.com/cyb3rops/status/2132396117555880280",
+        "date": "2026-12-14 08:43:47+00:00",
+        "user": {
+          "id": 1538299243,
+          "id_str": "1538299243",
+          "url": "https://x.com/cyb3rops",
+          "username": "cyb3rops",
+          "displayname": "Florian Roth ⚡️",
+          "rawDescription": "Head of Research @nextronsystems #DFIR #YARA #Sigma | detection engineer | creator of @thor_scanner, Aurora, Sigma, LOKI, YARA-Forge | always busy ⌚️🐇 | vi/vim",
+          "created": "2013-06-22 08:46:16+00:00",
+          "followersCount": 230809,
+          "friendsCount": 2691,
+          "statusesCount": 38416,
+          "favouritesCount": 176433,
+          "listedCount": 0,
+          "mediaCount": 6365,
+          "location": "Frankfurt, Germany",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/2112872660900126720/DRb9x1-S_normal.jpg",
+          "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1538299243/1679595517",
+          "protected": false,
+          "verified": false,
+          "blue": true,
+          "blueType": null,
+          "descriptionLinks": [
+            {
+              "url": "https://linktr.ee/cyb3rops",
+              "text": "linktr.ee/cyb3rops",
+              "tcourl": "https://t.co/zgJRbljq4W"
+            }
+          ],
+          "pinnedIds": [
+            1372932191055974403
+          ],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "en",
+        "rawContent": "I’ve had a few discussions lately about whether Agentic Offensive Frameworks (AOFs) like ARTEX represent a qualitative or merely a quantitative change in offensive capabilities.\n\nThe argument I keep hearing is that a human attacker would have done the same things, just much more slowly.\n\nI disagree.\n\nSomething Eyal Sela and I discussed recently and that he also mentions in his excellent blog post is the sheer breadth of knowledge these models have.\n\nAn attacker may be extremely knowledgeable about Java, JMX, JSPs, Tomcat etc. and may never have touched an IBM Domino server or an SAP system in his life.\n\nWhen encountering such a system during an intrusion, he’d either have to spend a considerable amount of time familiarizing himself with it or simply look for opportunities to move laterally in areas he’s more familiar with.\n\nHe may not even recognize an opportunity when presented with one.\n\nLLMs are remarkably good generalists. They have knowledge of an incredible variety of operating systems, software products, programming languages, architectures and protocols, including some pretty exotic and legacy technologies. And they can quickly expand that knowledge by consulting documentation and source code when needed.\n\nOf course, you could assemble a team of specialists with a similar breadth of knowledge. Even then, I wouldn’t be surprised if you were missing someone familiar with Lotus Notes and Domino. 😉\n\nI think when we say that a human attacker could have done everything an AI agent did during a particular intrusion, we often mentally combine the expertise of quite a few different human attackers.\n\nAnd there’s a considerable difference between what a human attacker theoretically COULD have done and what that particular attacker actually WOULD have done.\n\nTo me, that’s already a qualitative change in attacker behavior, even if every single technique employed during the attack has been known for 20 years.",
+        "replyCount": 10,
+        "retweetCount": 6,
+        "likeCount": 47,
+        "quoteCount": 0,
+        "bookmarkedCount": 19,
+        "conversationId": 2132396117555880280,
+        "conversationIdStr": "2132396117555880280",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [],
+        "links": [],
+        "media": {
+          "photos": [],
+          "videos": [],
+          "animated": []
+        },
+        "viewCount": 2240,
+        "retweetedTweet": null,
+        "quotedTweet": null,
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": null,
+        "inReplyToTweetIdStr": null,
+        "inReplyToUser": null,
+        "source": null,
+        "sourceUrl": null,
+        "sourceLabel": null,
+        "card": null,
+        "possibly_sensitive": null,
+        "isQuoteStatus": false,
+        "isTranslatable": false,
+        "displayTextRange": [
+          0,
+          279
+        ],
+        "inReplyToScreenName": null,
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132396117555880280"
+          ],
+          "editable_until_msecs": "1797241427000",
+          "edits_remaining": "5",
+          "is_edit_eligible": true
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    },
+    {
+      "id": "2132388533327233112",
+      "list_name": "sec_list",
+      "author_handle": "Jean_Maes_1994",
+      "author_name": "Jean",
+      "content": "Yeah... astra 6.3 has been... interesting.... @thsottiaux @OpenAIDevs \n\nInb4 @thsottiaux replies \"get daybreak\"",
+      "url": "https://x.com/Jean_Maes_1994/status/2132388533327233112",
+      "published_at": "2026-12-14 08:13:38+00:00",
+      "collected_at": "2026-12-14 09:30:37.772999+00:00",
+      "like_count": 0,
+      "retweet_count": 1,
+      "reply_count": 0,
+      "view_count": 128,
+      "hashtags": [],
+      "urls": [],
+      "media": {
+        "photos": [],
+        "videos": [],
+        "thumbnails": []
+      },
+      "is_retweet": false,
+      "is_quote": true,
+      "raw": {
+        "id": 2132388533327233112,
+        "id_str": "2132388533327233112",
+        "url": "https://x.com/Jean_Maes_1994/status/2132388533327233112",
+        "date": "2026-12-14 08:13:38+00:00",
+        "user": {
+          "id": 2342592362,
+          "id_str": "2342592362",
+          "url": "https://x.com/Jean_Maes_1994",
+          "username": "Jean_Maes_1994",
+          "displayname": "Jean",
+          "rawDescription": "@sansoffensive Certified instructor/SEC565 author/SEC699 co author\nhttps://t.co/cp5DerI3g4",
+          "created": "2014-02-13 21:19:09+00:00",
+          "followersCount": 12479,
+          "friendsCount": 1239,
+          "statusesCount": 5658,
+          "favouritesCount": 12454,
+          "listedCount": 0,
+          "mediaCount": 1260,
+          "location": "Wakanda -  Talokan ",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/1941086335470632960/mNXF2l5e_normal.jpg",
+          "profileBannerUrl": "https://pbs.twimg.com/profile_banners/2342592362/1777225812",
+          "protected": false,
+          "verified": false,
+          "blue": true,
+          "blueType": null,
+          "descriptionLinks": [
+            {
+              "url": "https://jfmaes.me",
+              "text": "jfmaes.me",
+              "tcourl": "https://t.co/cp5DerI3g4"
+            },
+            {
+              "url": "https://www.sans.org/cyber-security-courses/red-team-operations-adversary-emulation/",
+              "text": "sans.org/cyber-security…",
+              "tcourl": "https://t.co/wI75SiIRZQ"
+            }
+          ],
+          "pinnedIds": [
+            1656211311129161728
+          ],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "en",
+        "rawContent": "Yeah... astra 6.3 has been... interesting.... @thsottiaux @OpenAIDevs \n\nInb4 @thsottiaux replies \"get daybreak\"",
+        "replyCount": 0,
+        "retweetCount": 1,
+        "likeCount": 0,
+        "quoteCount": 0,
+        "bookmarkedCount": 0,
+        "conversationId": 2132388533327233112,
+        "conversationIdStr": "2132388533327233112",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [
+          {
+            "id": 1953337039510003712,
+            "id_str": "1953337039510003712",
+            "username": "thsottiaux",
+            "displayname": "Tibo",
+            "_type": "snscrape.modules.twitter.UserRef"
+          },
+          {
+            "id": 1633874951508721686,
+            "id_str": "1633874951508721686",
+            "username": "OpenAIDevs",
+            "displayname": "OpenAI Developers",
+            "_type": "snscrape.modules.twitter.UserRef"
+          },
+          {
+            "id": 1953337039510003712,
+            "id_str": "1953337039510003712",
+            "username": "thsottiaux",
+            "displayname": "Tibo",
+            "_type": "snscrape.modules.twitter.UserRef"
+          }
+        ],
+        "links": [],
+        "media": {
+          "photos": [],
+          "videos": [],
+          "animated": []
+        },
+        "viewCount": 128,
+        "retweetedTweet": null,
+        "quotedTweet": {
+          "id": 2132247587747139918,
+          "id_str": "2132247587747139918",
+          "url": "https://x.com/hkashfi/status/2132247587747139918",
+          "date": "2026-12-13 22:53:34+00:00",
+          "user": {
+            "id": 21872102,
+            "id_str": "21872102",
+            "url": "https://x.com/hkashfi",
+            "username": "hkashfi",
+            "displayname": "Hamid Kashfi",
+            "rawDescription": "I do computers @xbow & DarkCell. Previously Immunity Inc & Trail of Bits. Hobbyist photographer @hamid@infosec.exchange",
+            "created": "2009-02-25 14:47:47+00:00",
+            "followersCount": 10775,
+            "friendsCount": 999,
+            "statusesCount": 17222,
+            "favouritesCount": 16660,
+            "listedCount": 0,
+            "mediaCount": 1350,
+            "location": "Stockholm, Sweden",
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1591888818843664384/wfd5zG-h_normal.jpg",
+            "profileBannerUrl": "https://pbs.twimg.com/profile_banners/21872102/1772317287",
+            "protected": false,
+            "verified": false,
+            "blue": true,
+            "blueType": null,
+            "descriptionLinks": [
+              {
+                "url": "http://www.darkcell.se",
+                "text": "darkcell.se",
+                "tcourl": "https://t.co/DKXRMmnzya"
+              }
+            ],
+            "pinnedIds": [
+              2092241213705322858
+            ],
+            "_type": "snscrape.modules.twitter.User"
+          },
+          "lang": "en",
+          "rawContent": "The shit everyone was concerned about seem to have already hit the fan. Frontier models refusing to setup local cyber models.\nMeet Astra 6.3, the new asshole of the block. https://t.co/cBmLXjdqFd",
+          "replyCount": 1,
+          "retweetCount": 1,
+          "likeCount": 28,
+          "quoteCount": 1,
+          "bookmarkedCount": 4,
+          "conversationId": 2132247587747139918,
+          "conversationIdStr": "2132247587747139918",
+          "hashtags": [],
+          "cashtags": [],
+          "mentionedUsers": [],
+          "links": [],
+          "media": {
+            "photos": [
+              {
+                "url": "https://pbs.twimg.com/media/HZdDv8cWQAE09nG.jpg"
+              }
+            ],
+            "videos": [],
+            "animated": []
+          },
+          "viewCount": 2291,
+          "retweetedTweet": null,
+          "quotedTweet": null,
+          "place": null,
+          "coordinates": null,
+          "inReplyToTweetId": null,
+          "inReplyToTweetIdStr": null,
+          "inReplyToUser": null,
+          "source": null,
+          "sourceUrl": null,
+          "sourceLabel": null,
+          "card": null,
+          "possibly_sensitive": false,
+          "isQuoteStatus": false,
+          "isTranslatable": false,
+          "displayTextRange": [
+            0,
+            171
+          ],
+          "inReplyToScreenName": null,
+          "editControl": {
+            "edit_tweet_ids": [
+              "2132247587747139918"
+            ],
+            "editable_until_msecs": "1797206014000",
+            "edits_remaining": "5",
+            "is_edit_eligible": true
+          },
+          "voiceInfo": null,
+          "_type": "snscrape.modules.twitter.Tweet"
+        },
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": null,
+        "inReplyToTweetIdStr": null,
+        "inReplyToUser": null,
+        "source": null,
+        "sourceUrl": null,
+        "sourceLabel": null,
+        "card": null,
+        "possibly_sensitive": null,
+        "isQuoteStatus": true,
+        "isTranslatable": false,
+        "displayTextRange": [
+          0,
+          111
+        ],
+        "inReplyToScreenName": null,
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132388533327233112"
+          ],
+          "editable_until_msecs": "1797239618000",
+          "edits_remaining": "5",
+          "is_edit_eligible": true
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    },
+    {
+      "id": "2132386538671497510",
+      "list_name": "sec_list",
+      "author_handle": "0xAsm0d3us",
+      "author_name": "devansh ⚡️",
+      "content": "Building a general purpose harness from scratch is more or less a negative sum game, and almost in all such cases, building on top of something like Pi is better than inventing primitives from scratch. \n\nBut if you have a niche task on your hand, which you feel could be done in a better/cheaper way with no quality loss, then yes you might explore building things from scratch. \n\nFor e.g. here is ryu (runtime core which powers my shinigami harness for finding vulns in codebases), 36% cheaper than Pi across a bunch of randomly selected tasks, which means I can have more coverage of a codebase, if I use ryu vs Pi. Oh, and it solved more tasks than Pi. \n\nStill pretty much in beta, but this is something I will look to make OSS soon.",
+      "url": "https://x.com/0xAsm0d3us/status/2132386538671497510",
+      "published_at": "2026-12-14 08:05:43+00:00",
+      "collected_at": "2026-12-14 09:30:37.773427+00:00",
+      "like_count": 33,
+      "retweet_count": 0,
+      "reply_count": 4,
+      "view_count": 1225,
+      "hashtags": [],
+      "urls": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HZfBj9Tb0AArfE2.jpg"
+        ],
+        "videos": [],
+        "thumbnails": []
+      },
+      "is_retweet": false,
+      "is_quote": true,
+      "raw": {
+        "id": 2132386538671497510,
+        "id_str": "2132386538671497510",
+        "url": "https://x.com/0xAsm0d3us/status/2132386538671497510",
+        "date": "2026-12-14 08:05:43+00:00",
+        "user": {
+          "id": 1211536002382041088,
+          "id_str": "1211536002382041088",
+          "url": "https://x.com/0xAsm0d3us",
+          "username": "0xAsm0d3us",
+          "displayname": "devansh ⚡️",
+          "rawDescription": "staff security researcher, polymath’ing",
+          "created": "2019-12-30 06:34:43+00:00",
+          "followersCount": 18860,
+          "friendsCount": 4236,
+          "statusesCount": 2125,
+          "favouritesCount": 6847,
+          "listedCount": 0,
+          "mediaCount": 597,
+          "location": "📍blr/himalayas",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/2108155925416820737/WM9_SbBg_normal.jpg",
+          "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1211536002382041088/1689832036",
+          "protected": false,
+          "verified": false,
+          "blue": true,
+          "blueType": null,
+          "descriptionLinks": [
+            {
+              "url": "https://devansh.bearblog.dev/",
+              "text": "devansh.bearblog.dev",
+              "tcourl": "https://t.co/z5peYAUolS"
+            }
+          ],
+          "pinnedIds": [
+            2095479505100145004
+          ],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "en",
+        "rawContent": "Building a general purpose harness from scratch is more or less a negative sum game, and almost in all such cases, building on top of something like Pi is better than inventing primitives from scratch. \n\nBut if you have a niche task on your hand, which you feel could be done in a better/cheaper way with no quality loss, then yes you might explore building things from scratch. \n\nFor e.g. here is ryu (runtime core which powers my shinigami harness for finding vulns in codebases), 36% cheaper than Pi across a bunch of randomly selected tasks, which means I can have more coverage of a codebase, if I use ryu vs Pi. Oh, and it solved more tasks than Pi. \n\nStill pretty much in beta, but this is something I will look to make OSS soon.",
+        "replyCount": 4,
+        "retweetCount": 0,
+        "likeCount": 33,
+        "quoteCount": 0,
+        "bookmarkedCount": 28,
+        "conversationId": 2132386538671497510,
+        "conversationIdStr": "2132386538671497510",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [],
+        "links": [],
+        "media": {
+          "photos": [
+            {
+              "url": "https://pbs.twimg.com/media/HZfBj9Tb0AArfE2.jpg"
+            }
+          ],
+          "videos": [],
+          "animated": []
+        },
+        "viewCount": 1225,
+        "retweetedTweet": null,
+        "quotedTweet": {
+          "id": 2132139481918808570,
+          "id_str": "2132139481918808570",
+          "url": "https://x.com/kushbhuwalka/status/2132139481918808570",
+          "date": "2026-12-13 15:44:00+00:00",
+          "user": {
+            "id": 1835189313216077826,
+            "id_str": "1835189313216077826",
+            "url": "https://x.com/kushbhuwalka",
+            "username": "kushbhuwalka",
+            "displayname": "Kush",
+            "rawDescription": "multiplayer harness for work @puffleai\n\nprev: ai for construction drawings, computer vision for the NFL |  https://t.co/g3QU48HgHY",
+            "created": "2024-09-15 05:30:10+00:00",
+            "followersCount": 1646,
+            "friendsCount": 1402,
+            "statusesCount": 2974,
+            "favouritesCount": 7754,
+            "listedCount": 0,
+            "mediaCount": 158,
+            "location": "San Francisco",
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/2038051566012567552/CVy6C671_normal.jpg",
+            "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1835189313216077826/1793241292",
+            "protected": false,
+            "verified": false,
+            "blue": true,
+            "blueType": null,
+            "descriptionLinks": [
+              {
+                "url": "https://kush.pw",
+                "text": "kush.pw",
+                "tcourl": "https://t.co/g3QU48HgHY"
+              },
+              {
+                "url": "https://www.puffle.ai",
+                "text": "puffle.ai",
+                "tcourl": "https://t.co/TVFta8QFak"
+              }
+            ],
+            "pinnedIds": [
+              2106902660578472208
+            ],
+            "_type": "snscrape.modules.twitter.User"
+          },
+          "lang": "en",
+          "rawContent": "if you are building your own harness, here's a list of things you should check for\n\n> batching tool calls\n> parallelizing independent reads\n> keeping dependent writes in order\n> resuming a session after multiple tool calls in one reply\n> telling the model which argument failed validation\n> telling it how far over the size limit it went\n> validating rules that don't survive conversion to json schema\n> treating a missing tool as a tool error, not a dead session\n> making sure tool discovery doesn't start an oauth flow\n> paginating the tool catalog\n> loading rarely used tools on demand\n> budgeting tokens per tool and across all tools\n> sending the full instructions only when a tool is first used\n> keeping the prompt prefix stable across turns\n> keeping tool definitions stable when web search kicks in\n> updating memory without busting the prompt cache\n> keeping only the latest version of a memory after compaction\n> making sure a screenshot doesn't invalidate the whole session\n> measuring context usage before trimming history\n> setting compaction thresholds per model\n> testing automatic compaction separately from manual compaction\n> compacting a chat that references a deleted file\n> handling tool output that quotes your own attachment syntax\n> preserving context after a failed model call\n> refusing to resume a session with its history missing\n> retrying a model stream that dies mid-answer\n> catching errors that arrive as chunks in a successful stream\n> distinguishing a provider abort from the user hitting stop\n> making stop actually cancel the model call\n> making sure a late stop can't kill the next turn\n> steering a running turn vs queueing the next one\n> queueing a message if the agent can't accept a steer\n> preserving the order of rapid-fire corrections\n> keeping queued messages on hold after stop\n> recovering a message the server accepted but never acknowledged\n> reconnecting a stream without replaying the answer twice\n> telling “never sent” from “sent but no response”\n> reusing the same idempotency key across retries\n> checking whether a write landed before trying it again\n> not clicking submit twice after a browser timeout\n> capping retry backoff before the math overflows\n> stopping an old worker from overwriting its replacement's work\n> keeping one stuck agent from blocking everyone else\n> letting a parent finish when its subagents are idle\n> not letting a finished subagent wake a parent waiting on a human\n> batching approval requests\n> showing the exact account and action being approved\n> separating one-time approvals from standing permissions\n> binding approvals to the right run\n> rejecting approvals for an outdated version of the request\n> recovering an answer interrupted by a page refresh\n> remembering which questions were already answered\n> resuming after sign-in without restarting the task\n> verifying which account actually signed in\n> keeping a cancelled login from taking over the next turn\n> redacting verification codes without redacting pr numbers\n> making sure the model edits files on the user's machine, not the inference host\n> making bash, file uploads and file reads agree on the working directory\n> preserving concurrent edits to the same file\n> turning timed-out commands into background jobs\n> waiting on a job by id instead of polling in a loop\n> limiting how many background jobs can run at once\n> telling truncated output from complete output\n> telling a lost exit code from exit code 1\n> detecting a vm that says “running” but won't answer\n> telling the model when its vm went to sleep and woke up\n> opening localhost in the browser that can actually reach it\n> skipping missed runs when someone unpauses an agent\n> keeping yesterday's output out of today's final answer\n> retrying delivery without rerunning the task\n> verifying the file you sent is byte-for-byte the one you checked\n> counting cached input tokens only once\n> releasing billing holds when a worker crashes\n> excluding time spent waiting on a human from agent runtime\n> logging a run's completion exactly once\n\nthere's many more. will keep adding as we build out @puffleai",
+          "replyCount": 32,
+          "retweetCount": 29,
+          "likeCount": 666,
+          "quoteCount": 5,
+          "bookmarkedCount": 1096,
+          "conversationId": 2132139481918808570,
+          "conversationIdStr": "2132139481918808570",
+          "hashtags": [],
+          "cashtags": [],
+          "mentionedUsers": [],
+          "links": [],
+          "media": {
+            "photos": [],
+            "videos": [],
+            "animated": []
+          },
+          "viewCount": 36702,
+          "retweetedTweet": null,
+          "quotedTweet": null,
+          "place": null,
+          "coordinates": null,
+          "inReplyToTweetId": null,
+          "inReplyToTweetIdStr": null,
+          "inReplyToUser": null,
+          "source": null,
+          "sourceUrl": null,
+          "sourceLabel": null,
+          "card": null,
+          "possibly_sensitive": null,
+          "isQuoteStatus": false,
+          "isTranslatable": false,
+          "displayTextRange": [
+            0,
+            292
+          ],
+          "inReplyToScreenName": null,
+          "editControl": {
+            "edit_tweet_ids": [
+              "2132139481918808570"
+            ],
+            "editable_until_msecs": "1797180240000",
+            "edits_remaining": "5",
+            "is_edit_eligible": true
+          },
+          "voiceInfo": null,
+          "_type": "snscrape.modules.twitter.Tweet"
+        },
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": null,
+        "inReplyToTweetIdStr": null,
+        "inReplyToUser": null,
+        "source": null,
+        "sourceUrl": null,
+        "sourceLabel": null,
+        "card": null,
+        "possibly_sensitive": false,
+        "isQuoteStatus": true,
+        "isTranslatable": false,
+        "displayTextRange": [
+          0,
+          280
+        ],
+        "inReplyToScreenName": null,
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132386538671497510"
+          ],
+          "editable_until_msecs": "1797239143000",
+          "edits_remaining": "5",
+          "is_edit_eligible": false
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    },
+    {
+      "id": "2132386746394611940",
+      "list_name": "sec_list",
+      "author_handle": "0xAsm0d3us",
+      "author_name": "devansh ⚡️",
+      "content": "37%* cheaper.",
+      "url": "https://x.com/0xAsm0d3us/status/2132386746394611940",
+      "published_at": "2026-12-14 08:06:32+00:00",
+      "collected_at": "2026-12-14 09:30:37.773788+00:00",
+      "like_count": 1,
+      "retweet_count": 0,
+      "reply_count": 0,
+      "view_count": 135,
+      "hashtags": [],
+      "urls": [],
+      "media": {
+        "photos": [],
+        "videos": [],
+        "thumbnails": []
+      },
+      "is_retweet": false,
+      "is_quote": false,
+      "raw": {
+        "id": 2132386746394611940,
+        "id_str": "2132386746394611940",
+        "url": "https://x.com/0xAsm0d3us/status/2132386746394611940",
+        "date": "2026-12-14 08:06:32+00:00",
+        "user": {
+          "id": 1211536002382041088,
+          "id_str": "1211536002382041088",
+          "url": "https://x.com/0xAsm0d3us",
+          "username": "0xAsm0d3us",
+          "displayname": "devansh ⚡️",
+          "rawDescription": "staff security researcher, polymath’ing",
+          "created": "2019-12-30 06:34:43+00:00",
+          "followersCount": 18860,
+          "friendsCount": 4236,
+          "statusesCount": 2125,
+          "favouritesCount": 6847,
+          "listedCount": 0,
+          "mediaCount": 597,
+          "location": "📍blr/himalayas",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/2108155925416820737/WM9_SbBg_normal.jpg",
+          "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1211536002382041088/1689832036",
+          "protected": false,
+          "verified": false,
+          "blue": true,
+          "blueType": null,
+          "descriptionLinks": [
+            {
+              "url": "https://devansh.bearblog.dev/",
+              "text": "devansh.bearblog.dev",
+              "tcourl": "https://t.co/z5peYAUolS"
+            }
+          ],
+          "pinnedIds": [
+            2095479505100145004
+          ],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "en",
+        "rawContent": "37%* cheaper.",
+        "replyCount": 0,
+        "retweetCount": 0,
+        "likeCount": 1,
+        "quoteCount": 0,
+        "bookmarkedCount": 0,
+        "conversationId": 2132386538671497510,
+        "conversationIdStr": "2132386538671497510",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [],
+        "links": [],
+        "media": {
+          "photos": [],
+          "videos": [],
+          "animated": []
+        },
+        "viewCount": 135,
+        "retweetedTweet": null,
+        "quotedTweet": null,
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": 2132386538671497510,
+        "inReplyToTweetIdStr": "2132386538671497510",
+        "inReplyToUser": {
+          "id": 1211536002382041088,
+          "id_str": "1211536002382041088",
+          "username": "0xAsm0d3us",
+          "displayname": "devansh ⚡️",
+          "_type": "snscrape.modules.twitter.UserRef"
+        },
+        "source": null,
+        "sourceUrl": null,
+        "sourceLabel": null,
+        "card": null,
+        "possibly_sensitive": null,
+        "isQuoteStatus": false,
+        "isTranslatable": false,
+        "displayTextRange": [
+          0,
+          13
+        ],
+        "inReplyToScreenName": "0xAsm0d3us",
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132386746394611940"
+          ],
+          "editable_until_msecs": "1797239192000",
+          "edits_remaining": "5",
+          "is_edit_eligible": false
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    },
+    {
+      "id": "2132385466934555041",
+      "list_name": "sec_list",
+      "author_handle": "KitPloit",
+      "author_name": "☣ KitPloit - Hacker Tools",
+      "content": "Scrapling v0.5.4 — Adaptive web scraping framework with anti-bot bypass, automatic element relocation, concurrent crawling, proxy rotation, and browser automation for resilient data extraction. https://t.co/C9YLyJUPw4 https://t.co/xqxYzDtfP3",
+      "url": "https://x.com/KitPloit/status/2132385466934555041",
+      "published_at": "2026-12-14 08:01:27+00:00",
+      "collected_at": "2026-12-14 09:30:37.774020+00:00",
+      "like_count": 4,
+      "retweet_count": 0,
+      "reply_count": 0,
+      "view_count": 791,
+      "hashtags": [],
+      "urls": [
+        "https://ktp.sh/b7yFnyUOfM"
+      ],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HZfBSD-XoAAry87.jpg"
+        ],
+        "videos": [],
+        "thumbnails": []
+      },
+      "is_retweet": false,
+      "is_quote": false,
+      "raw": {
+        "id": 2132385466934555041,
+        "id_str": "2132385466934555041",
+        "url": "https://x.com/KitPloit/status/2132385466934555041",
+        "date": "2026-12-14 08:01:27+00:00",
+        "user": {
+          "id": 926702778,
+          "id_str": "926702778",
+          "url": "https://x.com/KitPloit",
+          "username": "KitPloit",
+          "displayname": "☣ KitPloit - Hacker Tools",
+          "rawDescription": "Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+          "created": "2012-11-05 02:55:12+00:00",
+          "followersCount": 121707,
+          "friendsCount": 2840,
+          "statusesCount": 12643,
+          "favouritesCount": 134952,
+          "listedCount": 0,
+          "mediaCount": 10080,
+          "location": "",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/594161373703188480/1cjg0aMs_normal.png",
+          "profileBannerUrl": "https://pbs.twimg.com/profile_banners/926702778/1785556832",
+          "protected": false,
+          "verified": false,
+          "blue": true,
+          "blueType": null,
+          "descriptionLinks": [
+            {
+              "url": "https://www.kitploit.com",
+              "text": "kitploit.com",
+              "tcourl": "https://t.co/kuXHyByGFL"
+            }
+          ],
+          "pinnedIds": [],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "en",
+        "rawContent": "Scrapling v0.5.4 — Adaptive web scraping framework with anti-bot bypass, automatic element relocation, concurrent crawling, proxy rotation, and browser automation for resilient data extraction. https://t.co/C9YLyJUPw4 https://t.co/xqxYzDtfP3",
+        "replyCount": 0,
+        "retweetCount": 0,
+        "likeCount": 4,
+        "quoteCount": 0,
+        "bookmarkedCount": 1,
+        "conversationId": 2132385466934555041,
+        "conversationIdStr": "2132385466934555041",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [],
+        "links": [
+          {
+            "url": "https://ktp.sh/b7yFnyUOfM",
+            "text": "ktp.sh/b7yFnyUOfM",
+            "tcourl": "https://t.co/C9YLyJUPw4"
+          }
+        ],
+        "media": {
+          "photos": [
+            {
+              "url": "https://pbs.twimg.com/media/HZfBSD-XoAAry87.jpg"
+            }
+          ],
+          "videos": [],
+          "animated": []
+        },
+        "viewCount": 791,
+        "retweetedTweet": null,
+        "quotedTweet": null,
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": null,
+        "inReplyToTweetIdStr": null,
+        "inReplyToUser": null,
+        "source": null,
+        "sourceUrl": null,
+        "sourceLabel": null,
+        "card": null,
+        "possibly_sensitive": false,
+        "isQuoteStatus": false,
+        "isTranslatable": false,
+        "displayTextRange": [
+          0,
+          217
+        ],
+        "inReplyToScreenName": null,
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132385466934555041"
+          ],
+          "editable_until_msecs": "1797238887000",
+          "edits_remaining": "5",
+          "is_edit_eligible": true
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    },
+    {
+      "id": "2132382554837733584",
+      "list_name": "sec_list",
+      "author_handle": "Teach2Breach",
+      "author_name": "K̵i̵r̵k̵ ̵T̵r̵y̵c̵h̵e̵l̵ ☦︎",
+      "content": "who gives a shit about offsec, look at this fuckin art for my next game https://t.co/FnU2rMsBNi",
+      "url": "https://x.com/Teach2Breach/status/2132382554837733584",
+      "published_at": "2026-12-14 07:49:53+00:00",
+      "collected_at": "2026-12-14 09:30:42.730568+00:00",
+      "like_count": 2,
+      "retweet_count": 0,
+      "reply_count": 1,
+      "view_count": 169,
+      "hashtags": [],
+      "urls": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HZe-gy4XAAAFF1l.jpg"
+        ],
+        "videos": [],
+        "thumbnails": []
+      },
+      "is_retweet": false,
+      "is_quote": false,
+      "raw": {
+        "id": 2132382554837733584,
+        "id_str": "2132382554837733584",
+        "url": "https://x.com/Teach2Breach/status/2132382554837733584",
+        "date": "2026-12-14 07:49:53+00:00",
+        "user": {
+          "id": 901557602806632449,
+          "id_str": "901557602806632449",
+          "url": "https://x.com/Teach2Breach",
+          "username": "Teach2Breach",
+          "displayname": "K̵i̵r̵k̵ ̵T̵r̵y̵c̵h̵e̵l̵ ☦︎",
+          "rawDescription": "I design malware. I write about malware. I share malware. I seek to align my efforts with God, family, and country.",
+          "created": "2017-08-26 21:30:57+00:00",
+          "followersCount": 3021,
+          "friendsCount": 857,
+          "statusesCount": 4718,
+          "favouritesCount": 42341,
+          "listedCount": 0,
+          "mediaCount": 316,
+          "location": "",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/2128021222692687872/h4IzVtBY_normal.jpg",
+          "profileBannerUrl": "https://pbs.twimg.com/profile_banners/901557602806632449/1747354203",
+          "protected": false,
+          "verified": false,
+          "blue": true,
+          "blueType": null,
+          "descriptionLinks": [
+            {
+              "url": "https://blackmagick.io",
+              "text": "blackmagick.io",
+              "tcourl": "https://t.co/FALzMZt5Rv"
+            }
+          ],
+          "pinnedIds": [
+            2128930734580900203
+          ],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "en",
+        "rawContent": "who gives a shit about offsec, look at this fuckin art for my next game https://t.co/FnU2rMsBNi",
+        "replyCount": 1,
+        "retweetCount": 0,
+        "likeCount": 2,
+        "quoteCount": 0,
+        "bookmarkedCount": 0,
+        "conversationId": 2132382554837733584,
+        "conversationIdStr": "2132382554837733584",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [],
+        "links": [],
+        "media": {
+          "photos": [
+            {
+              "url": "https://pbs.twimg.com/media/HZe-gy4XAAAFF1l.jpg"
+            }
+          ],
+          "videos": [],
+          "animated": []
+        },
+        "viewCount": 169,
+        "retweetedTweet": null,
+        "quotedTweet": null,
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": null,
+        "inReplyToTweetIdStr": null,
+        "inReplyToUser": null,
+        "source": null,
+        "sourceUrl": null,
+        "sourceLabel": null,
+        "card": null,
+        "possibly_sensitive": false,
+        "isQuoteStatus": false,
+        "isTranslatable": false,
+        "displayTextRange": [
+          0,
+          71
+        ],
+        "inReplyToScreenName": null,
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132382554837733584"
+          ],
+          "editable_until_msecs": "1797238193000",
+          "edits_remaining": "5",
+          "is_edit_eligible": false
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    },
+    {
+      "id": "2132383428415029395",
+      "list_name": "sec_list",
+      "author_handle": "Teach2Breach",
+      "author_name": "K̵i̵r̵k̵ ̵T̵r̵y̵c̵h̵e̵l̵ ☦︎",
+      "content": "are you seeing this? ya ya moonwalk, find functions in ntdll in memory. whatever man look at this shit https://t.co/ZV5OSlCB5V",
+      "url": "https://x.com/Teach2Breach/status/2132383428415029395",
+      "published_at": "2026-12-14 07:53:21+00:00",
+      "collected_at": "2026-12-14 09:30:42.730883+00:00",
+      "like_count": 0,
+      "retweet_count": 0,
+      "reply_count": 0,
+      "view_count": 36,
+      "hashtags": [],
+      "urls": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HZe_HaGXAAIkwHB.jpg"
+        ],
+        "videos": [],
+        "thumbnails": []
+      },
+      "is_retweet": false,
+      "is_quote": false,
+      "raw": {
+        "id": 2132383428415029395,
+        "id_str": "2132383428415029395",
+        "url": "https://x.com/Teach2Breach/status/2132383428415029395",
+        "date": "2026-12-14 07:53:21+00:00",
+        "user": {
+          "id": 901557602806632449,
+          "id_str": "901557602806632449",
+          "url": "https://x.com/Teach2Breach",
+          "username": "Teach2Breach",
+          "displayname": "K̵i̵r̵k̵ ̵T̵r̵y̵c̵h̵e̵l̵ ☦︎",
+          "rawDescription": "I design malware. I write about malware. I share malware. I seek to align my efforts with God, family, and country.",
+          "created": "2017-08-26 21:30:57+00:00",
+          "followersCount": 3021,
+          "friendsCount": 857,
+          "statusesCount": 4718,
+          "favouritesCount": 42341,
+          "listedCount": 0,
+          "mediaCount": 316,
+          "location": "",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/2128021222692687872/h4IzVtBY_normal.jpg",
+          "profileBannerUrl": "https://pbs.twimg.com/profile_banners/901557602806632449/1747354203",
+          "protected": false,
+          "verified": false,
+          "blue": true,
+          "blueType": null,
+          "descriptionLinks": [
+            {
+              "url": "https://blackmagick.io",
+              "text": "blackmagick.io",
+              "tcourl": "https://t.co/FALzMZt5Rv"
+            }
+          ],
+          "pinnedIds": [
+            2128930734580900203
+          ],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "en",
+        "rawContent": "are you seeing this? ya ya moonwalk, find functions in ntdll in memory. whatever man look at this shit https://t.co/ZV5OSlCB5V",
+        "replyCount": 0,
+        "retweetCount": 0,
+        "likeCount": 0,
+        "quoteCount": 0,
+        "bookmarkedCount": 0,
+        "conversationId": 2132382554837733584,
+        "conversationIdStr": "2132382554837733584",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [],
+        "links": [],
+        "media": {
+          "photos": [
+            {
+              "url": "https://pbs.twimg.com/media/HZe_HaGXAAIkwHB.jpg"
+            }
+          ],
+          "videos": [],
+          "animated": []
+        },
+        "viewCount": 36,
+        "retweetedTweet": null,
+        "quotedTweet": null,
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": 2132382554837733584,
+        "inReplyToTweetIdStr": "2132382554837733584",
+        "inReplyToUser": {
+          "id": 901557602806632449,
+          "id_str": "901557602806632449",
+          "username": "Teach2Breach",
+          "displayname": "K̵i̵r̵k̵ ̵T̵r̵y̵c̵h̵e̵l̵ ☦︎",
+          "_type": "snscrape.modules.twitter.UserRef"
+        },
+        "source": null,
+        "sourceUrl": null,
+        "sourceLabel": null,
+        "card": null,
+        "possibly_sensitive": false,
+        "isQuoteStatus": false,
+        "isTranslatable": false,
+        "displayTextRange": [
+          0,
+          102
+        ],
+        "inReplyToScreenName": "Teach2Breach",
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132383428415029395"
+          ],
+          "editable_until_msecs": "1797238401000",
+          "edits_remaining": "5",
+          "is_edit_eligible": false
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    },
+    {
+      "id": "2132360281338818942",
+      "list_name": "sec_list",
+      "author_handle": "Teach2Breach",
+      "author_name": "K̵i̵r̵k̵ ̵T̵r̵y̵c̵h̵e̵l̵ ☦︎",
+      "content": "xQc new top hacker and im not doing a bit. how is he not? doesnt understand the tech. brute forces it to his will through nothing but persistence and unimaginable use cases. hes a hacker. hes the modern example of a hacker. its beautiful",
+      "url": "https://x.com/Teach2Breach/status/2132360281338818942",
+      "published_at": "2026-12-14 06:21:23+00:00",
+      "collected_at": "2026-12-14 09:30:42.731153+00:00",
+      "like_count": 8,
+      "retweet_count": 0,
+      "reply_count": 3,
+      "view_count": 624,
+      "hashtags": [],
+      "urls": [],
+      "media": {
+        "photos": [],
+        "videos": [],
+        "thumbnails": []
+      },
+      "is_retweet": false,
+      "is_quote": false,
+      "raw": {
+        "id": 2132360281338818942,
+        "id_str": "2132360281338818942",
+        "url": "https://x.com/Teach2Breach/status/2132360281338818942",
+        "date": "2026-12-14 06:21:23+00:00",
+        "user": {
+          "id": 901557602806632449,
+          "id_str": "901557602806632449",
+          "url": "https://x.com/Teach2Breach",
+          "username": "Teach2Breach",
+          "displayname": "K̵i̵r̵k̵ ̵T̵r̵y̵c̵h̵e̵l̵ ☦︎",
+          "rawDescription": "I design malware. I write about malware. I share malware. I seek to align my efforts with God, family, and country.",
+          "created": "2017-08-26 21:30:57+00:00",
+          "followersCount": 3021,
+          "friendsCount": 857,
+          "statusesCount": 4718,
+          "favouritesCount": 42341,
+          "listedCount": 0,
+          "mediaCount": 316,
+          "location": "",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/2128021222692687872/h4IzVtBY_normal.jpg",
+          "profileBannerUrl": "https://pbs.twimg.com/profile_banners/901557602806632449/1747354203",
+          "protected": false,
+          "verified": false,
+          "blue": true,
+          "blueType": null,
+          "descriptionLinks": [
+            {
+              "url": "https://blackmagick.io",
+              "text": "blackmagick.io",
+              "tcourl": "https://t.co/FALzMZt5Rv"
+            }
+          ],
+          "pinnedIds": [
+            2128930734580900203
+          ],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "en",
+        "rawContent": "xQc new top hacker and im not doing a bit. how is he not? doesnt understand the tech. brute forces it to his will through nothing but persistence and unimaginable use cases. hes a hacker. hes the modern example of a hacker. its beautiful",
+        "replyCount": 3,
+        "retweetCount": 0,
+        "likeCount": 8,
+        "quoteCount": 0,
+        "bookmarkedCount": 0,
+        "conversationId": 2132360281338818942,
+        "conversationIdStr": "2132360281338818942",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [],
+        "links": [],
+        "media": {
+          "photos": [],
+          "videos": [],
+          "animated": []
+        },
+        "viewCount": 624,
+        "retweetedTweet": null,
+        "quotedTweet": null,
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": null,
+        "inReplyToTweetIdStr": null,
+        "inReplyToUser": null,
+        "source": null,
+        "sourceUrl": null,
+        "sourceLabel": null,
+        "card": null,
+        "possibly_sensitive": null,
+        "isQuoteStatus": false,
+        "isTranslatable": false,
+        "displayTextRange": [
+          0,
+          237
+        ],
+        "inReplyToScreenName": null,
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132360281338818942"
+          ],
+          "editable_until_msecs": "1797232883000",
+          "edits_remaining": "5",
+          "is_edit_eligible": true
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    },
+    {
+      "id": "2132381145664778610",
+      "list_name": "sec_list",
+      "author_handle": "Teach2Breach",
+      "author_name": "K̵i̵r̵k̵ ̵T̵r̵y̵c̵h̵e̵l̵ ☦︎",
+      "content": "@mfreeman451 probably more reliable to be fair",
+      "url": "https://x.com/Teach2Breach/status/2132381145664778610",
+      "published_at": "2026-12-14 07:44:17+00:00",
+      "collected_at": "2026-12-14 09:30:42.731369+00:00",
+      "like_count": 0,
+      "retweet_count": 0,
+      "reply_count": 1,
+      "view_count": 41,
+      "hashtags": [],
+      "urls": [],
+      "media": {
+        "photos": [],
+        "videos": [],
+        "thumbnails": []
+      },
+      "is_retweet": false,
+      "is_quote": false,
+      "raw": {
+        "id": 2132381145664778610,
+        "id_str": "2132381145664778610",
+        "url": "https://x.com/Teach2Breach/status/2132381145664778610",
+        "date": "2026-12-14 07:44:17+00:00",
+        "user": {
+          "id": 901557602806632449,
+          "id_str": "901557602806632449",
+          "url": "https://x.com/Teach2Breach",
+          "username": "Teach2Breach",
+          "displayname": "K̵i̵r̵k̵ ̵T̵r̵y̵c̵h̵e̵l̵ ☦︎",
+          "rawDescription": "I design malware. I write about malware. I share malware. I seek to align my efforts with God, family, and country.",
+          "created": "2017-08-26 21:30:57+00:00",
+          "followersCount": 3021,
+          "friendsCount": 857,
+          "statusesCount": 4718,
+          "favouritesCount": 42341,
+          "listedCount": 0,
+          "mediaCount": 316,
+          "location": "",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/2128021222692687872/h4IzVtBY_normal.jpg",
+          "profileBannerUrl": "https://pbs.twimg.com/profile_banners/901557602806632449/1747354203",
+          "protected": false,
+          "verified": false,
+          "blue": true,
+          "blueType": null,
+          "descriptionLinks": [
+            {
+              "url": "https://blackmagick.io",
+              "text": "blackmagick.io",
+              "tcourl": "https://t.co/FALzMZt5Rv"
+            }
+          ],
+          "pinnedIds": [
+            2128930734580900203
+          ],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "en",
+        "rawContent": "@mfreeman451 probably more reliable to be fair",
+        "replyCount": 1,
+        "retweetCount": 0,
+        "likeCount": 0,
+        "quoteCount": 0,
+        "bookmarkedCount": 0,
+        "conversationId": 2132360281338818942,
+        "conversationIdStr": "2132360281338818942",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [
+          {
+            "id": 64919582,
+            "id_str": "64919582",
+            "username": "mfreeman451",
+            "displayname": "mfreeman451",
+            "_type": "snscrape.modules.twitter.UserRef"
+          }
+        ],
+        "links": [],
+        "media": {
+          "photos": [],
+          "videos": [],
+          "animated": []
+        },
+        "viewCount": 41,
+        "retweetedTweet": null,
+        "quotedTweet": null,
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": 2132380736489447823,
+        "inReplyToTweetIdStr": "2132380736489447823",
+        "inReplyToUser": {
+          "id": 64919582,
+          "id_str": "64919582",
+          "username": "mfreeman451",
+          "displayname": "mfreeman451",
+          "_type": "snscrape.modules.twitter.UserRef"
+        },
+        "source": null,
+        "sourceUrl": null,
+        "sourceLabel": null,
+        "card": null,
+        "possibly_sensitive": null,
+        "isQuoteStatus": false,
+        "isTranslatable": false,
+        "displayTextRange": [
+          13,
+          46
+        ],
+        "inReplyToScreenName": "mfreeman451",
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132381145664778610"
+          ],
+          "editable_until_msecs": "1797237857000",
+          "edits_remaining": "5",
+          "is_edit_eligible": false
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    },
+    {
+      "id": "2132382172736835607",
+      "list_name": "sec_list",
+      "author_handle": "Teach2Breach",
+      "author_name": "K̵i̵r̵k̵ ̵T̵r̵y̵c̵h̵e̵l̵ ☦︎",
+      "content": "@mfreeman451 if you're not checking your doc against chatgpt, you're gonna die early",
+      "url": "https://x.com/Teach2Breach/status/2132382172736835607",
+      "published_at": "2026-12-14 07:48:22+00:00",
+      "collected_at": "2026-12-14 09:30:42.731566+00:00",
+      "like_count": 0,
+      "retweet_count": 0,
+      "reply_count": 1,
+      "view_count": 22,
+      "hashtags": [],
+      "urls": [],
+      "media": {
+        "photos": [],
+        "videos": [],
+        "thumbnails": []
+      },
+      "is_retweet": false,
+      "is_quote": false,
+      "raw": {
+        "id": 2132382172736835607,
+        "id_str": "2132382172736835607",
+        "url": "https://x.com/Teach2Breach/status/2132382172736835607",
+        "date": "2026-12-14 07:48:22+00:00",
+        "user": {
+          "id": 901557602806632449,
+          "id_str": "901557602806632449",
+          "url": "https://x.com/Teach2Breach",
+          "username": "Teach2Breach",
+          "displayname": "K̵i̵r̵k̵ ̵T̵r̵y̵c̵h̵e̵l̵ ☦︎",
+          "rawDescription": "I design malware. I write about malware. I share malware. I seek to align my efforts with God, family, and country.",
+          "created": "2017-08-26 21:30:57+00:00",
+          "followersCount": 3021,
+          "friendsCount": 857,
+          "statusesCount": 4718,
+          "favouritesCount": 42341,
+          "listedCount": 0,
+          "mediaCount": 316,
+          "location": "",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/2128021222692687872/h4IzVtBY_normal.jpg",
+          "profileBannerUrl": "https://pbs.twimg.com/profile_banners/901557602806632449/1747354203",
+          "protected": false,
+          "verified": false,
+          "blue": true,
+          "blueType": null,
+          "descriptionLinks": [
+            {
+              "url": "https://blackmagick.io",
+              "text": "blackmagick.io",
+              "tcourl": "https://t.co/FALzMZt5Rv"
+            }
+          ],
+          "pinnedIds": [
+            2128930734580900203
+          ],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "en",
+        "rawContent": "@mfreeman451 if you're not checking your doc against chatgpt, you're gonna die early",
+        "replyCount": 1,
+        "retweetCount": 0,
+        "likeCount": 0,
+        "quoteCount": 0,
+        "bookmarkedCount": 0,
+        "conversationId": 2132360281338818942,
+        "conversationIdStr": "2132360281338818942",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [
+          {
+            "id": 64919582,
+            "id_str": "64919582",
+            "username": "mfreeman451",
+            "displayname": "mfreeman451",
+            "_type": "snscrape.modules.twitter.UserRef"
+          }
+        ],
+        "links": [],
+        "media": {
+          "photos": [],
+          "videos": [],
+          "animated": []
+        },
+        "viewCount": 22,
+        "retweetedTweet": null,
+        "quotedTweet": null,
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": 2132381145664778610,
+        "inReplyToTweetIdStr": "2132381145664778610",
+        "inReplyToUser": {
+          "id": 901557602806632449,
+          "id_str": "901557602806632449",
+          "username": "Teach2Breach",
+          "displayname": "K̵i̵r̵k̵ ̵T̵r̵y̵c̵h̵e̵l̵ ☦︎",
+          "_type": "snscrape.modules.twitter.UserRef"
+        },
+        "source": null,
+        "sourceUrl": null,
+        "sourceLabel": null,
+        "card": null,
+        "possibly_sensitive": null,
+        "isQuoteStatus": false,
+        "isTranslatable": false,
+        "displayTextRange": [
+          13,
+          84
+        ],
+        "inReplyToScreenName": "Teach2Breach",
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132382172736835607"
+          ],
+          "editable_until_msecs": "1797238102000",
+          "edits_remaining": "5",
+          "is_edit_eligible": false
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    },
+    {
+      "id": "2132375788091768980",
+      "list_name": "sec_list",
+      "author_handle": "kernullist",
+      "author_name": "kernullist",
+      "content": "I had GPT 6.3 Astra fix bugs in my coding harness. It was going well at first, but then it got blocked by a guardrail and stopped. 😒\nIt's nothing more than a simple harness, so I have no idea what triggered it, but I just dropped it.\nEnded up asking Deepseek again, my reliable buddy that does everything for me.",
+      "url": "https://x.com/kernullist/status/2132375788091768980",
+      "published_at": "2026-12-14 07:23:00+00:00",
+      "collected_at": "2026-12-14 09:30:42.731780+00:00",
+      "like_count": 8,
+      "retweet_count": 0,
+      "reply_count": 3,
+      "view_count": 469,
+      "hashtags": [],
+      "urls": [],
+      "media": {
+        "photos": [],
+        "videos": [],
+        "thumbnails": []
+      },
+      "is_retweet": false,
+      "is_quote": false,
+      "raw": {
+        "id": 2132375788091768980,
+        "id_str": "2132375788091768980",
+        "url": "https://x.com/kernullist/status/2132375788091768980",
+        "date": "2026-12-14 07:23:00+00:00",
+        "user": {
+          "id": 4339209672,
+          "id_str": "4339209672",
+          "url": "https://x.com/kernullist",
+          "username": "kernullist",
+          "displayname": "kernullist",
+          "rawDescription": "Security researcher focused on Windows internals.\nhttps://t.co/1hoZxnzccW",
+          "created": "2015-11-24 00:22:07+00:00",
+          "followersCount": 1569,
+          "friendsCount": 2782,
+          "statusesCount": 5353,
+          "favouritesCount": 14882,
+          "listedCount": 0,
+          "mediaCount": 109,
+          "location": "대한민국",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/2051490087087833088/IMd4lyFU_normal.jpg",
+          "profileBannerUrl": "",
+          "protected": false,
+          "verified": false,
+          "blue": true,
+          "blueType": null,
+          "descriptionLinks": [
+            {
+              "url": "https://github.com/kernullist",
+              "text": "github.com/kernullist",
+              "tcourl": "https://t.co/1hoZxnzccW"
+            },
+            {
+              "url": "https://kernullist.github.io/kernullist-blog/",
+              "text": "kernullist.github.io/kernullist-blo…",
+              "tcourl": "https://t.co/NkoeyqV93l"
+            }
+          ],
+          "pinnedIds": [
+            2056385670458007650
+          ],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "en",
+        "rawContent": "I had GPT 6.3 Astra fix bugs in my coding harness. It was going well at first, but then it got blocked by a guardrail and stopped. 😒\nIt's nothing more than a simple harness, so I have no idea what triggered it, but I just dropped it.\nEnded up asking Deepseek again, my reliable buddy that does everything for me.",
+        "replyCount": 3,
+        "retweetCount": 0,
+        "likeCount": 8,
+        "quoteCount": 0,
+        "bookmarkedCount": 0,
+        "conversationId": 2132375788091768980,
+        "conversationIdStr": "2132375788091768980",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [],
+        "links": [],
+        "media": {
+          "photos": [],
+          "videos": [],
+          "animated": []
+        },
+        "viewCount": 469,
+        "retweetedTweet": null,
+        "quotedTweet": null,
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": null,
+        "inReplyToTweetIdStr": null,
+        "inReplyToUser": null,
+        "source": null,
+        "sourceUrl": null,
+        "sourceLabel": null,
+        "card": null,
+        "possibly_sensitive": null,
+        "isQuoteStatus": false,
+        "isTranslatable": false,
+        "displayTextRange": [
+          0,
+          277
+        ],
+        "inReplyToScreenName": null,
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132375788091768980"
+          ],
+          "editable_until_msecs": "1797236580000",
+          "edits_remaining": "5",
+          "is_edit_eligible": true
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    },
+    {
+      "id": "2132368161563369789",
+      "list_name": "sec_list",
+      "author_handle": "in19h",
+      "author_name": "Kenan Sulayman",
+      "content": "I extracted the cheats for GTA6, here's a little cheat sheet for your consumption :-) https://t.co/uapSpw65sm",
+      "url": "https://x.com/in19h/status/2132368161563369789",
+      "published_at": "2026-12-14 06:52:41+00:00",
+      "collected_at": "2026-12-14 09:30:42.731979+00:00",
+      "like_count": 9,
+      "retweet_count": 1,
+      "reply_count": 1,
+      "view_count": 815,
+      "hashtags": [],
+      "urls": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HZexPA8W4AApngs.jpg",
+          "https://pbs.twimg.com/media/HZexPlmXcAAy5td.jpg",
+          "https://pbs.twimg.com/media/HZexQD6XAAA7nsn.jpg"
+        ],
+        "videos": [],
+        "thumbnails": []
+      },
+      "is_retweet": false,
+      "is_quote": false,
+      "raw": {
+        "id": 2132368161563369789,
+        "id_str": "2132368161563369789",
+        "url": "https://x.com/in19h/status/2132368161563369789",
+        "date": "2026-12-14 06:52:41+00:00",
+        "user": {
+          "id": 14542160,
+          "id_str": "14542160",
+          "url": "https://x.com/in19h",
+          "username": "in19h",
+          "displayname": "Kenan Sulayman",
+          "rawDescription": "artificial intelligence to serve our democracies / @HexRaysSA",
+          "created": "2008-04-26 10:15:00+00:00",
+          "followersCount": 4457,
+          "friendsCount": 1405,
+          "statusesCount": 769,
+          "favouritesCount": 3524,
+          "listedCount": 0,
+          "mediaCount": 64,
+          "location": "",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/2095541243363155974/MPn7N9JP_normal.jpg",
+          "profileBannerUrl": "https://pbs.twimg.com/profile_banners/14542160/1792355089",
+          "protected": false,
+          "verified": false,
+          "blue": true,
+          "blueType": null,
+          "descriptionLinks": [
+            {
+              "url": "http://sly.mn",
+              "text": "sly.mn",
+              "tcourl": "https://t.co/tO2tVZoIjC"
+            }
+          ],
+          "pinnedIds": [
+            2114715839299563982
+          ],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "en",
+        "rawContent": "I extracted the cheats for GTA6, here's a little cheat sheet for your consumption :-) https://t.co/uapSpw65sm",
+        "replyCount": 1,
+        "retweetCount": 1,
+        "likeCount": 9,
+        "quoteCount": 0,
+        "bookmarkedCount": 5,
+        "conversationId": 2132368161563369789,
+        "conversationIdStr": "2132368161563369789",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [],
+        "links": [],
+        "media": {
+          "photos": [
+            {
+              "url": "https://pbs.twimg.com/media/HZexPA8W4AApngs.jpg"
+            },
+            {
+              "url": "https://pbs.twimg.com/media/HZexPlmXcAAy5td.jpg"
+            },
+            {
+              "url": "https://pbs.twimg.com/media/HZexQD6XAAA7nsn.jpg"
+            }
+          ],
+          "videos": [],
+          "animated": []
+        },
+        "viewCount": 815,
+        "retweetedTweet": null,
+        "quotedTweet": null,
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": null,
+        "inReplyToTweetIdStr": null,
+        "inReplyToUser": null,
+        "source": null,
+        "sourceUrl": null,
+        "sourceLabel": null,
+        "card": null,
+        "possibly_sensitive": false,
+        "isQuoteStatus": false,
+        "isTranslatable": false,
+        "displayTextRange": [
+          0,
+          85
+        ],
+        "inReplyToScreenName": null,
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132368161563369789"
+          ],
+          "editable_until_msecs": "1797234761000",
+          "edits_remaining": "5",
+          "is_edit_eligible": false
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    },
+    {
+      "id": "2132370492048744651",
+      "list_name": "sec_list",
+      "author_handle": "in19h",
+      "author_name": "Kenan Sulayman",
+      "content": "Here's a PDF: https://t.co/wCZAyCm0XJ",
+      "url": "https://x.com/in19h/status/2132370492048744651",
+      "published_at": "2026-12-14 07:01:57+00:00",
+      "collected_at": "2026-12-14 09:30:42.732164+00:00",
+      "like_count": 0,
+      "retweet_count": 0,
+      "reply_count": 0,
+      "view_count": 78,
+      "hashtags": [],
+      "urls": [
+        "https://tmp.zr.ax/phone-cheats.pdf"
+      ],
+      "media": {
+        "photos": [],
+        "videos": [],
+        "thumbnails": []
+      },
+      "is_retweet": false,
+      "is_quote": false,
+      "raw": {
+        "id": 2132370492048744651,
+        "id_str": "2132370492048744651",
+        "url": "https://x.com/in19h/status/2132370492048744651",
+        "date": "2026-12-14 07:01:57+00:00",
+        "user": {
+          "id": 14542160,
+          "id_str": "14542160",
+          "url": "https://x.com/in19h",
+          "username": "in19h",
+          "displayname": "Kenan Sulayman",
+          "rawDescription": "artificial intelligence to serve our democracies / @HexRaysSA",
+          "created": "2008-04-26 10:15:00+00:00",
+          "followersCount": 4457,
+          "friendsCount": 1405,
+          "statusesCount": 769,
+          "favouritesCount": 3524,
+          "listedCount": 0,
+          "mediaCount": 64,
+          "location": "",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/2095541243363155974/MPn7N9JP_normal.jpg",
+          "profileBannerUrl": "https://pbs.twimg.com/profile_banners/14542160/1792355089",
+          "protected": false,
+          "verified": false,
+          "blue": true,
+          "blueType": null,
+          "descriptionLinks": [
+            {
+              "url": "http://sly.mn",
+              "text": "sly.mn",
+              "tcourl": "https://t.co/tO2tVZoIjC"
+            }
+          ],
+          "pinnedIds": [
+            2114715839299563982
+          ],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "en",
+        "rawContent": "Here's a PDF: https://t.co/wCZAyCm0XJ",
+        "replyCount": 0,
+        "retweetCount": 0,
+        "likeCount": 0,
+        "quoteCount": 0,
+        "bookmarkedCount": 0,
+        "conversationId": 2132368161563369789,
+        "conversationIdStr": "2132368161563369789",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [],
+        "links": [
+          {
+            "url": "https://tmp.zr.ax/phone-cheats.pdf",
+            "text": "tmp.zr.ax/phone-cheats.p…",
+            "tcourl": "https://t.co/wCZAyCm0XJ"
+          }
+        ],
+        "media": {
+          "photos": [],
+          "videos": [],
+          "animated": []
+        },
+        "viewCount": 78,
+        "retweetedTweet": null,
+        "quotedTweet": null,
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": 2132368161563369789,
+        "inReplyToTweetIdStr": "2132368161563369789",
+        "inReplyToUser": {
+          "id": 14542160,
+          "id_str": "14542160",
+          "username": "in19h",
+          "displayname": "Kenan Sulayman",
+          "_type": "snscrape.modules.twitter.UserRef"
+        },
+        "source": null,
+        "sourceUrl": null,
+        "sourceLabel": null,
+        "card": null,
+        "possibly_sensitive": false,
+        "isQuoteStatus": false,
+        "isTranslatable": false,
+        "displayTextRange": [
+          0,
+          37
+        ],
+        "inReplyToScreenName": "in19h",
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132370492048744651"
+          ],
+          "editable_until_msecs": "1797235317000",
+          "edits_remaining": "5",
+          "is_edit_eligible": false
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    },
+    {
+      "id": "2132370280471548412",
+      "list_name": "sec_list",
+      "author_handle": "NetAskari",
+      "author_name": "NetAskari",
+      "content": "RT @sysxplore: 🚨 A researcher has released an unpatched iPhone exploit after Apple sat on the report for five months.\n\nhotd0g is a sandbox escape that works on iOS 15.0 through 27.3 RC. A malicious app can use it to read and write other apps' data, your media and much of the phone's Library folder. The Keychain, privacy permissions and live Health data stay out of reach.\n\nThe researcher says they reported it on 24 July 2026, and Apple's \"Fall 2026 fix estimate just disappeared one day.\"\n\nTheir note to Apple: \"I really didn't want to drop this as a 0 day. I know the risks that come with releasing it before it is fixed, but your actions force me to do it.\"\n\nThey also say \"at least two different people also have it in hand.\" There is no patch yet, and the full exploit code is public on GitHub.",
+      "url": "https://x.com/NetAskari/status/2132370280471548412",
+      "published_at": "2026-12-14 07:01:07+00:00",
+      "collected_at": "2026-12-14 09:30:42.732432+00:00",
+      "like_count": 0,
+      "retweet_count": 79,
+      "reply_count": 0,
+      "view_count": 60,
+      "hashtags": [],
+      "urls": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HZY7BvCWEAEDs_i.jpg",
+          "https://pbs.twimg.com/media/HZY7BvFXAAAjUyE.jpg",
+          "https://pbs.twimg.com/media/HZY7BvDWUAApWq4.jpg"
+        ],
+        "videos": [],
+        "thumbnails": []
+      },
+      "is_retweet": true,
+      "is_quote": false,
+      "raw": {
+        "id": 2132370280471548412,
+        "id_str": "2132370280471548412",
+        "url": "https://x.com/NetAskari/status/2132370280471548412",
+        "date": "2026-12-14 07:01:07+00:00",
+        "user": {
+          "id": 1885592367090077696,
+          "id_str": "1885592367090077696",
+          "url": "https://x.com/NetAskari",
+          "username": "NetAskari",
+          "displayname": "NetAskari",
+          "rawDescription": "Blog on Chinese cyber operations, online surveillance, always on the hunt for leaked documents : https://t.co/VL2r9IVMh2 | https://t.co/eVXinXmzYd",
+          "created": "2025-02-01 07:33:59+00:00",
+          "followersCount": 14134,
+          "friendsCount": 160,
+          "statusesCount": 2223,
+          "favouritesCount": 1498,
+          "listedCount": 0,
+          "mediaCount": 708,
+          "location": "World",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/1885592770691117056/1rYOeLlG_normal.jpg",
+          "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1885592367090077696/1789123484",
+          "protected": false,
+          "verified": false,
+          "blue": true,
+          "blueType": null,
+          "descriptionLinks": [
+            {
+              "url": "http://www.NetAskari.com",
+              "text": "NetAskari.com",
+              "tcourl": "https://t.co/VL2r9IVMh2"
+            },
+            {
+              "url": "http://deaddrop.netaskari.online",
+              "text": "deaddrop.netaskari.online",
+              "tcourl": "https://t.co/eVXinXmzYd"
+            },
+            {
+              "url": "http://www.netaskari.online",
+              "text": "netaskari.online",
+              "tcourl": "https://t.co/6EG7TMmnBL"
+            }
+          ],
+          "pinnedIds": [
+            2120544816790454462
+          ],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "en",
+        "rawContent": "RT @sysxplore: 🚨 A researcher has released an unpatched iPhone exploit after Apple sat on the report for five months.\n\nhotd0g is a sandbox escape that works on iOS 15.0 through 27.3 RC. A malicious app can use it to read and write other apps' data, your media and much of the phone's Library folder. The Keychain, privacy permissions and live Health data stay out of reach.\n\nThe researcher says they reported it on 24 July 2026, and Apple's \"Fall 2026 fix estimate just disappeared one day.\"\n\nTheir note to Apple: \"I really didn't want to drop this as a 0 day. I know the risks that come with releasing it before it is fixed, but your actions force me to do it.\"\n\nThey also say \"at least two different people also have it in hand.\" There is no patch yet, and the full exploit code is public on GitHub.",
+        "replyCount": 0,
+        "retweetCount": 79,
+        "likeCount": 0,
+        "quoteCount": 0,
+        "bookmarkedCount": 0,
+        "conversationId": 2132370280471548412,
+        "conversationIdStr": "2132370280471548412",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [
+          {
+            "id": 1655148063566995456,
+            "id_str": "1655148063566995456",
+            "username": "sysxplore",
+            "displayname": "sysxplore",
+            "_type": "snscrape.modules.twitter.UserRef"
+          }
+        ],
+        "links": [],
+        "media": {
+          "photos": [],
+          "videos": [],
+          "animated": []
+        },
+        "viewCount": 60,
+        "retweetedTweet": {
+          "id": 2131956383431917803,
+          "id_str": "2131956383431917803",
+          "url": "https://x.com/sysxplore/status/2131956383431917803",
+          "date": "2026-12-13 03:36:26+00:00",
+          "user": {
+            "id": 1655148063566995456,
+            "id_str": "1655148063566995456",
+            "url": "https://x.com/sysxplore",
+            "username": "sysxplore",
+            "displayname": "sysxplore",
+            "rawDescription": "Linux, open source & security news, daily 🐧 Learn Linux → https://t.co/gPoaPe38pj, @fswlinux.",
+            "created": "2023-05-07 09:50:46+00:00",
+            "followersCount": 97044,
+            "friendsCount": 30,
+            "statusesCount": 6711,
+            "favouritesCount": 3723,
+            "listedCount": 0,
+            "mediaCount": 2291,
+            "location": "Learn",
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1855587394470195200/tahq2U-3_normal.jpg",
+            "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1655148063566995456/1779987670",
+            "protected": false,
+            "verified": false,
+            "blue": true,
+            "blueType": null,
+            "descriptionLinks": [
+              {
+                "url": "http://firststepswithlinux.com",
+                "text": "firststepswithlinux.com",
+                "tcourl": "https://t.co/gPoaPe38pj"
+              },
+              {
+                "url": "http://sysxplore.com",
+                "text": "sysxplore.com",
+                "tcourl": "https://t.co/6bdjD3CDYI"
+              }
+            ],
+            "pinnedIds": [
+              2122958339093180523
+            ],
+            "_type": "snscrape.modules.twitter.User"
+          },
+          "lang": "en",
+          "rawContent": "🚨 A researcher has released an unpatched iPhone exploit after Apple sat on the report for five months.\n\nhotd0g is a sandbox escape that works on iOS 15.0 through 27.3 RC. A malicious app can use it to read and write other apps' data, your media and much of the phone's Library folder. The Keychain, privacy permissions and live Health data stay out of reach.\n\nThe researcher says they reported it on 24 July 2026, and Apple's \"Fall 2026 fix estimate just disappeared one day.\"\n\nTheir note to Apple: \"I really didn't want to drop this as a 0 day. I know the risks that come with releasing it before it is fixed, but your actions force me to do it.\"\n\nThey also say \"at least two different people also have it in hand.\" There is no patch yet, and the full exploit code is public on GitHub.",
+          "replyCount": 25,
+          "retweetCount": 79,
+          "likeCount": 768,
+          "quoteCount": 13,
+          "bookmarkedCount": 219,
+          "conversationId": 2131956383431917803,
+          "conversationIdStr": "2131956383431917803",
+          "hashtags": [],
+          "cashtags": [],
+          "mentionedUsers": [],
+          "links": [],
+          "media": {
+            "photos": [
+              {
+                "url": "https://pbs.twimg.com/media/HZY7BvCWEAEDs_i.jpg"
+              },
+              {
+                "url": "https://pbs.twimg.com/media/HZY7BvFXAAAjUyE.jpg"
+              },
+              {
+                "url": "https://pbs.twimg.com/media/HZY7BvDWUAApWq4.jpg"
+              }
+            ],
+            "videos": [],
+            "animated": []
+          },
+          "viewCount": 57173,
+          "retweetedTweet": null,
+          "quotedTweet": null,
+          "place": null,
+          "coordinates": null,
+          "inReplyToTweetId": null,
+          "inReplyToTweetIdStr": null,
+          "inReplyToUser": null,
+          "source": null,
+          "sourceUrl": null,
+          "sourceLabel": null,
+          "card": null,
+          "possibly_sensitive": false,
+          "isQuoteStatus": false,
+          "isTranslatable": false,
+          "displayTextRange": [
+            0,
+            276
+          ],
+          "inReplyToScreenName": null,
+          "editControl": {
+            "edit_tweet_ids": [
+              "2131956383431917803"
+            ],
+            "editable_until_msecs": "1797136586000",
+            "edits_remaining": "5",
+            "is_edit_eligible": true
+          },
+          "voiceInfo": null,
+          "_type": "snscrape.modules.twitter.Tweet"
+        },
+        "quotedTweet": null,
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": null,
+        "inReplyToTweetIdStr": null,
+        "inReplyToUser": null,
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "sourceUrl": "https://mobile.twitter.com",
+        "sourceLabel": "Twitter Web App",
+        "card": null,
+        "possibly_sensitive": null,
+        "isQuoteStatus": false,
+        "isTranslatable": false,
+        "displayTextRange": [
+          0,
+          139
+        ],
+        "inReplyToScreenName": null,
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132370280471548412"
+          ],
+          "editable_until_msecs": "1797235267045",
+          "edits_remaining": "5",
+          "is_edit_eligible": false
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    },
+    {
+      "id": "2132363078805454911",
+      "list_name": "sec_list",
+      "author_handle": "0x534c",
+      "author_name": "Steven Lim",
+      "content": "RT @Darkfibr3: Our adaptive IIS honeypot just baited two active NemesIIS (CVE-2026-142748) crews into dropping two unpublished, memory-only .NET Stage-2 implants straight into our morgue.\n\nBoth compiled 5.5 hours apart on Dec 11. Zero hits on ThreatFox or MalwareBazaar before our 6/6 net-new filing today.\n\nFirst up: godpotato_loader.exe (NmsLoader, 20,480B https://t.co/eKDvFya9yl, SHA256 99e2740d5b3ce0b2d3b72e624530c20a48343333288eee41fa0cdd830abfefd9). Delivered five times over 42 hours from five compromised Windows/IIS servers across CN, LY, and US (victim hostnames withheld). Never hits disk. It lives inside HttpContext.Current.Cache(nmsldr), patches AmsiScanBuffer fail-open, decrypts SHA-256 Stage-3 payloads, runs GodPotato with a combase RPC-hook reuse guard (nmsgp_used), and drops C:\\Windows\\Temp\\nms_stage.exe. Public IR writeups only saw nms_stage.exe on disk. This is the missing memory-only loader that puts it there.\n\nSecond one is wilder: yk_aio.dll (10,240B C#, SHA256 fb603f9e5a3031e03a857e80e410dd78eac34bc43cb0005db73d61b860a1d349), thrown through Cloudflare WARP as a one-shot reflective load into w3wp.exe. It calls RegisterVirtualPathProviderInternal to install an in-memory filter blocking rival NemesIIS exploits (WinSxS and (X( paths) unless requests carry x-yk-key: yk_1ec0668e7799fa6482465e377be015d1. A cryptominer hotpatching IIS in RAM to kick competing threat actors off the box. Then it pulls a GZip miner over raw TLS (fake SNI https://t.co/PfuUKcA4an) into %TEMP%\\ASPNET_Cache\\iisexpress_worker.exe across four hardcoded net-new relay/pool endpoints (141[.]5[.]106[.]191:8080, 104[.]167[.]241[.]131:8081, 47[.]84[.]15[.]227:80, 210[.]91[.]119[.]144:80), pinned to TLS fingerprint f4e108168be4ce56777edb841613b8a45675c25f28ad97f99d3d4cddc9ceb102.\n\nPatching .NET without rebooting leaves both HttpContext.Cache payloads and rogue VirtualPathProviders alive inside w3wp.exe. Patch, reboot, sweep %TEMP%\\ASPNET_Cache\\ and C:\\Windows\\Temp\\nms_stage.exe, and rotate your MachineKeys.\n\nFull static teardown, 6/6 net-new IOCs, and 3 verified YARA rules (0 FP):\nhttps://t.co/Msp4YPw9fF",
+      "url": "https://x.com/0x534c/status/2132363078805454911",
+      "published_at": "2026-12-14 06:32:30+00:00",
+      "collected_at": "2026-12-14 09:30:42.732891+00:00",
+      "like_count": 0,
+      "retweet_count": 35,
+      "reply_count": 0,
+      "view_count": 125,
+      "hashtags": [],
+      "urls": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HZcUbaSXIAA6ttl.jpg"
+        ],
+        "videos": [],
+        "thumbnails": []
+      },
+      "is_retweet": true,
+      "is_quote": false,
+      "raw": {
+        "id": 2132363078805454911,
+        "id_str": "2132363078805454911",
+        "url": "https://x.com/0x534c/status/2132363078805454911",
+        "date": "2026-12-14 06:32:30+00:00",
+        "user": {
+          "id": 42794499,
+          "id_str": "42794499",
+          "url": "https://x.com/0x534c",
+          "username": "0x534c",
+          "displayname": "Steven Lim",
+          "rawDescription": "Microsoft Security MVP · Global Top 50 Cybersecurity Professional · KQLWizard · Favikon Authenticity Score: 99.5/100",
+          "created": "2009-05-27 02:33:40+00:00",
+          "followersCount": 8331,
+          "friendsCount": 998,
+          "statusesCount": 997,
+          "favouritesCount": 504,
+          "listedCount": 0,
+          "mediaCount": 687,
+          "location": "Singapore",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/2094110589723488256/BuszsLvy_normal.jpg",
+          "profileBannerUrl": "https://pbs.twimg.com/profile_banners/42794499/1792479116",
+          "protected": false,
+          "verified": false,
+          "blue": true,
+          "blueType": null,
+          "descriptionLinks": [
+            {
+              "url": "https://www.krown.me/steven-lim",
+              "text": "krown.me/steven-lim",
+              "tcourl": "https://t.co/lv2HZAiCLF"
+            }
+          ],
+          "pinnedIds": [
+            2017922961261691334
+          ],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "en",
+        "rawContent": "RT @Darkfibr3: Our adaptive IIS honeypot just baited two active NemesIIS (CVE-2026-142748) crews into dropping two unpublished, memory-only .NET Stage-2 implants straight into our morgue.\n\nBoth compiled 5.5 hours apart on Dec 11. Zero hits on ThreatFox or MalwareBazaar before our 6/6 net-new filing today.\n\nFirst up: godpotato_loader.exe (NmsLoader, 20,480B https://t.co/eKDvFya9yl, SHA256 99e2740d5b3ce0b2d3b72e624530c20a48343333288eee41fa0cdd830abfefd9). Delivered five times over 42 hours from five compromised Windows/IIS servers across CN, LY, and US (victim hostnames withheld). Never hits disk. It lives inside HttpContext.Current.Cache(nmsldr), patches AmsiScanBuffer fail-open, decrypts SHA-256 Stage-3 payloads, runs GodPotato with a combase RPC-hook reuse guard (nmsgp_used), and drops C:\\Windows\\Temp\\nms_stage.exe. Public IR writeups only saw nms_stage.exe on disk. This is the missing memory-only loader that puts it there.\n\nSecond one is wilder: yk_aio.dll (10,240B C#, SHA256 fb603f9e5a3031e03a857e80e410dd78eac34bc43cb0005db73d61b860a1d349), thrown through Cloudflare WARP as a one-shot reflective load into w3wp.exe. It calls RegisterVirtualPathProviderInternal to install an in-memory filter blocking rival NemesIIS exploits (WinSxS and (X( paths) unless requests carry x-yk-key: yk_1ec0668e7799fa6482465e377be015d1. A cryptominer hotpatching IIS in RAM to kick competing threat actors off the box. Then it pulls a GZip miner over raw TLS (fake SNI https://t.co/PfuUKcA4an) into %TEMP%\\ASPNET_Cache\\iisexpress_worker.exe across four hardcoded net-new relay/pool endpoints (141[.]5[.]106[.]191:8080, 104[.]167[.]241[.]131:8081, 47[.]84[.]15[.]227:80, 210[.]91[.]119[.]144:80), pinned to TLS fingerprint f4e108168be4ce56777edb841613b8a45675c25f28ad97f99d3d4cddc9ceb102.\n\nPatching .NET without rebooting leaves both HttpContext.Cache payloads and rogue VirtualPathProviders alive inside w3wp.exe. Patch, reboot, sweep %TEMP%\\ASPNET_Cache\\ and C:\\Windows\\Temp\\nms_stage.exe, and rotate your MachineKeys.\n\nFull static teardown, 6/6 net-new IOCs, and 3 verified YARA rules (0 FP):\nhttps://t.co/Msp4YPw9fF",
+        "replyCount": 0,
+        "retweetCount": 35,
+        "likeCount": 0,
+        "quoteCount": 0,
+        "bookmarkedCount": 0,
+        "conversationId": 2132363078805454911,
+        "conversationIdStr": "2132363078805454911",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [
+          {
+            "id": 1600010602528792577,
+            "id_str": "1600010602528792577",
+            "username": "Darkfibr3",
+            "displayname": "DarkFibre",
+            "_type": "snscrape.modules.twitter.UserRef"
+          }
+        ],
+        "links": [],
+        "media": {
+          "photos": [],
+          "videos": [],
+          "animated": []
+        },
+        "viewCount": 125,
+        "retweetedTweet": {
+          "id": 2132195419501334957,
+          "id_str": "2132195419501334957",
+          "url": "https://x.com/Darkfibr3/status/2132195419501334957",
+          "date": "2026-12-13 19:26:16+00:00",
+          "user": {
+            "id": 1600010602528792577,
+            "id_str": "1600010602528792577",
+            "url": "https://x.com/Darkfibr3",
+            "username": "Darkfibr3",
+            "displayname": "DarkFibre",
+            "rawDescription": "Founder & Researcher, Blackfish Security\nAI-augmented defense, human-attested.\nMalware · Intrusion Forensics · Firmware\nPersistence engineering. C2 to Silicon.",
+            "created": "2022-12-06 06:14:13+00:00",
+            "followersCount": 2126,
+            "friendsCount": 1099,
+            "statusesCount": 18929,
+            "favouritesCount": 22572,
+            "listedCount": 0,
+            "mediaCount": 1029,
+            "location": "United States",
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/2127949140327837696/Nzt23uV0_normal.jpg",
+            "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1600010602528792577/1796177586",
+            "protected": false,
+            "verified": false,
+            "blue": true,
+            "blueType": null,
+            "descriptionLinks": [
+              {
+                "url": "http://Blackfish-defended.com",
+                "text": "Blackfish-defended.com",
+                "tcourl": "https://t.co/DmBFUgMQb2"
+              }
+            ],
+            "pinnedIds": [
+              2132265638827618309
+            ],
+            "_type": "snscrape.modules.twitter.User"
+          },
+          "lang": "en",
+          "rawContent": "Our adaptive IIS honeypot just baited two active NemesIIS (CVE-2026-142748) crews into dropping two unpublished, memory-only .NET Stage-2 implants straight into our morgue.\n\nBoth compiled 5.5 hours apart on Dec 11. Zero hits on ThreatFox or MalwareBazaar before our 6/6 net-new filing today.\n\nFirst up: godpotato_loader.exe (NmsLoader, 20,480B https://t.co/eKDvFya9yl, SHA256 99e2740d5b3ce0b2d3b72e624530c20a48343333288eee41fa0cdd830abfefd9). Delivered five times over 42 hours from five compromised Windows/IIS servers across CN, LY, and US (victim hostnames withheld). Never hits disk. It lives inside HttpContext.Current.Cache(nmsldr), patches AmsiScanBuffer fail-open, decrypts SHA-256 Stage-3 payloads, runs GodPotato with a combase RPC-hook reuse guard (nmsgp_used), and drops C:\\Windows\\Temp\\nms_stage.exe. Public IR writeups only saw nms_stage.exe on disk. This is the missing memory-only loader that puts it there.\n\nSecond one is wilder: yk_aio.dll (10,240B C#, SHA256 fb603f9e5a3031e03a857e80e410dd78eac34bc43cb0005db73d61b860a1d349), thrown through Cloudflare WARP as a one-shot reflective load into w3wp.exe. It calls RegisterVirtualPathProviderInternal to install an in-memory filter blocking rival NemesIIS exploits (WinSxS and (X( paths) unless requests carry x-yk-key: yk_1ec0668e7799fa6482465e377be015d1. A cryptominer hotpatching IIS in RAM to kick competing threat actors off the box. Then it pulls a GZip miner over raw TLS (fake SNI https://t.co/PfuUKcA4an) into %TEMP%\\ASPNET_Cache\\iisexpress_worker.exe across four hardcoded net-new relay/pool endpoints (141[.]5[.]106[.]191:8080, 104[.]167[.]241[.]131:8081, 47[.]84[.]15[.]227:80, 210[.]91[.]119[.]144:80), pinned to TLS fingerprint f4e108168be4ce56777edb841613b8a45675c25f28ad97f99d3d4cddc9ceb102.\n\nPatching .NET without rebooting leaves both HttpContext.Cache payloads and rogue VirtualPathProviders alive inside w3wp.exe. Patch, reboot, sweep %TEMP%\\ASPNET_Cache\\ and C:\\Windows\\Temp\\nms_stage.exe, and rotate your MachineKeys.\n\nFull static teardown, 6/6 net-new IOCs, and 3 verified YARA rules (0 FP):\nhttps://t.co/Msp4YPw9fF",
+          "replyCount": 10,
+          "retweetCount": 35,
+          "likeCount": 194,
+          "quoteCount": 5,
+          "bookmarkedCount": 127,
+          "conversationId": 2132195419501334957,
+          "conversationIdStr": "2132195419501334957",
+          "hashtags": [],
+          "cashtags": [],
+          "mentionedUsers": [],
+          "links": [
+            {
+              "url": "http://VB.NET",
+              "text": "VB.NET",
+              "tcourl": "https://t.co/eKDvFya9yl"
+            },
+            {
+              "url": "http://cdn.cloudflare.net",
+              "text": "cdn.cloudflare.net",
+              "tcourl": "https://t.co/PfuUKcA4an"
+            },
+            {
+              "url": "https://blackfish-defended.com/research/nemesiis-fileless-stage2-turf-war/",
+              "text": "blackfish-defended.com/research/nemes…",
+              "tcourl": "https://t.co/Msp4YPw9fF"
+            }
+          ],
+          "media": {
+            "photos": [
+              {
+                "url": "https://pbs.twimg.com/media/HZcUbaSXIAA6ttl.jpg"
+              }
+            ],
+            "videos": [],
+            "animated": []
+          },
+          "viewCount": 11866,
+          "retweetedTweet": null,
+          "quotedTweet": null,
+          "place": null,
+          "coordinates": null,
+          "inReplyToTweetId": null,
+          "inReplyToTweetIdStr": null,
+          "inReplyToUser": null,
+          "source": null,
+          "sourceUrl": null,
+          "sourceLabel": null,
+          "card": null,
+          "possibly_sensitive": false,
+          "isQuoteStatus": false,
+          "isTranslatable": false,
+          "displayTextRange": [
+            0,
+            277
+          ],
+          "inReplyToScreenName": null,
+          "editControl": {
+            "edit_tweet_ids": [
+              "2132195419501334957"
+            ],
+            "editable_until_msecs": "1797193576000",
+            "edits_remaining": "5",
+            "is_edit_eligible": true
+          },
+          "voiceInfo": null,
+          "_type": "snscrape.modules.twitter.Tweet"
+        },
+        "quotedTweet": null,
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": null,
+        "inReplyToTweetIdStr": null,
+        "inReplyToUser": null,
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "sourceUrl": "https://mobile.twitter.com",
+        "sourceLabel": "Twitter Web App",
+        "card": null,
+        "possibly_sensitive": null,
+        "isQuoteStatus": false,
+        "isTranslatable": false,
+        "displayTextRange": [
+          0,
+          140
+        ],
+        "inReplyToScreenName": null,
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132363078805454911"
+          ],
+          "editable_until_msecs": "1797233550034",
+          "edits_remaining": "5",
+          "is_edit_eligible": false
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    },
+    {
+      "id": "2132353288146485563",
+      "list_name": "sec_list",
+      "author_handle": "S2W_DailyThreat",
+      "author_name": "S2W_DailyThreat",
+      "content": "[DATA LEAK] \"modder\" claims to sell Tokio Marine(東京海上ホールディングス) customer database on DarkForums.\n\n• 🇯🇵 Japan\n• Tokio Marine, an insurance company.\n• Customer database allegedly offered for sale.\n\n✔ Listed on DarkForums by \"modder\", who advertises the data as a customer database from the insurer.\n\nFollow @S2W_DailyThreat\n\n#DataLeak #TokioMarine #Japan #DarkWeb #S2W",
+      "url": "https://x.com/S2W_DailyThreat/status/2132353288146485563",
+      "published_at": "2026-12-14 05:53:35+00:00",
+      "collected_at": "2026-12-14 09:30:42.733162+00:00",
+      "like_count": 3,
+      "retweet_count": 2,
+      "reply_count": 0,
+      "view_count": 621,
+      "hashtags": [],
+      "urls": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HZekAcUbAAAqTkP.jpg"
+        ],
+        "videos": [],
+        "thumbnails": []
+      },
+      "is_retweet": false,
+      "is_quote": false,
+      "raw": {
+        "id": 2132353288146485563,
+        "id_str": "2132353288146485563",
+        "url": "https://x.com/S2W_DailyThreat/status/2132353288146485563",
+        "date": "2026-12-14 05:53:35+00:00",
+        "user": {
+          "id": 2074054362834546688,
+          "id_str": "2074054362834546688",
+          "url": "https://x.com/S2W_DailyThreat",
+          "username": "S2W_DailyThreat",
+          "displayname": "S2W_DailyThreat",
+          "rawDescription": "Threat intelligence from the underground.\nNew incidents, every day. \n\nCurated by S2W analysts.",
+          "created": "2026-07-06 09:06:07+00:00",
+          "followersCount": 3530,
+          "friendsCount": 1,
+          "statusesCount": 560,
+          "favouritesCount": 6,
+          "listedCount": 0,
+          "mediaCount": 557,
+          "location": "APAC",
+          "profileImageUrl": "https://pbs.twimg.com/profile_images/2101857395026853888/V2lRjcCe_normal.jpg",
+          "profileBannerUrl": "https://pbs.twimg.com/profile_banners/2074054362834546688/1789956829",
+          "protected": false,
+          "verified": false,
+          "blue": true,
+          "blueType": null,
+          "descriptionLinks": [
+            {
+              "url": "https://s2w.inc/en/resource?utm_source=twitter&utm_medium=social-posts&utm_campaign=daily-threat",
+              "text": "s2w.inc/en/resource?ut…",
+              "tcourl": "https://t.co/lpUYM6hSIB"
+            }
+          ],
+          "pinnedIds": [],
+          "_type": "snscrape.modules.twitter.User"
+        },
+        "lang": "ja",
+        "rawContent": "[DATA LEAK] \"modder\" claims to sell Tokio Marine(東京海上ホールディングス) customer database on DarkForums.\n\n• 🇯🇵 Japan\n• Tokio Marine, an insurance company.\n• Customer database allegedly offered for sale.\n\n✔ Listed on DarkForums by \"modder\", who advertises the data as a customer database from the insurer.\n\nFollow @S2W_DailyThreat\n\n#DataLeak #TokioMarine #Japan #DarkWeb #S2W",
+        "replyCount": 0,
+        "retweetCount": 2,
+        "likeCount": 3,
+        "quoteCount": 0,
+        "bookmarkedCount": 0,
+        "conversationId": 2132353288146485563,
+        "conversationIdStr": "2132353288146485563",
+        "hashtags": [],
+        "cashtags": [],
+        "mentionedUsers": [],
+        "links": [],
+        "media": {
+          "photos": [
+            {
+              "url": "https://pbs.twimg.com/media/HZekAcUbAAAqTkP.jpg"
+            }
+          ],
+          "videos": [],
+          "animated": []
+        },
+        "viewCount": 621,
+        "retweetedTweet": null,
+        "quotedTweet": null,
+        "place": null,
+        "coordinates": null,
+        "inReplyToTweetId": null,
+        "inReplyToTweetIdStr": null,
+        "inReplyToUser": null,
+        "source": null,
+        "sourceUrl": null,
+        "sourceLabel": null,
+        "card": null,
+        "possibly_sensitive": false,
+        "isQuoteStatus": false,
+        "isTranslatable": false,
+        "displayTextRange": [
+          0,
+          259
+        ],
+        "inReplyToScreenName": null,
+        "editControl": {
+          "edit_tweet_ids": [
+            "2132353288146485563"
+          ],
+          "editable_until_msecs": "1797231215000",
+          "edits_remaining": "5",
+          "is_edit_eligible": true
+        },
+        "voiceInfo": null,
+        "_type": "snscrape.modules.twitter.Tweet"
+      }
+    }
+  ]
+}

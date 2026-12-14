@@ -1,0 +1,940 @@
+{
+  "schema_version": 1,
+  "source_id": "twitter_security_list",
+  "collect_date": "2026-12-14",
+  "collect_window": {
+    "start": "2026-12-13T03:30:35.409530+00:00",
+    "end": "2026-12-14T09:30:35.409530+00:00",
+    "hours": 30
+  },
+  "producer": {
+    "name": "soundwave",
+    "version": "1.0.0",
+    "run_id": "49254840245",
+    "commit": "8548d57"
+  },
+  "stats": {
+    "total": 31,
+    "by_list": {
+      "sec_list": 31
+    },
+    "failed_lists": []
+  },
+  "items": [
+    {
+      "external_id": "2132405386649186366",
+      "url": "https://x.com/0xAsm0d3us/status/2132405386649186366",
+      "content": "back then I was not using deepseek models, it was some cheap flash-style model I don't even recall now.",
+      "author": "0xAsm0d3us",
+      "author_name": "devansh ⚡️",
+      "published_at": "2026-12-14T09:20:37+00:00",
+      "collected_at": "2026-12-14T09:30:37.768602+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 1,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 47
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2132405371583299740",
+      "url": "https://x.com/5mukx/status/2132405371583299740",
+      "content": "Deep into the SunBurst Attack\n\nBlog:- https://t.co/OPQZHuKZYU",
+      "author": "5mukx",
+      "author_name": "Smukx.E",
+      "published_at": "2026-12-14T09:20:33+00:00",
+      "collected_at": "2026-12-14T09:30:37.768967+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://research.checkpoint.com/2021/deep-into-the-sunburst-attack"
+      ],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 6,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 318
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": true
+      }
+    },
+    {
+      "external_id": "2132404977960423433",
+      "url": "https://x.com/0xAsm0d3us/status/2132404977960423433",
+      "content": "btw it was assigned, CVE-2026-12537\n\nhttps://t.co/Vvoo3wW5RO",
+      "author": "0xAsm0d3us",
+      "author_name": "devansh ⚡️",
+      "published_at": "2026-12-14T09:18:59+00:00",
+      "collected_at": "2026-12-14T09:30:37.768345+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://www.cve.org/CVERecord?id=CVE-2026-12537"
+      ],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 1,
+        "retweet_count": 0,
+        "reply_count": 1,
+        "view_count": 40
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2132404747261165620",
+      "url": "https://x.com/0xAsm0d3us/status/2132404747261165620",
+      "content": "This was probably one of the most impactful findings shinigami's earliest version produced, it was still v early back then, and I was just testing out the first version. \n\nUnauthenticated Remote Code Execution in Gemini CLI CI/CD Workflows (CVSS 10.0)\n\nMalicious PR (.gemini/.env) → headless CI auto-trusts workspace → env loaded → command injection in launcher → pre-sandbox host RCE",
+      "author": "0xAsm0d3us",
+      "author_name": "devansh ⚡️",
+      "published_at": "2026-12-14T09:18:04+00:00",
+      "collected_at": "2026-12-14T09:30:37.767907+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HZfSrC3asAAImmc.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 11,
+        "retweet_count": 0,
+        "reply_count": 4,
+        "view_count": 364
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": true
+      }
+    },
+    {
+      "external_id": "2132404257131520156",
+      "url": "https://x.com/5mukx/status/2132404257131520156",
+      "content": "Hmmm. Interesting Chinese repo: Local security review workbench for Android apps and backend APIs\n\nhttps://t.co/sWllzCXs5x https://t.co/jTte47mAv5",
+      "author": "5mukx",
+      "author_name": "Smukx.E",
+      "published_at": "2026-12-14T09:16:07+00:00",
+      "collected_at": "2026-12-14T09:30:37.769311+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/Seren0721/Biaz.git"
+      ],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HZfSIIma0AE0ClJ.jpg",
+          "https://pbs.twimg.com/media/HZfSOriaYAAVFiw.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 4,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 342
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2132404083562590381",
+      "url": "https://x.com/0xpwnie/status/2132404083562590381",
+      "content": "@5mukx @zerotracelab @SpiderMorpheus",
+      "author": "0xpwnie",
+      "author_name": "𝕣4𝕪_𝕡3𝕟𝕓3𝕣",
+      "published_at": "2026-12-14T09:15:26+00:00",
+      "collected_at": "2026-12-14T09:30:37.769819+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 1,
+        "retweet_count": 0,
+        "reply_count": 1,
+        "view_count": 41
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2132401899098067203",
+      "url": "https://x.com/0x534c/status/2132401899098067203",
+      "content": "microsoft-cloudinfra[.]com\nmicrosoft-vpshosting[.]com\nmicrosoft-teams-online[.]com\nmicrosoft-teams-web[.]com\nmicrosoft-webteams[.]com\nmicrosoft-cloudresources[.]com\nmicrosoft-computeservices[.]com\nmicrosoft-cloudplatform[.]com\nmicrosoft-virtualservers[.]com\nmicrosoft-virtualcompute[.]com\nmicrosoft-serverinfra[.]com\nmicrosoft-service-center[.]online\nmicrosoft-iis[.]com\nmicrosoft-vn[.]com",
+      "author": "0x534c",
+      "author_name": "Steven Lim",
+      "published_at": "2026-12-14T09:06:45+00:00",
+      "collected_at": "2026-12-14T09:30:37.770400+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 1,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 67
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2132400404650680639",
+      "url": "https://x.com/cod3nym/status/2132400404650680639",
+      "content": "@C5pider @2ourc3 @kism3t_09 @Octoberfest73 https://t.co/PsYGeWQMgc",
+      "author": "cod3nym",
+      "author_name": "Jonathan Peters",
+      "published_at": "2026-12-14T09:00:49+00:00",
+      "collected_at": "2026-12-14T09:30:37.771254+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": [
+          "https://video.twimg.com/tweet_video/HZfO3JnXcAAEhc2.mp4"
+        ]
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 7
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2132400201856176498",
+      "url": "https://x.com/HacktronAI/status/2132400201856176498",
+      "content": "Happy holidays! Go kick some snow around on https://t.co/hkx1I3nkgE ☃️ https://t.co/Iz3EtbYXSb",
+      "author": "HacktronAI",
+      "author_name": "Hacktron AI",
+      "published_at": "2026-12-14T09:00:00+00:00",
+      "collected_at": "2026-12-14T09:30:37.771601+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://hacktron.ai"
+      ],
+      "media": {
+        "photos": [],
+        "videos": [
+          "https://video.twimg.com/amplify_video/2132283126021869568/vid/avc1/1920x1080/Dvw5a6o18n5u-KSe.mp4?tag=29"
+        ]
+      },
+      "metrics": {
+        "like_count": 2,
+        "retweet_count": 1,
+        "reply_count": 0,
+        "view_count": 196
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2132399687692906854",
+      "url": "https://x.com/artem_i_baranov/status/2132399687692906854",
+      "content": "RT @zodiacon: New video: DLL injection with an APC, 2nd edition. QueueUserAPC2 and special user mode APCs drop the alertable wait requirement, so it works where the classic QueueUserAPC does not. But a thread waiting in the kernel still will not run it until it returns to user mode.\nhttps://t.co/CfY0FLzthc",
+      "author": "artem_i_baranov",
+      "author_name": "Artem I. Baranov",
+      "published_at": "2026-12-14T08:57:58+00:00",
+      "collected_at": "2026-12-14T09:30:37.772197+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 18,
+        "reply_count": 0,
+        "view_count": 3
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2132398534540357919",
+      "url": "https://x.com/papadelospapas_/status/2132398534540357919",
+      "content": "Funny week coming... https://t.co/BSoQQpN0kM",
+      "author": "papadelospapas_",
+      "author_name": "0x12 Dark Development",
+      "published_at": "2026-12-14T08:53:23+00:00",
+      "collected_at": "2026-12-14T09:30:37.772495+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HZfNApOWQAAtlRr.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 2,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 157
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2132396117555880280",
+      "url": "https://x.com/cyb3rops/status/2132396117555880280",
+      "content": "I’ve had a few discussions lately about whether Agentic Offensive Frameworks (AOFs) like ARTEX represent a qualitative or merely a quantitative change in offensive capabilities.\n\nThe argument I keep hearing is that a human attacker would have done the same things, just much more slowly.\n\nI disagree.\n\nSomething Eyal Sela and I discussed recently and that he also mentions in his excellent blog post is the sheer breadth of knowledge these models have.\n\nAn attacker may be extremely knowledgeable about Java, JMX, JSPs, Tomcat etc. and may never have touched an IBM Domino server or an SAP system in his life.\n\nWhen encountering such a system during an intrusion, he’d either have to spend a considerable amount of time familiarizing himself with it or simply look for opportunities to move laterally in areas he’s more familiar with.\n\nHe may not even recognize an opportunity when presented with one.\n\nLLMs are remarkably good generalists. They have knowledge of an incredible variety of operating systems, software products, programming languages, architectures and protocols, including some pretty exotic and legacy technologies. And they can quickly expand that knowledge by consulting documentation and source code when needed.\n\nOf course, you could assemble a team of specialists with a similar breadth of knowledge. Even then, I wouldn’t be surprised if you were missing someone familiar with Lotus Notes and Domino. 😉\n\nI think when we say that a human attacker could have done everything an AI agent did during a particular intrusion, we often mentally combine the expertise of quite a few different human attackers.\n\nAnd there’s a considerable difference between what a human attacker theoretically COULD have done and what that particular attacker actually WOULD have done.\n\nTo me, that’s already a qualitative change in attacker behavior, even if every single technique employed during the attack has been known for 20 years.",
+      "author": "cyb3rops",
+      "author_name": "Florian Roth ⚡️",
+      "published_at": "2026-12-14T08:43:47+00:00",
+      "collected_at": "2026-12-14T09:30:37.772725+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 47,
+        "retweet_count": 6,
+        "reply_count": 10,
+        "view_count": 2240
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2132395296344940637",
+      "url": "https://x.com/5mukx/status/2132395296344940637",
+      "content": "We are hiring Red team operator at @zerotracelab. Interested operators can dm at @zerotracelab or can apply here: \n\nhttps://t.co/WTXYtjG6Nf",
+      "author": "5mukx",
+      "author_name": "Smukx.E",
+      "published_at": "2026-12-14T08:40:31+00:00",
+      "collected_at": "2026-12-14T09:30:37.769493+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://www.linkedin.com/jobs/view/4500125220"
+      ],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 24,
+        "retweet_count": 2,
+        "reply_count": 5,
+        "view_count": 1232
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2132394824783589427",
+      "url": "https://x.com/0x534c/status/2132394824783589427",
+      "content": "⚠️ 𝗔𝗹𝗹 𝗘𝘆𝗲𝘀 𝗼𝗻 𝗡𝗲𝗺𝗲𝘀𝗜𝗜𝗦, 𝗕𝘂𝘁 𝗗𝗼𝗻'𝘁 𝗠𝗶𝘀𝘀 𝘁𝗵𝗲 𝗢𝘁𝗵𝗲𝗿 𝗧𝗵𝗿𝗲𝗮𝘁!\n​\nBeyond the ongoing focus on 𝗡𝗲𝗺𝗲𝘀𝗜𝗜𝗦, newly registered Microsoft-themed domains highlight potential phishing risks.\n​\nExamples: 𝚖𝚒𝚌𝚛𝚘𝚜𝚘𝚏𝚝-𝚒𝚒𝚜[.]𝚌𝚘𝚖, 𝚖𝚒𝚌𝚛𝚘𝚜𝚘𝚏𝚝-𝚝𝚎𝚊𝚖𝚜-𝚘𝚗𝚕𝚒𝚗𝚎[.]𝚌𝚘𝚖, 𝚖𝚒𝚌𝚛𝚘𝚜𝚘𝚏𝚝-𝚌𝚕𝚘𝚞𝚍𝚒𝚗𝚏𝚛𝚊[.]𝚌𝚘𝚖\n​\n🛡️ 𝗗𝗲𝗳𝗲𝗻𝗱𝗲𝗿𝘀: 𝗦𝘁𝗮𝘆 𝘃𝗶𝗴𝗶𝗹𝗮𝗻𝘁, 𝗶𝗻𝘃𝗲𝘀𝘁𝗶𝗴𝗮𝘁𝗲 𝘀𝘂𝘀𝗽𝗶𝗰𝗶𝗼𝘂𝘀 𝗱𝗼𝗺𝗮𝗶𝗻𝘀, 𝗮𝗻𝗱 𝗱𝗼𝗻'𝘁 𝗹𝗲𝘁 𝗲𝗺𝗲𝗿𝗴𝗶𝗻𝗴 𝘁𝗵𝗿𝗲𝗮𝘁𝘀 𝗳𝗹𝘆 𝘂𝗻𝗱𝗲𝗿 𝘁𝗵𝗲 𝗿𝗮𝗱𝗮𝗿!🫡\n​\n#NemesIIS #ThreatHunting #KQL #SilentPush #DomainIntelligence",
+      "author": "0x534c",
+      "author_name": "Steven Lim",
+      "published_at": "2026-12-14T08:38:38+00:00",
+      "collected_at": "2026-12-14T09:30:37.770124+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HZfJshHa8AAxnGc.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 15,
+        "retweet_count": 3,
+        "reply_count": 1,
+        "view_count": 727
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2132388533327233112",
+      "url": "https://x.com/Jean_Maes_1994/status/2132388533327233112",
+      "content": "Yeah... astra 6.3 has been... interesting.... @thsottiaux @OpenAIDevs \n\nInb4 @thsottiaux replies \"get daybreak\"",
+      "author": "Jean_Maes_1994",
+      "author_name": "Jean",
+      "published_at": "2026-12-14T08:13:38+00:00",
+      "collected_at": "2026-12-14T09:30:37.772999+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 1,
+        "reply_count": 0,
+        "view_count": 128
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": true
+      }
+    },
+    {
+      "external_id": "2132386746394611940",
+      "url": "https://x.com/0xAsm0d3us/status/2132386746394611940",
+      "content": "37%* cheaper.",
+      "author": "0xAsm0d3us",
+      "author_name": "devansh ⚡️",
+      "published_at": "2026-12-14T08:06:32+00:00",
+      "collected_at": "2026-12-14T09:30:37.773788+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 1,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 135
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2132386538671497510",
+      "url": "https://x.com/0xAsm0d3us/status/2132386538671497510",
+      "content": "Building a general purpose harness from scratch is more or less a negative sum game, and almost in all such cases, building on top of something like Pi is better than inventing primitives from scratch. \n\nBut if you have a niche task on your hand, which you feel could be done in a better/cheaper way with no quality loss, then yes you might explore building things from scratch. \n\nFor e.g. here is ryu (runtime core which powers my shinigami harness for finding vulns in codebases), 36% cheaper than Pi across a bunch of randomly selected tasks, which means I can have more coverage of a codebase, if I use ryu vs Pi. Oh, and it solved more tasks than Pi. \n\nStill pretty much in beta, but this is something I will look to make OSS soon.",
+      "author": "0xAsm0d3us",
+      "author_name": "devansh ⚡️",
+      "published_at": "2026-12-14T08:05:43+00:00",
+      "collected_at": "2026-12-14T09:30:37.773427+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HZfBj9Tb0AArfE2.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 33,
+        "retweet_count": 0,
+        "reply_count": 4,
+        "view_count": 1225
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": true
+      }
+    },
+    {
+      "external_id": "2132385466934555041",
+      "url": "https://x.com/KitPloit/status/2132385466934555041",
+      "content": "Scrapling v0.5.4 — Adaptive web scraping framework with anti-bot bypass, automatic element relocation, concurrent crawling, proxy rotation, and browser automation for resilient data extraction. https://t.co/C9YLyJUPw4 https://t.co/xqxYzDtfP3",
+      "author": "KitPloit",
+      "author_name": "☣ KitPloit - Hacker Tools",
+      "published_at": "2026-12-14T08:01:27+00:00",
+      "collected_at": "2026-12-14T09:30:37.774020+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://ktp.sh/b7yFnyUOfM"
+      ],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HZfBSD-XoAAry87.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 4,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 791
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2132383428415029395",
+      "url": "https://x.com/Teach2Breach/status/2132383428415029395",
+      "content": "are you seeing this? ya ya moonwalk, find functions in ntdll in memory. whatever man look at this shit https://t.co/ZV5OSlCB5V",
+      "author": "Teach2Breach",
+      "author_name": "K̵i̵r̵k̵ ̵T̵r̵y̵c̵h̵e̵l̵ ☦︎",
+      "published_at": "2026-12-14T07:53:21+00:00",
+      "collected_at": "2026-12-14T09:30:42.730883+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HZe_HaGXAAIkwHB.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 36
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2132382554837733584",
+      "url": "https://x.com/Teach2Breach/status/2132382554837733584",
+      "content": "who gives a shit about offsec, look at this fuckin art for my next game https://t.co/FnU2rMsBNi",
+      "author": "Teach2Breach",
+      "author_name": "K̵i̵r̵k̵ ̵T̵r̵y̵c̵h̵e̵l̵ ☦︎",
+      "published_at": "2026-12-14T07:49:53+00:00",
+      "collected_at": "2026-12-14T09:30:42.730568+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HZe-gy4XAAAFF1l.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 2,
+        "retweet_count": 0,
+        "reply_count": 1,
+        "view_count": 169
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2132382172736835607",
+      "url": "https://x.com/Teach2Breach/status/2132382172736835607",
+      "content": "@mfreeman451 if you're not checking your doc against chatgpt, you're gonna die early",
+      "author": "Teach2Breach",
+      "author_name": "K̵i̵r̵k̵ ̵T̵r̵y̵c̵h̵e̵l̵ ☦︎",
+      "published_at": "2026-12-14T07:48:22+00:00",
+      "collected_at": "2026-12-14T09:30:42.731566+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 0,
+        "reply_count": 1,
+        "view_count": 22
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2132381145664778610",
+      "url": "https://x.com/Teach2Breach/status/2132381145664778610",
+      "content": "@mfreeman451 probably more reliable to be fair",
+      "author": "Teach2Breach",
+      "author_name": "K̵i̵r̵k̵ ̵T̵r̵y̵c̵h̵e̵l̵ ☦︎",
+      "published_at": "2026-12-14T07:44:17+00:00",
+      "collected_at": "2026-12-14T09:30:42.731369+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 0,
+        "reply_count": 1,
+        "view_count": 41
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2132375788091768980",
+      "url": "https://x.com/kernullist/status/2132375788091768980",
+      "content": "I had GPT 6.3 Astra fix bugs in my coding harness. It was going well at first, but then it got blocked by a guardrail and stopped. 😒\nIt's nothing more than a simple harness, so I have no idea what triggered it, but I just dropped it.\nEnded up asking Deepseek again, my reliable buddy that does everything for me.",
+      "author": "kernullist",
+      "author_name": "kernullist",
+      "published_at": "2026-12-14T07:23:00+00:00",
+      "collected_at": "2026-12-14T09:30:42.731780+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 8,
+        "retweet_count": 0,
+        "reply_count": 3,
+        "view_count": 469
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2132370492048744651",
+      "url": "https://x.com/in19h/status/2132370492048744651",
+      "content": "Here's a PDF: https://t.co/wCZAyCm0XJ",
+      "author": "in19h",
+      "author_name": "Kenan Sulayman",
+      "published_at": "2026-12-14T07:01:57+00:00",
+      "collected_at": "2026-12-14T09:30:42.732164+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://tmp.zr.ax/phone-cheats.pdf"
+      ],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 78
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2132370280471548412",
+      "url": "https://x.com/NetAskari/status/2132370280471548412",
+      "content": "RT @sysxplore: 🚨 A researcher has released an unpatched iPhone exploit after Apple sat on the report for five months.\n\nhotd0g is a sandbox escape that works on iOS 15.0 through 27.3 RC. A malicious app can use it to read and write other apps' data, your media and much of the phone's Library folder. The Keychain, privacy permissions and live Health data stay out of reach.\n\nThe researcher says they reported it on 24 July 2026, and Apple's \"Fall 2026 fix estimate just disappeared one day.\"\n\nTheir note to Apple: \"I really didn't want to drop this as a 0 day. I know the risks that come with releasing it before it is fixed, but your actions force me to do it.\"\n\nThey also say \"at least two different people also have it in hand.\" There is no patch yet, and the full exploit code is public on GitHub.",
+      "author": "NetAskari",
+      "author_name": "NetAskari",
+      "published_at": "2026-12-14T07:01:07+00:00",
+      "collected_at": "2026-12-14T09:30:42.732432+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HZY7BvCWEAEDs_i.jpg",
+          "https://pbs.twimg.com/media/HZY7BvFXAAAjUyE.jpg",
+          "https://pbs.twimg.com/media/HZY7BvDWUAApWq4.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 79,
+        "reply_count": 0,
+        "view_count": 60
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2132369242800500909",
+      "url": "https://x.com/C5pider/status/2132369242800500909",
+      "content": "@2ourc3 @cod3nym @kism3t_09 @Octoberfest73 Who needs enemies when I got @2ourc3 and @cod3nym 🫪",
+      "author": "C5pider",
+      "author_name": "5pider",
+      "published_at": "2026-12-14T06:56:59+00:00",
+      "collected_at": "2026-12-14T09:30:37.770960+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 1,
+        "retweet_count": 0,
+        "reply_count": 1,
+        "view_count": 31
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2132368161563369789",
+      "url": "https://x.com/in19h/status/2132368161563369789",
+      "content": "I extracted the cheats for GTA6, here's a little cheat sheet for your consumption :-) https://t.co/uapSpw65sm",
+      "author": "in19h",
+      "author_name": "Kenan Sulayman",
+      "published_at": "2026-12-14T06:52:41+00:00",
+      "collected_at": "2026-12-14T09:30:42.731979+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HZexPA8W4AApngs.jpg",
+          "https://pbs.twimg.com/media/HZexPlmXcAAy5td.jpg",
+          "https://pbs.twimg.com/media/HZexQD6XAAA7nsn.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 9,
+        "retweet_count": 1,
+        "reply_count": 1,
+        "view_count": 815
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2132363078805454911",
+      "url": "https://x.com/0x534c/status/2132363078805454911",
+      "content": "RT @Darkfibr3: Our adaptive IIS honeypot just baited two active NemesIIS (CVE-2026-142748) crews into dropping two unpublished, memory-only .NET Stage-2 implants straight into our morgue.\n\nBoth compiled 5.5 hours apart on Dec 11. Zero hits on ThreatFox or MalwareBazaar before our 6/6 net-new filing today.\n\nFirst up: godpotato_loader.exe (NmsLoader, 20,480B https://t.co/eKDvFya9yl, SHA256 99e2740d5b3ce0b2d3b72e624530c20a48343333288eee41fa0cdd830abfefd9). Delivered five times over 42 hours from five compromised Windows/IIS servers across CN, LY, and US (victim hostnames withheld). Never hits disk. It lives inside HttpContext.Current.Cache(nmsldr), patches AmsiScanBuffer fail-open, decrypts SHA-256 Stage-3 payloads, runs GodPotato with a combase RPC-hook reuse guard (nmsgp_used), and drops C:\\Windows\\Temp\\nms_stage.exe. Public IR writeups only saw nms_stage.exe on disk. This is the missing memory-only loader that puts it there.\n\nSecond one is wilder: yk_aio.dll (10,240B C#, SHA256 fb603f9e5a3031e03a857e80e410dd78eac34bc43cb0005db73d61b860a1d349), thrown through Cloudflare WARP as a one-shot reflective load into w3wp.exe. It calls RegisterVirtualPathProviderInternal to install an in-memory filter blocking rival NemesIIS exploits (WinSxS and (X( paths) unless requests carry x-yk-key: yk_1ec0668e7799fa6482465e377be015d1. A cryptominer hotpatching IIS in RAM to kick competing threat actors off the box. Then it pulls a GZip miner over raw TLS (fake SNI https://t.co/PfuUKcA4an) into %TEMP%\\ASPNET_Cache\\iisexpress_worker.exe across four hardcoded net-new relay/pool endpoints (141[.]5[.]106[.]191:8080, 104[.]167[.]241[.]131:8081, 47[.]84[.]15[.]227:80, 210[.]91[.]119[.]144:80), pinned to TLS fingerprint f4e108168be4ce56777edb841613b8a45675c25f28ad97f99d3d4cddc9ceb102.\n\nPatching .NET without rebooting leaves both HttpContext.Cache payloads and rogue VirtualPathProviders alive inside w3wp.exe. Patch, reboot, sweep %TEMP%\\ASPNET_Cache\\ and C:\\Windows\\Temp\\nms_stage.exe, and rotate your MachineKeys.\n\nFull static teardown, 6/6 net-new IOCs, and 3 verified YARA rules (0 FP):\nhttps://t.co/Msp4YPw9fF",
+      "author": "0x534c",
+      "author_name": "Steven Lim",
+      "published_at": "2026-12-14T06:32:30+00:00",
+      "collected_at": "2026-12-14T09:30:42.732891+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HZcUbaSXIAA6ttl.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 35,
+        "reply_count": 0,
+        "view_count": 125
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2132360281338818942",
+      "url": "https://x.com/Teach2Breach/status/2132360281338818942",
+      "content": "xQc new top hacker and im not doing a bit. how is he not? doesnt understand the tech. brute forces it to his will through nothing but persistence and unimaginable use cases. hes a hacker. hes the modern example of a hacker. its beautiful",
+      "author": "Teach2Breach",
+      "author_name": "K̵i̵r̵k̵ ̵T̵r̵y̵c̵h̵e̵l̵ ☦︎",
+      "published_at": "2026-12-14T06:21:23+00:00",
+      "collected_at": "2026-12-14T09:30:42.731153+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 8,
+        "retweet_count": 0,
+        "reply_count": 3,
+        "view_count": 624
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2132353288146485563",
+      "url": "https://x.com/S2W_DailyThreat/status/2132353288146485563",
+      "content": "[DATA LEAK] \"modder\" claims to sell Tokio Marine(東京海上ホールディングス) customer database on DarkForums.\n\n• 🇯🇵 Japan\n• Tokio Marine, an insurance company.\n• Customer database allegedly offered for sale.\n\n✔ Listed on DarkForums by \"modder\", who advertises the data as a customer database from the insurer.\n\nFollow @S2W_DailyThreat\n\n#DataLeak #TokioMarine #Japan #DarkWeb #S2W",
+      "author": "S2W_DailyThreat",
+      "author_name": "S2W_DailyThreat",
+      "published_at": "2026-12-14T05:53:35+00:00",
+      "collected_at": "2026-12-14T09:30:42.733162+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HZekAcUbAAAqTkP.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 3,
+        "retweet_count": 2,
+        "reply_count": 0,
+        "view_count": 621
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2132149396620075122",
+      "url": "https://x.com/Octoberfest73/status/2132149396620075122",
+      "content": "Never meet your heroes",
+      "author": "Octoberfest73",
+      "author_name": "Octoberfest7",
+      "published_at": "2026-12-13T16:23:24+00:00",
+      "collected_at": "2026-12-14T09:30:37.770685+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 50,
+        "retweet_count": 1,
+        "reply_count": 9,
+        "view_count": 5767
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    }
+  ]
+}
