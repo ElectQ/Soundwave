@@ -55,20 +55,32 @@ def env(tmp_path, monkeypatch):
         ("2026-09-07T16:24:43+00:00", "2026-09-08"),
     ],
 )
-def test_beijing_date_crosses_utc_midnight(env, crawled_at, expected_date):
+def test_beijing_date_crosses_utc_midnight(env, capsys, crawled_at, expected_date):
     data_dir, bundle_dir = env
     utc_date = crawled_at[:10]
     _write(data_dir, utc_date, crawled_at, [_tweet()])
 
     built = api.build_bundles()
 
-    assert [b["date"] for b in built] == [expected_date]
-    assert (bundle_dir / f"{expected_date}.json").exists()
+    assert built == []
+    assert list(bundle_dir.iterdir()) == []
+    out = capsys.readouterr().out
+    assert f"{expected_date}.json" in out
     if expected_date != utc_date:
-        assert not (bundle_dir / f"{utc_date}.json").exists()
-    bundle = json.loads((bundle_dir / f"{expected_date}.json").read_text())
-    assert bundle["collect_date"] == expected_date
-    assert bundle["collect_window"]["end"] == crawled_at
+        assert f"{utc_date}.json" not in out
+
+
+def test_new_bundle_refuses_guessed_window(env, capsys):
+    data_dir, bundle_dir = env
+    _write(data_dir, "2026-07-11", "2026-07-11T09:00:00+00:00", [_tweet()])
+
+    built = api.build_bundles()
+
+    assert built == []
+    assert list(bundle_dir.iterdir()) == []
+    out = capsys.readouterr().out
+    assert "cannot prove collect_window" in out
+    assert "refusing to write a guessed window" in out
 
 
 def test_missing_crawled_at_refuses_to_guess(env, capsys):
@@ -81,7 +93,7 @@ def test_missing_crawled_at_refuses_to_guess(env, capsys):
     assert list(bundle_dir.iterdir()) == []
     out = capsys.readouterr().out
     assert "missing crawled_at" in out
-    assert "refusing to write" in out
+    assert "refusing to guess" in out
 
 
 def test_missing_crawled_at_in_one_file_refuses_whole_day(env, capsys):
@@ -93,7 +105,7 @@ def test_missing_crawled_at_in_one_file_refuses_whole_day(env, capsys):
 
     assert built == []
     assert list(bundle_dir.iterdir()) == []
-    assert "refusing to write" in capsys.readouterr().out
+    assert "refusing to guess" in capsys.readouterr().out
 
 
 def test_existing_correct_bundle_is_not_overwritten(env, capsys):
@@ -122,5 +134,19 @@ def test_existing_correct_bundle_is_not_overwritten(env, capsys):
     assert built == []
     assert target.read_text() == before
     assert not (bundle_dir / "2026-07-12.json").exists()
+    assert "refusing to overwrite" in capsys.readouterr().out
+
+
+def test_same_beijing_date_from_two_utc_dirs_refused_as_conflict(env, capsys):
+    data_dir, bundle_dir = env
+    _write(data_dir, "2026-12-03", "2026-12-03T21:02:12+00:00", [_tweet("1")])
+    _write(data_dir, "2026-12-04", "2026-12-04T10:41:59+00:00", [_tweet("2")])
+
+    built = api.build_bundles()
+
+    assert built == []
+    assert list(bundle_dir.iterdir()) == []
     out = capsys.readouterr().out
-    assert "refusing to overwrite" in out
+    assert "Beijing date 2026-12-04 conflict" in out
+    assert "data/2026-12-03" in out and "data/2026-12-04" in out
+    assert "cannot prove collect_window" not in out

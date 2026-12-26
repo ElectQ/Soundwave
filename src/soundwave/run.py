@@ -101,7 +101,7 @@ def crawl_cmd(list_name, hours):
 @click.command("build-bundle")
 @click.option("--date", type=str, default=None, help="Single date (YYYY-MM-DD); default: all of data/")
 def build_bundle_cmd(date):
-    """Rebuild day bundles from archived data/ (backfill)"""
+    """Inspect data/ against bundles (refuses to guess crawl windows)"""
     built = build_bundles(date=date)
     if not built:
         print("Nothing to build")

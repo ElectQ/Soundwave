@@ -150,8 +150,8 @@ a real 57-minute hole on 2026-07-08. The overlap is absorbed by `external_id` de
 ```bash
 soundwave crawl                          # crawl + write bundle (default 30h window)
 soundwave crawl --hours 48               # wider window, e.g. catching up after a failure
-soundwave build-bundle                   # rebuild all bundles from data/ (backfill)
-soundwave build-bundle --date 2026-07-11 # rebuild one day
+soundwave build-bundle                   # inspect data/ vs bundles; refuses to guess crawl windows
+soundwave build-bundle --date 2026-07-11 # inspect one raw UTC data directory
 soundwave stats / lists / status
 ```
 
