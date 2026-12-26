@@ -10,7 +10,7 @@ class JsonStore:
         self.data_dir = Path(data_dir)
         self.data_dir.mkdir(parents=True, exist_ok=True)
 
-    def save(self, records: list, list_id: str, list_name: str = "") -> Path:
+    def save(self, records: list, list_id: str, list_name: str = "", crawl_meta: dict | None = None) -> Path:
         now = datetime.now(timezone.utc)
         date_dir = self.data_dir / now.strftime("%Y-%m-%d")
         date_dir.mkdir(parents=True, exist_ok=True)
@@ -25,6 +25,8 @@ class JsonStore:
             "count": len(records),
             "tweets": [self._to_dict(r) for r in records],
         }
+        if crawl_meta:
+            payload.update(crawl_meta)
 
         path.write_text(json.dumps(payload, ensure_ascii=False, indent=2, default=str))
         return path

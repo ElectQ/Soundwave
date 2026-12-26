@@ -101,11 +101,15 @@ def crawl_cmd(list_name, hours):
 @click.command("build-bundle")
 @click.option("--date", type=str, default=None, help="Single date (YYYY-MM-DD); default: all of data/")
 def build_bundle_cmd(date):
-    """Inspect data/ against bundles (refuses to guess crawl windows)"""
+    """Rebuild bundles from data/ using recorded crawl metadata"""
     built = build_bundles(date=date)
     if not built:
-        print("Nothing to build")
-        return
+        target = f"data/{date}" if date else "data/"
+        raise click.ClickException(
+            f"No bundle built from {target}: refused "
+            "(missing/inconsistent crawl metadata, date conflict, or existing bundle); "
+            "see warnings above"
+        )
     for b in built:
         print(f"  {b['date']}: {b['count']:>4} items -> {b['path']}")
     print(f"\nBuilt {len(built)} bundles")

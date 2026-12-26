@@ -86,15 +86,6 @@ def crawl(
                 )
                 logger.error(LogFlow.SOURCE, "twitter", error_msg)
 
-            if result.records:
-                path = store.save(result.records, list_config.list_id, list_config.name)
-                result.output_path = str(path)
-                logger.info(LogFlow.STORAGE, "json",
-                    f"Saved {result.collected} tweets to {path}")
-            elif result.success:
-                logger.info(LogFlow.SOURCE, "twitter",
-                    f"No tweets collected from {list_config.name}")
-
             results.append(result)
             await crawler.close()
 
@@ -102,8 +93,28 @@ def crawl(
         duration = (finished_at - started_at).total_seconds()
         total = sum(r.collected for r in results)
 
-        bundle_store = BundleStore(settings.bundle_dir)
+        window_start = started_at - timedelta(hours=hours)
         date = beijing_date(started_at)
+        failed_lists = [r.list_name for r in results if not r.success]
+        crawl_meta = {
+            "collect_date": date,
+            "started_at": started_at.isoformat(),
+            "window_start": window_start.isoformat(),
+            "window_end": started_at.isoformat(),
+            "window_hours": hours,
+            "failed_lists": failed_lists,
+        }
+        for r in results:
+            if r.records:
+                path = store.save(r.records, r.list_id, r.list_name, crawl_meta=crawl_meta)
+                r.output_path = str(path)
+                logger.info(LogFlow.STORAGE, "json",
+                    f"Saved {r.collected} tweets to {path}")
+            elif r.success:
+                logger.info(LogFlow.SOURCE, "twitter",
+                    f"No tweets collected from {r.list_name}")
+
+        bundle_store = BundleStore(settings.bundle_dir)
         items = [
             to_item(record, r.list_name)
             for r in results
@@ -112,10 +123,10 @@ def crawl(
         bundle_path = bundle_store.write(
             date=date,
             items=items,
-            window_start=started_at - timedelta(hours=hours),
+            window_start=window_start,
             window_end=started_at,
             window_hours=hours,
-            failed_lists=[r.list_name for r in results if not r.success],
+            failed_lists=failed_lists,
         )
         bundle_store.rebuild_index()
         logger.info(LogFlow.STORAGE, "bundle",
@@ -145,16 +156,14 @@ def crawl(
     return asyncio.run(_run())
 
 
-def build_bundles(date: str | None = None) -> list[dict[str, Any]]:
-    """Check archived data/ against bundles; never writes guessed bundles.
+def build_bundles(date: str | None = None, window_hours: int = 24) -> list[dict[str, Any]]:
+    """Rebuild bundles from data/ when archives carry real crawl metadata.
 
     data/ directories are named by UTC date while bundles are named by Beijing
-    date. data/ records neither the crawl window start nor its hours (only
-    `crawled_at`, the save time), so a real collect_window cannot be proven from
-    it. Existing bundles carry authoritative metadata and are never overwritten;
-    new bundles are not written with an estimated window either. Every date is
-    scanned before any decision so conflicting UTC directories are reported as a
-    conflict instead of publishing partial data.
+    date. A bundle is rebuilt only when every archive file in the source has
+    consistent, verifiable metadata (collect_date, window start/end/hours);
+    legacy archives without it, conflicts, and existing bundles are refused.
+    `window_hours` is kept for API compatibility and ignored.
     """
     settings = ConfigManager().load_settings()
     data_dir = Path(settings.output_dir)
@@ -164,7 +173,7 @@ def build_bundles(date: str | None = None) -> list[dict[str, Any]]:
         d for d in data_dir.iterdir() if d.is_dir()
     )
 
-    candidates: dict[str, list[tuple[str, int]]] = {}
+    candidates: dict[str, list[tuple[str, dict[str, Any]]]] = {}
     for date_dir in date_dirs:
         if not date_dir.is_dir():
             logger.warning(LogFlow.STORAGE, "bundle", f"No data for {date_dir.name}")
@@ -172,34 +181,70 @@ def build_bundles(date: str | None = None) -> list[dict[str, Any]]:
 
         count = 0
         missing: list[str] = []
-        collect_dates: set[str] = set()
+        invalid: list[str] = []
+        mismatch: list[str] = []
+        meta: dict[str, Any] | None = None
 
         for file in sorted(date_dir.glob("*.json")):
             data = json.loads(file.read_text())
             count += len(data.get("tweets", []))
-            crawled = data.get("crawled_at")
-            if not crawled:
+            collect_date = data.get("collect_date")
+            raw_start = data.get("window_start")
+            raw_end = data.get("window_end")
+            raw_hours = data.get("window_hours")
+            if not collect_date or not raw_start or not raw_end or raw_hours is None:
                 missing.append(file.name)
                 continue
-            crawled_at = datetime.fromisoformat(crawled).astimezone(timezone.utc)
-            collect_dates.add(beijing_date(crawled_at))
+            try:
+                start = datetime.fromisoformat(raw_start).astimezone(timezone.utc)
+                end = datetime.fromisoformat(raw_end).astimezone(timezone.utc)
+                hours = int(raw_hours)
+                started = data.get("started_at")
+                if started and datetime.fromisoformat(started).astimezone(timezone.utc) != end:
+                    invalid.append(file.name)
+                    continue
+            except (TypeError, ValueError):
+                invalid.append(file.name)
+                continue
+            if (
+                hours <= 0
+                or beijing_date(end) != collect_date
+                or start + timedelta(hours=hours) != end
+            ):
+                invalid.append(file.name)
+                continue
+            file_meta = {
+                "collect_date": collect_date,
+                "start": start,
+                "end": end,
+                "hours": hours,
+                "failed_lists": list(data.get("failed_lists") or []),
+            }
+            if meta is None:
+                meta = file_meta
+            elif file_meta != meta:
+                mismatch.append(file.name)
 
         if missing:
             logger.warning(LogFlow.STORAGE, "bundle",
-                f"{date_dir.name}: missing crawled_at in {', '.join(missing)}; "
-                "cannot determine Beijing date, refusing to guess")
+                f"{date_dir.name}: missing crawl metadata in {', '.join(missing)}; "
+                "refusing to build")
             continue
-        if not count:
-            continue
-        if len(collect_dates) != 1:
+        if invalid:
             logger.warning(LogFlow.STORAGE, "bundle",
-                f"{date_dir.name}: files span multiple Beijing dates "
-                f"{sorted(collect_dates)}; refusing to guess")
+                f"{date_dir.name}: invalid crawl metadata in {', '.join(invalid)}; "
+                "refusing to build")
             continue
+        if mismatch:
+            logger.warning(LogFlow.STORAGE, "bundle",
+                f"{date_dir.name}: inconsistent crawl metadata in {', '.join(mismatch)}; "
+                "refusing to build")
+            continue
+        if not count or meta is None:
+            continue
+        candidates.setdefault(meta["collect_date"], []).append((date_dir.name, meta))
 
-        collect_date = collect_dates.pop()
-        candidates.setdefault(collect_date, []).append((date_dir.name, count))
-
+    built = []
     for collect_date, sources in sorted(candidates.items()):
         if len(sources) > 1:
             dirs = ", ".join(f"data/{name}" for name, _ in sources)
@@ -207,17 +252,32 @@ def build_bundles(date: str | None = None) -> list[dict[str, Any]]:
                 f"Beijing date {collect_date} conflict: {dirs} all map to it; "
                 "refusing to write incomplete data")
             continue
-        dir_name, _ = sources[0]
+        dir_name, meta = sources[0]
         if bundle_store.path_for(collect_date).exists():
             logger.warning(LogFlow.STORAGE, "bundle",
                 f"data/{dir_name}: bundle {collect_date}.json already exists; "
-                "data/ cannot restore exact crawl window metadata, refusing to overwrite")
+                "refusing to overwrite")
             continue
-        logger.warning(LogFlow.STORAGE, "bundle",
-            f"data/{dir_name}: cannot prove collect_window from data/ for "
-            f"{collect_date}.json; refusing to write a guessed window")
 
-    return []
+        items: list[dict[str, Any]] = []
+        for file in sorted((data_dir / dir_name).glob("*.json")):
+            data = json.loads(file.read_text())
+            list_name = data.get("list_name", "")
+            items.extend(to_item(t, list_name) for t in data.get("tweets", []))
+
+        path = bundle_store.write(
+            date=collect_date,
+            items=items,
+            window_start=meta["start"],
+            window_end=meta["end"],
+            window_hours=meta["hours"],
+            failed_lists=meta["failed_lists"],
+        )
+        built.append({"date": collect_date, "count": len(items), "path": str(path)})
+
+    if built:
+        bundle_store.rebuild_index()
+    return built
 
 
 def get_stats() -> dict[str, Any]:
