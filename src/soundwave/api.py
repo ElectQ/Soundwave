@@ -148,9 +148,11 @@ def crawl(
 def build_bundles(date: str | None = None, window_hours: int = 24) -> list[dict[str, Any]]:
     """Rebuild bundles from the archived data/ files (backfill).
 
-    Historical crawls ran at 07:00-09:00 UTC, i.e. mid-afternoon Beijing, so for
-    them the UTC directory date and the Beijing date coincide and the day's data
-    maps 1:1 onto a bundle of the same name. `crawled_at` is the window end.
+    data/ directories are named by UTC date, while bundles are named by Beijing
+    date. data/ only records `crawled_at` (save time), not the crawl window, so a
+    bundle that already exists carries authoritative metadata and is never
+    overwritten from data/. Dates whose metadata cannot be derived without
+    guessing are refused and reported.
     """
     settings = ConfigManager().load_settings()
     data_dir = Path(settings.output_dir)
@@ -161,34 +163,66 @@ def build_bundles(date: str | None = None, window_hours: int = 24) -> list[dict[
     )
 
     built = []
+    claimed: dict[str, str] = {}
     for date_dir in date_dirs:
         if not date_dir.is_dir():
             logger.warning(LogFlow.STORAGE, "bundle", f"No data for {date_dir.name}")
             continue
 
         items: list[dict[str, Any]] = []
-        window_end = datetime.min.replace(tzinfo=timezone.utc)
+        window_end: datetime | None = None
+        missing: list[str] = []
+        collect_dates: set[str] = set()
 
         for file in sorted(date_dir.glob("*.json")):
             data = json.loads(file.read_text())
             list_name = data.get("list_name", "")
             items.extend(to_item(t, list_name) for t in data.get("tweets", []))
-            crawled_at = datetime.fromisoformat(data["crawled_at"])
-            window_end = max(window_end, crawled_at.astimezone(timezone.utc))
+            crawled = data.get("crawled_at")
+            if not crawled:
+                missing.append(file.name)
+                continue
+            crawled_at = datetime.fromisoformat(crawled).astimezone(timezone.utc)
+            collect_dates.add(beijing_date(crawled_at))
+            window_end = crawled_at if window_end is None else max(window_end, crawled_at)
 
+        if missing:
+            logger.warning(LogFlow.STORAGE, "bundle",
+                f"{date_dir.name}: missing crawled_at in {', '.join(missing)}; "
+                "cannot determine Beijing date or window, refusing to write")
+            continue
         if not items:
+            continue
+        if len(collect_dates) != 1:
+            logger.warning(LogFlow.STORAGE, "bundle",
+                f"{date_dir.name}: files span multiple Beijing dates "
+                f"{sorted(collect_dates)}; refusing to guess")
+            continue
+
+        collect_date = collect_dates.pop()
+        if collect_date in claimed:
+            logger.warning(LogFlow.STORAGE, "bundle",
+                f"{date_dir.name}: Beijing date {collect_date} already built from "
+                f"data/{claimed[collect_date]}; refusing to merge")
+            continue
+        if bundle_store.path_for(collect_date).exists():
+            logger.warning(LogFlow.STORAGE, "bundle",
+                f"{date_dir.name}: bundle {collect_date}.json already exists; "
+                "data/ cannot restore exact crawl window metadata, refusing to overwrite")
             continue
 
         path = bundle_store.write(
-            date=date_dir.name,
+            date=collect_date,
             items=items,
             window_start=window_end - timedelta(hours=window_hours),
             window_end=window_end,
             window_hours=window_hours,
         )
-        built.append({"date": date_dir.name, "count": len(items), "path": str(path)})
+        claimed[collect_date] = date_dir.name
+        built.append({"date": collect_date, "count": len(items), "path": str(path)})
 
-    bundle_store.rebuild_index()
+    if built:
+        bundle_store.rebuild_index()
     return built
 
 
