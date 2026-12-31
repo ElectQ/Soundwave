@@ -4,23 +4,315 @@
   "collect_date": "2026-12-31",
   "collect_window": {
     "start": "2026-12-29T17:30:22.646708+00:00",
-    "end": "2026-12-30T23:30:22.646708+00:00",
+    "end": "2026-12-31T01:43:18.832141+00:00",
     "hours": 30
   },
   "producer": {
     "name": "soundwave",
     "version": "1.0.0",
-    "run_id": "52862345546",
-    "commit": "9f4b62f"
+    "run_id": "52880713561",
+    "commit": "25a79ad"
   },
   "stats": {
-    "total": 225,
+    "total": 236,
     "by_list": {
-      "sec_list": 225
+      "sec_list": 236
     },
     "failed_lists": []
   },
   "items": [
+    {
+      "external_id": "2138444220234961088",
+      "url": "https://x.com/0xTriboulet/status/2138444220234961088",
+      "content": "All you need is pi",
+      "author": "0xTriboulet",
+      "author_name": "Steve S.",
+      "published_at": "2026-12-31T01:16:47+00:00",
+      "collected_at": "2026-12-31T01:43:20.910403+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 2,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 87
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": true
+      }
+    },
+    {
+      "external_id": "2138442371951976496",
+      "url": "https://x.com/NetAskari/status/2138442371951976496",
+      "content": "RT @thetimes: The Times attended an online course where Sri Lankan villagers are taught to make money by impersonating British businesses and churning out AI rage bait on Facebook.\n\nThe course is run by Geeth Sooriyapura, Sri Lanka’s self-described “Facebook ads king”. He boasts about earning hundreds of thousands of dollars by spreading misinformation and stoking racial hatred on the platform\n\nTap the link below to read Shayma's full investigation 👇",
+      "author": "NetAskari",
+      "author_name": "NetAskari",
+      "published_at": "2026-12-31T01:09:26+00:00",
+      "collected_at": "2026-12-31T01:43:20.911109+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": [
+          "https://video.twimg.com/ext_tw_video/2137987592196911104/pu/vid/avc1/1080x1920/TTntxfeDh-vIuu1_.mp4?tag=14"
+        ]
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 1039,
+        "reply_count": 0,
+        "view_count": 49
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2138439939956371603",
+      "url": "https://x.com/S1r1u5_/status/2138439939956371603",
+      "content": "someone asked why we don’t train our own cyber models instead of relying on frontier labs.\n\n- our goal in red teaming is to compromise a company. usually, the low-hanging fruit is already addressed, so you really need both your researchers and models to be at the frontier.\n\n- training your own cyber model can easily become a marketing exercise. you start overfitting to your own benchmarks and selling the model despite it being subpar in real-world security research.\n\n- this goes against what i believe based on data, frontier models consistently outperform specialized cyber models on complex tasks.\n\n- the cost-capability pareto frontier keeps shifting. the next model from a frontier lab will probably mog your custom trained model anyway, making the investment hard to justify.\n\nhowever, the equation changes if we have shit ton of r&d money",
+      "author": "S1r1u5_",
+      "author_name": "s1r1us",
+      "published_at": "2026-12-31T00:59:46+00:00",
+      "collected_at": "2026-12-31T01:43:20.911484+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 15,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 706
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2138436323690356783",
+      "url": "https://x.com/S1r1u5_/status/2138436323690356783",
+      "content": "a subtle problem with this is that as open models catch up, someone throwing more compute at your assets might discover a 0 day or something that your own model missed, putting you at a disadvantage.\n\nchrome and v8 are good public examples, recently we used titanium to compromise a lab, and opus unlocked interesting set of bugs.",
+      "author": "S1r1u5_",
+      "author_name": "s1r1us",
+      "published_at": "2026-12-31T00:45:24+00:00",
+      "collected_at": "2026-12-31T01:43:20.911689+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 14,
+        "retweet_count": 0,
+        "reply_count": 3,
+        "view_count": 1192
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": true
+      }
+    },
+    {
+      "external_id": "2138433209650311330",
+      "url": "https://x.com/kernullist/status/2138433209650311330",
+      "content": "RT @oneandonlyhusam: BINNY, the @OpenBinAI open source agent harness for reverse engineering, got a huge upgrade:\n\n- crew of 8 specialist agents\n- dynamic analysis: QEMU, Renode, Android emulator + Frida\n- plugins for new tools + subagents (Flipper Zero, Tigard)\n\nhttps://t.co/87epLnh6Q4",
+      "author": "kernullist",
+      "author_name": "kernullist",
+      "published_at": "2026-12-31T00:33:02+00:00",
+      "collected_at": "2026-12-31T01:43:20.912068+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 23,
+        "reply_count": 0,
+        "view_count": 6
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2138432002760286487",
+      "url": "https://x.com/SquiblydooBlog/status/2138432002760286487",
+      "content": "Fake Microsoft Security page -&gt; Clickfix -&gt; Anydesk\n\nThe blog below covers a lot of the campaign; they leverage a dead-drop resolver in use since July:\nmythicalsgames[.]com/b/fPR53adwyjNv (imitating Mythical Games)\n https://t.co/eV6cFCTh0H",
+      "author": "SquiblydooBlog",
+      "author_name": "Squiblydoo",
+      "published_at": "2026-12-31T00:28:14+00:00",
+      "collected_at": "2026-12-31T01:43:20.912463+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://rogueauthority.org/hidden-anydesk-fake-defender-scan-child-session"
+      ],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 3,
+        "retweet_count": 1,
+        "reply_count": 0,
+        "view_count": 158
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": true
+      }
+    },
+    {
+      "external_id": "2138426800812212467",
+      "url": "https://x.com/in19h/status/2138426800812212467",
+      "content": "Chernobog now has a nice and comprehensive documentation (and will have support to import rax traces soon). https://t.co/PV5xo8sJw4",
+      "author": "in19h",
+      "author_name": "Kenan Sulayman",
+      "published_at": "2026-12-31T00:07:34+00:00",
+      "collected_at": "2026-12-31T01:43:20.912808+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/19h/chernobog"
+      ],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 6,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 309
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2138424996116484119",
+      "url": "https://x.com/KitPloit/status/2138424996116484119",
+      "content": "promptfoo — Updated! — Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration... https://t.co/yMZV0Lktr1 https://t.co/OALr1ysGYI",
+      "author": "KitPloit",
+      "author_name": "☣ KitPloit - Hacker Tools",
+      "published_at": "2026-12-31T00:00:23+00:00",
+      "collected_at": "2026-12-31T01:43:20.912991+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://ktp.sh/EwlUwRzjhx"
+      ],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/Ha02M4FW4AAPAoi.png"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 5,
+        "retweet_count": 1,
+        "reply_count": 0,
+        "view_count": 699
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2138420030903902436",
+      "url": "https://x.com/h4x0r_dz/status/2138420030903902436",
+      "content": "RT @matthew_d_green: And here we go. https://t.co/Mmc5dmf6C1",
+      "author": "h4x0r_dz",
+      "author_name": "H4x0r.DZ",
+      "published_at": "2026-12-30T23:40:39+00:00",
+      "collected_at": "2026-12-31T01:43:20.913216+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
+      ],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 1051,
+        "reply_count": 0,
+        "view_count": 349
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2138417928915796015",
+      "url": "https://x.com/S1r1u5_/status/2138417928915796015",
+      "content": "can someone cleanse my feed of armchair vc slop and replace it with technical cyber content? hey anthropic swarms, can you do something interesting like hf incident.",
+      "author": "S1r1u5_",
+      "author_name": "s1r1us",
+      "published_at": "2026-12-30T23:32:18+00:00",
+      "collected_at": "2026-12-31T01:43:20.913524+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 29,
+        "retweet_count": 0,
+        "reply_count": 2,
+        "view_count": 1687
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
     {
       "external_id": "2138416459944804532",
       "url": "https://x.com/morluto/status/2138416459944804532",
@@ -28,7 +320,7 @@
       "author": "morluto",
       "author_name": "morluto",
       "published_at": "2026-12-30T23:26:28+00:00",
-      "collected_at": "2026-12-30T23:30:24.701365+00:00",
+      "collected_at": "2026-12-31T01:43:20.913837+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -42,7 +334,7 @@
         "like_count": 0,
         "retweet_count": 4,
         "reply_count": 0,
-        "view_count": 79
+        "view_count": 144
       },
       "flags": {
         "is_retweet": true,
@@ -86,7 +378,7 @@
       "author": "moyix",
       "author_name": "Brendan Dolan-Gavitt",
       "published_at": "2026-12-30T23:04:27+00:00",
-      "collected_at": "2026-12-30T23:30:24.702642+00:00",
+      "collected_at": "2026-12-31T01:43:20.914349+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -100,9 +392,9 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 19,
+        "retweet_count": 29,
         "reply_count": 0,
-        "view_count": 30
+        "view_count": 43
       },
       "flags": {
         "is_retweet": true,
@@ -116,7 +408,7 @@
       "author": "in19h",
       "author_name": "Kenan Sulayman",
       "published_at": "2026-12-30T23:03:09+00:00",
-      "collected_at": "2026-12-30T23:30:24.702932+00:00",
+      "collected_at": "2026-12-31T01:43:20.914633+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -131,10 +423,10 @@
         "videos": []
       },
       "metrics": {
-        "like_count": 1,
-        "retweet_count": 0,
-        "reply_count": 2,
-        "view_count": 95
+        "like_count": 17,
+        "retweet_count": 1,
+        "reply_count": 5,
+        "view_count": 1270
       },
       "flags": {
         "is_retweet": false,
@@ -148,7 +440,7 @@
       "author": "h4x0r_dz",
       "author_name": "H4x0r.DZ",
       "published_at": "2026-12-30T22:57:55+00:00",
-      "collected_at": "2026-12-30T23:30:24.703084+00:00",
+      "collected_at": "2026-12-31T01:43:20.914798+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -163,10 +455,10 @@
         "videos": []
       },
       "metrics": {
-        "like_count": 15,
-        "retweet_count": 0,
-        "reply_count": 1,
-        "view_count": 1180
+        "like_count": 45,
+        "retweet_count": 3,
+        "reply_count": 4,
+        "view_count": 2704
       },
       "flags": {
         "is_retweet": false,
@@ -180,7 +472,7 @@
       "author": "artem_i_baranov",
       "author_name": "Artem I. Baranov",
       "published_at": "2026-12-30T22:29:01+00:00",
-      "collected_at": "2026-12-30T23:30:24.703318+00:00",
+      "collected_at": "2026-12-31T01:43:20.914986+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -194,9 +486,9 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 28,
+        "retweet_count": 65,
         "reply_count": 0,
-        "view_count": 6
+        "view_count": 7
       },
       "flags": {
         "is_retweet": true,
@@ -210,7 +502,7 @@
       "author": "artem_i_baranov",
       "author_name": "Artem I. Baranov",
       "published_at": "2026-12-30T22:20:23+00:00",
-      "collected_at": "2026-12-30T23:30:24.703697+00:00",
+      "collected_at": "2026-12-31T01:43:20.915298+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -224,9 +516,9 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 6,
+        "retweet_count": 11,
         "reply_count": 0,
-        "view_count": 8
+        "view_count": 9
       },
       "flags": {
         "is_retweet": true,
@@ -240,7 +532,7 @@
       "author": "rootxharsh",
       "author_name": "Harsh Jaiswal",
       "published_at": "2026-12-30T22:08:14+00:00",
-      "collected_at": "2026-12-30T23:30:24.703948+00:00",
+      "collected_at": "2026-12-31T01:43:20.915560+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -251,10 +543,10 @@
         "videos": []
       },
       "metrics": {
-        "like_count": 13,
+        "like_count": 25,
         "retweet_count": 0,
-        "reply_count": 3,
-        "view_count": 1368
+        "reply_count": 4,
+        "view_count": 2943
       },
       "flags": {
         "is_retweet": false,
@@ -268,7 +560,7 @@
       "author": "_RastaMouse",
       "author_name": "Rasta Mouse",
       "published_at": "2026-12-30T22:04:56+00:00",
-      "collected_at": "2026-12-30T23:30:24.704108+00:00",
+      "collected_at": "2026-12-31T01:43:20.915705+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -281,10 +573,10 @@
         "videos": []
       },
       "metrics": {
-        "like_count": 9,
+        "like_count": 10,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 814
+        "view_count": 1081
       },
       "flags": {
         "is_retweet": false,
@@ -298,7 +590,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T20:56:09+00:00",
-      "collected_at": "2026-12-30T23:30:24.704328+00:00",
+      "collected_at": "2026-12-31T01:43:20.915888+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -312,7 +604,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 34,
+        "retweet_count": 44,
         "reply_count": 0,
         "view_count": 15
       },
@@ -328,7 +620,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T20:42:53+00:00",
-      "collected_at": "2026-12-30T23:30:24.704581+00:00",
+      "collected_at": "2026-12-31T01:43:20.916136+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -342,7 +634,7 @@
         "like_count": 1,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 83
+        "view_count": 97
       },
       "flags": {
         "is_retweet": false,
@@ -356,7 +648,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T20:22:10+00:00",
-      "collected_at": "2026-12-30T23:30:24.704804+00:00",
+      "collected_at": "2026-12-31T01:43:25.035670+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -368,7 +660,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 48,
+        "retweet_count": 51,
         "reply_count": 0,
         "view_count": 19
       },
@@ -384,7 +676,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T20:14:16+00:00",
-      "collected_at": "2026-12-30T23:30:24.705194+00:00",
+      "collected_at": "2026-12-31T01:43:25.036196+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -396,7 +688,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 18,
+        "retweet_count": 21,
         "reply_count": 0,
         "view_count": 15
       },
@@ -412,7 +704,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T20:12:34+00:00",
-      "collected_at": "2026-12-30T23:31:04.210237+00:00",
+      "collected_at": "2026-12-31T01:43:53.150579+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -427,7 +719,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 144,
+        "retweet_count": 145,
         "reply_count": 0,
         "view_count": 16
       },
@@ -443,7 +735,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T20:04:30+00:00",
-      "collected_at": "2026-12-30T23:30:24.705484+00:00",
+      "collected_at": "2026-12-31T01:43:25.036567+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -458,9 +750,9 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 52,
+        "retweet_count": 62,
         "reply_count": 0,
-        "view_count": 15
+        "view_count": 16
       },
       "flags": {
         "is_retweet": true,
@@ -474,7 +766,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T19:41:28+00:00",
-      "collected_at": "2026-12-30T23:30:24.705754+00:00",
+      "collected_at": "2026-12-31T01:43:25.036946+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -493,7 +785,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 0,
+        "retweet_count": 4,
         "reply_count": 0,
         "view_count": 16
       },
@@ -509,7 +801,7 @@
       "author": "J3rge",
       "author_name": "Claes Spett (.PrØÐiGy)",
       "published_at": "2026-12-30T19:34:16+00:00",
-      "collected_at": "2026-12-30T23:30:24.706002+00:00",
+      "collected_at": "2026-12-31T01:43:25.037337+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -522,10 +814,10 @@
         "videos": []
       },
       "metrics": {
-        "like_count": 12,
+        "like_count": 14,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 426
+        "view_count": 497
       },
       "flags": {
         "is_retweet": false,
@@ -539,165 +831,12 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T19:33:05+00:00",
-      "collected_at": "2026-12-30T23:30:24.706275+00:00",
+      "collected_at": "2026-12-31T01:43:25.037728+00:00",
       "tags": [
         "list:sec_list"
       ],
       "hashtags": [],
       "links": [],
-      "media": {
-        "photos": [],
-        "videos": []
-      },
-      "metrics": {
-        "like_count": 0,
-        "retweet_count": 4,
-        "reply_count": 0,
-        "view_count": 18
-      },
-      "flags": {
-        "is_retweet": true,
-        "is_quote": false
-      }
-    },
-    {
-      "external_id": "2138357307927089437",
-      "url": "https://x.com/0xocdsec/status/2138357307927089437",
-      "content": "RT @JayinKyiv: This John McEntree that the X algorithm is now forcing into your feed, praising Russia, praising China, anti-Ukraine - is paid $225k/year by the Chinese government.\n\nHostile foreign regimes work with Musk's X platform to rip apart western societies. https://t.co/W4mYVWiAvr",
-      "author": "0xocdsec",
-      "author_name": "︎",
-      "published_at": "2026-12-30T19:31:25+00:00",
-      "collected_at": "2026-12-30T23:30:24.706623+00:00",
-      "tags": [
-        "list:sec_list"
-      ],
-      "hashtags": [],
-      "links": [],
-      "media": {
-        "photos": [
-          "https://pbs.twimg.com/media/Hay4Y_RWsAAz7Lh.jpg"
-        ],
-        "videos": []
-      },
-      "metrics": {
-        "like_count": 0,
-        "retweet_count": 750,
-        "reply_count": 0,
-        "view_count": 17
-      },
-      "flags": {
-        "is_retweet": true,
-        "is_quote": true
-      }
-    },
-    {
-      "external_id": "2138355059549159613",
-      "url": "https://x.com/GuidedHacking/status/2138355059549159613",
-      "content": "🧨 Learning Game Hacking is a Blast\n\nSure an AI can do it for you, but doing it yourself is what makes the experience rewarding.\n\nChallenge yourself today, exercise your mind:\n👉 https://t.co/COmVP3Kyyh https://t.co/Ndk9UGMowS",
-      "author": "GuidedHacking",
-      "author_name": "GuidedHacking",
-      "published_at": "2026-12-30T19:22:29+00:00",
-      "collected_at": "2026-12-30T23:31:04.210523+00:00",
-      "tags": [
-        "list:sec_list"
-      ],
-      "hashtags": [],
-      "links": [
-        "https://guidedhacking.com"
-      ],
-      "media": {
-        "photos": [],
-        "videos": [
-          "https://video.twimg.com/amplify_video/2138354652131250176/vid/avc1/1920x1080/jgzHWEzqZMF3QJMg.mp4?tag=29"
-        ]
-      },
-      "metrics": {
-        "like_count": 7,
-        "retweet_count": 3,
-        "reply_count": 0,
-        "view_count": 655
-      },
-      "flags": {
-        "is_retweet": false,
-        "is_quote": false
-      }
-    },
-    {
-      "external_id": "2138354680715755847",
-      "url": "https://x.com/0xocdsec/status/2138354680715755847",
-      "content": "RT @24_centuries: You no how risky it is to club https://t.co/L9jnh1EA4P",
-      "author": "0xocdsec",
-      "author_name": "︎",
-      "published_at": "2026-12-30T19:20:59+00:00",
-      "collected_at": "2026-12-30T23:31:04.210790+00:00",
-      "tags": [
-        "list:sec_list"
-      ],
-      "hashtags": [],
-      "links": [],
-      "media": {
-        "photos": [],
-        "videos": [
-          "https://video.twimg.com/amplify_video/2138288455268323328/vid/avc1/1280x720/7bUZ9PP6s9YH9W8B.mp4?tag=29",
-          "https://video.twimg.com/amplify_video/2138288455268323328/vid/avc1/1280x720/7bUZ9PP6s9YH9W8B.mp4?tag=29"
-        ]
-      },
-      "metrics": {
-        "like_count": 0,
-        "retweet_count": 173,
-        "reply_count": 0,
-        "view_count": 19
-      },
-      "flags": {
-        "is_retweet": true,
-        "is_quote": false
-      }
-    },
-    {
-      "external_id": "2138354324757762396",
-      "url": "https://x.com/0xocdsec/status/2138354324757762396",
-      "content": "RT @thesupermannx: Researchers in china made old monkeys young again.\n\nAnd they did it by stealing a genetic trick from an immortal freshwater creature.\n\nResearchers at the Chinese Academy of Sciences looked at the Hydra, a tiny freshwater organism that never dies because its stem cells regenerate infinitely using a protein called FoxO.\n\nHumans have the exact same gene: FOXO3.\n\nSo the team genetically edited human stem cells to lock FoxO3 permanently active inside the nucleus, creating Senescence-Resistant Stem Cells (SRCs).\n\nThen they injected them into elderly monkeys (human equivalent of 57 to 69 years old) every two weeks for 44 weeks.\n\nPublished in Cell, the results are wild:\n\n• Over 50% of the 61 analyzed tissues were biologically rejuvenated, rescuing 54.10% of age-altered genes across 10 organ systems\n\n• Brain scans showed age-related brain shrinkage slowed and structural connectivity across 7 brain regions snapped back to that of a 9-to-15-year-old\n\n• Memory scores jumped, while monkeys given normal stem cells showed zero cognitive improvement\n\n• Alzheimer’s-linked plaques (beta-amyloid and tau) dropped, bone loss reversed, and \"zombie\" senescent cells were cleared from the brain, heart, and lungs\n\nAnd the biggest fear with stem cells? Cancer.\n\nZero tumors. Zero immune rejection.\n\nWe spent decades trying to patch old organs one symptom at a time.\n\nIt turns out, you just have to upgrade the repair crew so it stops dying on the job.",
-      "author": "0xocdsec",
-      "author_name": "︎",
-      "published_at": "2026-12-30T19:19:34+00:00",
-      "collected_at": "2026-12-30T23:30:24.707096+00:00",
-      "tags": [
-        "list:sec_list"
-      ],
-      "hashtags": [],
-      "links": [],
-      "media": {
-        "photos": [
-          "https://pbs.twimg.com/media/HazgoIabAAAbRIV.jpg"
-        ],
-        "videos": []
-      },
-      "metrics": {
-        "like_count": 0,
-        "retweet_count": 285,
-        "reply_count": 0,
-        "view_count": 16
-      },
-      "flags": {
-        "is_retweet": true,
-        "is_quote": false
-      }
-    },
-    {
-      "external_id": "2138353785030476014",
-      "url": "https://x.com/0xocdsec/status/2138353785030476014",
-      "content": "RT @awlnx: gpwn: Exploiting ISP Infrastructure over Fiber, Telecom Drive-Bys and Wiretapping the Neighborhood\n\nhttps://t.co/fg2F5XT6WN",
-      "author": "0xocdsec",
-      "author_name": "︎",
-      "published_at": "2026-12-30T19:17:25+00:00",
-      "collected_at": "2026-12-30T23:30:24.707404+00:00",
-      "tags": [
-        "list:sec_list"
-      ],
-      "hashtags": [],
-      "links": [
-        "https://media.ccc.de/v/40c3-3427-gpwn-exploiting-isp-infrastructure-over-fiber-telecom-drive-bys-and-wiretapping-the-neighborhood"
-      ],
       "media": {
         "photos": [],
         "videos": []
@@ -714,13 +853,166 @@
       }
     },
     {
+      "external_id": "2138357307927089437",
+      "url": "https://x.com/0xocdsec/status/2138357307927089437",
+      "content": "RT @JayinKyiv: This John McEntree that the X algorithm is now forcing into your feed, praising Russia, praising China, anti-Ukraine - is paid $225k/year by the Chinese government.\n\nHostile foreign regimes work with Musk's X platform to rip apart western societies. https://t.co/W4mYVWiAvr",
+      "author": "0xocdsec",
+      "author_name": "︎",
+      "published_at": "2026-12-30T19:31:25+00:00",
+      "collected_at": "2026-12-31T01:43:25.038300+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/Hay4Y_RWsAAz7Lh.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 874,
+        "reply_count": 0,
+        "view_count": 17
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": true
+      }
+    },
+    {
+      "external_id": "2138355059549159613",
+      "url": "https://x.com/GuidedHacking/status/2138355059549159613",
+      "content": "🧨 Learning Game Hacking is a Blast\n\nSure an AI can do it for you, but doing it yourself is what makes the experience rewarding.\n\nChallenge yourself today, exercise your mind:\n👉 https://t.co/COmVP3Kyyh https://t.co/Ndk9UGMowS",
+      "author": "GuidedHacking",
+      "author_name": "GuidedHacking",
+      "published_at": "2026-12-30T19:22:29+00:00",
+      "collected_at": "2026-12-31T01:43:53.150937+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://guidedhacking.com"
+      ],
+      "media": {
+        "photos": [],
+        "videos": [
+          "https://video.twimg.com/amplify_video/2138354652131250176/vid/avc1/1920x1080/jgzHWEzqZMF3QJMg.mp4?tag=29"
+        ]
+      },
+      "metrics": {
+        "like_count": 9,
+        "retweet_count": 3,
+        "reply_count": 0,
+        "view_count": 796
+      },
+      "flags": {
+        "is_retweet": false,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2138354680715755847",
+      "url": "https://x.com/0xocdsec/status/2138354680715755847",
+      "content": "RT @24_centuries: You no how risky it is to club https://t.co/L9jnh1EA4P",
+      "author": "0xocdsec",
+      "author_name": "︎",
+      "published_at": "2026-12-30T19:20:59+00:00",
+      "collected_at": "2026-12-31T01:43:53.151300+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [],
+        "videos": [
+          "https://video.twimg.com/amplify_video/2138288455268323328/vid/avc1/1280x720/7bUZ9PP6s9YH9W8B.mp4?tag=29",
+          "https://video.twimg.com/amplify_video/2138288455268323328/vid/avc1/1280x720/7bUZ9PP6s9YH9W8B.mp4?tag=29"
+        ]
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 178,
+        "reply_count": 0,
+        "view_count": 19
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2138354324757762396",
+      "url": "https://x.com/0xocdsec/status/2138354324757762396",
+      "content": "RT @thesupermannx: Researchers in china made old monkeys young again.\n\nAnd they did it by stealing a genetic trick from an immortal freshwater creature.\n\nResearchers at the Chinese Academy of Sciences looked at the Hydra, a tiny freshwater organism that never dies because its stem cells regenerate infinitely using a protein called FoxO.\n\nHumans have the exact same gene: FOXO3.\n\nSo the team genetically edited human stem cells to lock FoxO3 permanently active inside the nucleus, creating Senescence-Resistant Stem Cells (SRCs).\n\nThen they injected them into elderly monkeys (human equivalent of 57 to 69 years old) every two weeks for 44 weeks.\n\nPublished in Cell, the results are wild:\n\n• Over 50% of the 61 analyzed tissues were biologically rejuvenated, rescuing 54.10% of age-altered genes across 10 organ systems\n\n• Brain scans showed age-related brain shrinkage slowed and structural connectivity across 7 brain regions snapped back to that of a 9-to-15-year-old\n\n• Memory scores jumped, while monkeys given normal stem cells showed zero cognitive improvement\n\n• Alzheimer’s-linked plaques (beta-amyloid and tau) dropped, bone loss reversed, and \"zombie\" senescent cells were cleared from the brain, heart, and lungs\n\nAnd the biggest fear with stem cells? Cancer.\n\nZero tumors. Zero immune rejection.\n\nWe spent decades trying to patch old organs one symptom at a time.\n\nIt turns out, you just have to upgrade the repair crew so it stops dying on the job.",
+      "author": "0xocdsec",
+      "author_name": "︎",
+      "published_at": "2026-12-30T19:19:34+00:00",
+      "collected_at": "2026-12-31T01:43:25.038887+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HazgoIabAAAbRIV.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 296,
+        "reply_count": 0,
+        "view_count": 16
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
+      "external_id": "2138353785030476014",
+      "url": "https://x.com/0xocdsec/status/2138353785030476014",
+      "content": "RT @awlnx: gpwn: Exploiting ISP Infrastructure over Fiber, Telecom Drive-Bys and Wiretapping the Neighborhood\n\nhttps://t.co/fg2F5XT6WN",
+      "author": "0xocdsec",
+      "author_name": "︎",
+      "published_at": "2026-12-30T19:17:25+00:00",
+      "collected_at": "2026-12-31T01:43:25.039216+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://media.ccc.de/v/40c3-3427-gpwn-exploiting-isp-infrastructure-over-fiber-telecom-drive-bys-and-wiretapping-the-neighborhood"
+      ],
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 6,
+        "reply_count": 0,
+        "view_count": 18
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
       "external_id": "2138353747088851257",
       "url": "https://x.com/LorenzoMeacci/status/2138353747088851257",
       "content": "RT @velvtrr: Cuba isn’t a war, it’s an invasion. Gaza isn’t a war, it’s a genocide.",
       "author": "LorenzoMeacci",
       "author_name": "kapla",
       "published_at": "2026-12-30T19:17:16+00:00",
-      "collected_at": "2026-12-30T23:30:32.460645+00:00",
+      "collected_at": "2026-12-31T01:43:25.039554+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -732,7 +1024,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 23909,
+        "retweet_count": 24510,
         "reply_count": 0,
         "view_count": 2
       },
@@ -748,7 +1040,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T19:14:39+00:00",
-      "collected_at": "2026-12-30T23:30:32.461170+00:00",
+      "collected_at": "2026-12-31T01:43:25.039912+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -778,7 +1070,7 @@
       "author": "LorenzoMeacci",
       "author_name": "kapla",
       "published_at": "2026-12-30T19:12:31+00:00",
-      "collected_at": "2026-12-30T23:30:32.461566+00:00",
+      "collected_at": "2026-12-31T01:43:25.040516+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -790,7 +1082,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 9643,
+        "retweet_count": 9735,
         "reply_count": 0,
         "view_count": 2
       },
@@ -806,7 +1098,7 @@
       "author": "LorenzoMeacci",
       "author_name": "kapla",
       "published_at": "2026-12-30T19:09:26+00:00",
-      "collected_at": "2026-12-30T23:30:32.462027+00:00",
+      "collected_at": "2026-12-31T01:43:25.041082+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -818,7 +1110,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 7091,
+        "retweet_count": 7102,
         "reply_count": 0,
         "view_count": 3
       },
@@ -834,7 +1126,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T19:03:01+00:00",
-      "collected_at": "2026-12-30T23:30:32.462307+00:00",
+      "collected_at": "2026-12-31T01:43:25.041402+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -848,7 +1140,7 @@
         "like_count": 0,
         "retweet_count": 8,
         "reply_count": 0,
-        "view_count": 19
+        "view_count": 20
       },
       "flags": {
         "is_retweet": true,
@@ -862,7 +1154,7 @@
       "author": "alkalinesec",
       "author_name": "𝚊𝚕𝚔𝚊𝚕𝚒",
       "published_at": "2026-12-30T18:56:40+00:00",
-      "collected_at": "2026-12-30T23:30:32.462591+00:00",
+      "collected_at": "2026-12-31T01:43:25.041670+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -873,10 +1165,10 @@
         "videos": []
       },
       "metrics": {
-        "like_count": 13,
+        "like_count": 14,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 529
+        "view_count": 576
       },
       "flags": {
         "is_retweet": false,
@@ -890,7 +1182,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T18:53:42+00:00",
-      "collected_at": "2026-12-30T23:30:32.462792+00:00",
+      "collected_at": "2026-12-31T01:43:25.041859+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -902,7 +1194,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 30,
+        "retweet_count": 37,
         "reply_count": 0,
         "view_count": 21
       },
@@ -918,7 +1210,7 @@
       "author": "patrickwardle",
       "author_name": "Patrick Wardle",
       "published_at": "2026-12-30T18:49:45+00:00",
-      "collected_at": "2026-12-30T23:30:32.463121+00:00",
+      "collected_at": "2026-12-31T01:43:25.042198+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -934,7 +1226,7 @@
         "like_count": 0,
         "retweet_count": 2,
         "reply_count": 0,
-        "view_count": 138
+        "view_count": 151
       },
       "flags": {
         "is_retweet": true,
@@ -948,7 +1240,7 @@
       "author": "patrickwardle",
       "author_name": "Patrick Wardle",
       "published_at": "2026-12-30T18:48:14+00:00",
-      "collected_at": "2026-12-30T23:30:32.463455+00:00",
+      "collected_at": "2026-12-31T01:43:25.042572+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -960,9 +1252,9 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 6,
+        "retweet_count": 7,
         "reply_count": 0,
-        "view_count": 143
+        "view_count": 156
       },
       "flags": {
         "is_retweet": true,
@@ -976,7 +1268,7 @@
       "author": "KitPloit",
       "author_name": "☣ KitPloit - Hacker Tools",
       "published_at": "2026-12-30T18:42:25+00:00",
-      "collected_at": "2026-12-30T23:30:32.463697+00:00",
+      "collected_at": "2026-12-31T01:43:25.042847+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -994,7 +1286,7 @@
         "like_count": 6,
         "retweet_count": 1,
         "reply_count": 1,
-        "view_count": 1185
+        "view_count": 1421
       },
       "flags": {
         "is_retweet": false,
@@ -1008,7 +1300,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T18:28:43+00:00",
-      "collected_at": "2026-12-30T23:30:32.463894+00:00",
+      "collected_at": "2026-12-31T01:43:25.043036+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1020,7 +1312,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 435,
+        "retweet_count": 468,
         "reply_count": 0,
         "view_count": 14
       },
@@ -1036,7 +1328,7 @@
       "author": "0xpwnie",
       "author_name": "𝕣4𝕪_𝕡3𝕟𝕓3𝕣",
       "published_at": "2026-12-30T18:22:16+00:00",
-      "collected_at": "2026-12-30T23:30:32.464208+00:00",
+      "collected_at": "2026-12-31T01:43:31.943290+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1052,7 +1344,7 @@
         "like_count": 4,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 194
+        "view_count": 199
       },
       "flags": {
         "is_retweet": false,
@@ -1066,7 +1358,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T18:21:33+00:00",
-      "collected_at": "2026-12-30T23:30:32.464626+00:00",
+      "collected_at": "2026-12-31T01:43:31.943926+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1080,7 +1372,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 40,
+        "retweet_count": 50,
         "reply_count": 0,
         "view_count": 16
       },
@@ -1096,7 +1388,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T18:14:56+00:00",
-      "collected_at": "2026-12-30T23:30:32.464906+00:00",
+      "collected_at": "2026-12-31T01:43:31.944276+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1113,7 +1405,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 188,
+        "retweet_count": 189,
         "reply_count": 0,
         "view_count": 13
       },
@@ -1129,7 +1421,7 @@
       "author": "Teach2Breach",
       "author_name": "K̵i̵r̵k̵ ̵T̵r̵y̵c̵h̵e̵l̵ ☦︎",
       "published_at": "2026-12-30T18:08:37+00:00",
-      "collected_at": "2026-12-30T23:30:32.465295+00:00",
+      "collected_at": "2026-12-31T01:43:31.944739+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1141,9 +1433,9 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 226,
+        "retweet_count": 238,
         "reply_count": 0,
-        "view_count": 21
+        "view_count": 24
       },
       "flags": {
         "is_retweet": true,
@@ -1157,7 +1449,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T18:04:58+00:00",
-      "collected_at": "2026-12-30T23:30:32.465753+00:00",
+      "collected_at": "2026-12-31T01:43:31.945202+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1172,7 +1464,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 32,
+        "retweet_count": 42,
         "reply_count": 0,
         "view_count": 16
       },
@@ -1188,7 +1480,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T17:57:41+00:00",
-      "collected_at": "2026-12-30T23:30:32.466091+00:00",
+      "collected_at": "2026-12-31T01:43:31.945616+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1200,7 +1492,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 3,
+        "retweet_count": 4,
         "reply_count": 0,
         "view_count": 19
       },
@@ -1216,7 +1508,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T17:44:00+00:00",
-      "collected_at": "2026-12-30T23:30:32.466393+00:00",
+      "collected_at": "2026-12-31T01:43:31.945929+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1231,7 +1523,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 15,
+        "retweet_count": 18,
         "reply_count": 0,
         "view_count": 17
       },
@@ -1247,7 +1539,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T17:43:30+00:00",
-      "collected_at": "2026-12-30T23:30:32.466673+00:00",
+      "collected_at": "2026-12-31T01:43:31.946225+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1277,7 +1569,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T17:41:53+00:00",
-      "collected_at": "2026-12-30T23:30:32.466953+00:00",
+      "collected_at": "2026-12-31T01:43:31.946545+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1292,7 +1584,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 24,
+        "retweet_count": 26,
         "reply_count": 0,
         "view_count": 18
       },
@@ -1308,7 +1600,7 @@
       "author": "J3rge",
       "author_name": "Claes Spett (.PrØÐiGy)",
       "published_at": "2026-12-30T17:37:46+00:00",
-      "collected_at": "2026-12-30T23:30:38.079933+00:00",
+      "collected_at": "2026-12-31T01:43:31.946854+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1343,7 +1635,7 @@
       "author": "C2IRIS",
       "author_name": "IRIS C2",
       "published_at": "2026-12-30T17:26:21+00:00",
-      "collected_at": "2026-12-30T23:30:38.080425+00:00",
+      "collected_at": "2026-12-31T01:43:31.947196+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1357,7 +1649,7 @@
         "like_count": 4,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 426
+        "view_count": 451
       },
       "flags": {
         "is_retweet": false,
@@ -1371,7 +1663,7 @@
       "author": "merterpreter",
       "author_name": "mert",
       "published_at": "2026-12-30T17:13:54+00:00",
-      "collected_at": "2026-12-30T23:30:38.080758+00:00",
+      "collected_at": "2026-12-31T01:43:31.947484+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1399,7 +1691,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T16:50:44+00:00",
-      "collected_at": "2026-12-30T23:30:38.081007+00:00",
+      "collected_at": "2026-12-31T01:43:31.947673+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1411,7 +1703,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 8,
+        "retweet_count": 9,
         "reply_count": 0,
         "view_count": 23
       },
@@ -1427,7 +1719,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T16:39:34+00:00",
-      "collected_at": "2026-12-30T23:30:38.081420+00:00",
+      "collected_at": "2026-12-31T01:43:31.948056+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1439,7 +1731,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 1217,
+        "retweet_count": 1331,
         "reply_count": 0,
         "view_count": 18
       },
@@ -1455,7 +1747,7 @@
       "author": "merterpreter",
       "author_name": "mert",
       "published_at": "2026-12-30T16:23:54+00:00",
-      "collected_at": "2026-12-30T23:30:38.081721+00:00",
+      "collected_at": "2026-12-31T01:43:31.948383+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1469,7 +1761,7 @@
         "like_count": 0,
         "retweet_count": 0,
         "reply_count": 1,
-        "view_count": 144
+        "view_count": 146
       },
       "flags": {
         "is_retweet": false,
@@ -1483,7 +1775,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T16:22:45+00:00",
-      "collected_at": "2026-12-30T23:30:38.082073+00:00",
+      "collected_at": "2026-12-31T01:43:31.948708+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1495,7 +1787,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 40,
+        "retweet_count": 50,
         "reply_count": 0,
         "view_count": 27
       },
@@ -1511,7 +1803,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T16:22:07+00:00",
-      "collected_at": "2026-12-30T23:30:38.083446+00:00",
+      "collected_at": "2026-12-31T01:43:31.948993+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1539,7 +1831,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T16:21:33+00:00",
-      "collected_at": "2026-12-30T23:30:38.083804+00:00",
+      "collected_at": "2026-12-31T01:43:31.949295+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1554,7 +1846,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 31,
+        "retweet_count": 36,
         "reply_count": 0,
         "view_count": 16
       },
@@ -1570,7 +1862,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T16:19:35+00:00",
-      "collected_at": "2026-12-30T23:30:38.084102+00:00",
+      "collected_at": "2026-12-31T01:43:31.949587+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1582,7 +1874,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 240,
+        "retweet_count": 277,
         "reply_count": 0,
         "view_count": 21
       },
@@ -1598,7 +1890,7 @@
       "author": "nas_bench",
       "author_name": "Nasreddine Bencherchali",
       "published_at": "2026-12-30T16:14:56+00:00",
-      "collected_at": "2026-12-30T23:30:38.084687+00:00",
+      "collected_at": "2026-12-31T01:43:48.751350+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1612,7 +1904,7 @@
         "like_count": 1,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 70
+        "view_count": 74
       },
       "flags": {
         "is_retweet": false,
@@ -1626,7 +1918,7 @@
       "author": "GuidedHacking",
       "author_name": "GuidedHacking",
       "published_at": "2026-12-30T16:10:38+00:00",
-      "collected_at": "2026-12-30T23:31:04.211063+00:00",
+      "collected_at": "2026-12-31T01:43:53.151702+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1639,10 +1931,10 @@
         "videos": []
       },
       "metrics": {
-        "like_count": 19,
+        "like_count": 21,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 919
+        "view_count": 1032
       },
       "flags": {
         "is_retweet": false,
@@ -1656,7 +1948,7 @@
       "author": "0xor0ne",
       "author_name": "0xor0ne",
       "published_at": "2026-12-30T16:07:49+00:00",
-      "collected_at": "2026-12-30T23:30:38.084836+00:00",
+      "collected_at": "2026-12-31T01:43:48.751568+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1674,10 +1966,10 @@
         "videos": []
       },
       "metrics": {
-        "like_count": 59,
-        "retweet_count": 5,
+        "like_count": 68,
+        "retweet_count": 7,
         "reply_count": 0,
-        "view_count": 2662
+        "view_count": 2956
       },
       "flags": {
         "is_retweet": false,
@@ -1691,7 +1983,7 @@
       "author": "KitPloit",
       "author_name": "☣ KitPloit - Hacker Tools",
       "published_at": "2026-12-30T16:01:58+00:00",
-      "collected_at": "2026-12-30T23:30:38.085021+00:00",
+      "collected_at": "2026-12-31T01:43:48.751748+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1706,10 +1998,10 @@
         "videos": []
       },
       "metrics": {
-        "like_count": 1,
+        "like_count": 3,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 1442
+        "view_count": 1574
       },
       "flags": {
         "is_retweet": false,
@@ -1751,7 +2043,7 @@
       "author": "_xpn_",
       "author_name": "Adam Chester 🏴‍☠️",
       "published_at": "2026-12-30T15:34:31+00:00",
-      "collected_at": "2026-12-30T23:30:38.085740+00:00",
+      "collected_at": "2026-12-31T01:43:48.752032+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1765,7 +2057,7 @@
         "like_count": 0,
         "retweet_count": 3,
         "reply_count": 0,
-        "view_count": 157
+        "view_count": 163
       },
       "flags": {
         "is_retweet": true,
@@ -1779,7 +2071,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T15:31:09+00:00",
-      "collected_at": "2026-12-30T23:30:38.086241+00:00",
+      "collected_at": "2026-12-31T01:43:48.752668+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1793,7 +2085,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 767,
+        "retweet_count": 817,
         "reply_count": 0,
         "view_count": 20
       },
@@ -1809,7 +2101,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T15:30:03+00:00",
-      "collected_at": "2026-12-30T23:30:38.086585+00:00",
+      "collected_at": "2026-12-31T01:43:48.752981+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1837,7 +2129,7 @@
       "author": "0xTriboulet",
       "author_name": "Steve S.",
       "published_at": "2026-12-30T15:29:31+00:00",
-      "collected_at": "2026-12-30T23:30:38.086885+00:00",
+      "collected_at": "2026-12-31T01:43:48.753284+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1851,7 +2143,7 @@
         "like_count": 6,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 348
+        "view_count": 393
       },
       "flags": {
         "is_retweet": false,
@@ -1865,7 +2157,7 @@
       "author": "NetAskari",
       "author_name": "NetAskari",
       "published_at": "2026-12-30T15:23:02+00:00",
-      "collected_at": "2026-12-30T23:30:56.867689+00:00",
+      "collected_at": "2026-12-31T01:43:48.753661+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1881,7 +2173,7 @@
         "like_count": 0,
         "retweet_count": 2,
         "reply_count": 0,
-        "view_count": 71
+        "view_count": 79
       },
       "flags": {
         "is_retweet": true,
@@ -1895,7 +2187,7 @@
       "author": "0xTriboulet",
       "author_name": "Steve S.",
       "published_at": "2026-12-30T15:22:14+00:00",
-      "collected_at": "2026-12-30T23:30:56.868468+00:00",
+      "collected_at": "2026-12-31T01:43:48.754334+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1911,7 +2203,7 @@
         "like_count": 0,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 55
+        "view_count": 58
       },
       "flags": {
         "is_retweet": false,
@@ -1925,7 +2217,7 @@
       "author": "0xTriboulet",
       "author_name": "Steve S.",
       "published_at": "2026-12-30T15:17:52+00:00",
-      "collected_at": "2026-12-30T23:30:56.868101+00:00",
+      "collected_at": "2026-12-31T01:43:48.753993+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1939,7 +2231,7 @@
         "like_count": 1,
         "retweet_count": 0,
         "reply_count": 2,
-        "view_count": 235
+        "view_count": 247
       },
       "flags": {
         "is_retweet": false,
@@ -1953,7 +2245,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T14:58:55+00:00",
-      "collected_at": "2026-12-30T23:30:56.868797+00:00",
+      "collected_at": "2026-12-31T01:43:48.754668+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1967,7 +2259,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 63,
+        "retweet_count": 69,
         "reply_count": 0,
         "view_count": 17
       },
@@ -1983,7 +2275,7 @@
       "author": "0xAsm0d3us",
       "author_name": "devansh ⚡️",
       "published_at": "2026-12-30T14:50:33+00:00",
-      "collected_at": "2026-12-30T23:30:56.869134+00:00",
+      "collected_at": "2026-12-31T01:43:48.755016+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -1997,9 +2289,9 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 5,
+        "retweet_count": 6,
         "reply_count": 0,
-        "view_count": 2577
+        "view_count": 2632
       },
       "flags": {
         "is_retweet": true,
@@ -2013,7 +2305,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T14:38:47+00:00",
-      "collected_at": "2026-12-30T23:30:56.869445+00:00",
+      "collected_at": "2026-12-31T01:43:48.755331+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2030,7 +2322,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 14,
+        "retweet_count": 16,
         "reply_count": 0,
         "view_count": 20
       },
@@ -2046,7 +2338,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T14:37:22+00:00",
-      "collected_at": "2026-12-30T23:30:56.869732+00:00",
+      "collected_at": "2026-12-31T01:43:48.755649+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2061,7 +2353,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 89,
+        "retweet_count": 95,
         "reply_count": 0,
         "view_count": 16
       },
@@ -2077,7 +2369,7 @@
       "author": "domchell",
       "author_name": "Dominic Chell 👻",
       "published_at": "2026-12-30T14:17:33+00:00",
-      "collected_at": "2026-12-30T23:30:56.870291+00:00",
+      "collected_at": "2026-12-31T01:43:48.757044+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2091,7 +2383,7 @@
         "like_count": 2,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 412
+        "view_count": 432
       },
       "flags": {
         "is_retweet": false,
@@ -2105,7 +2397,7 @@
       "author": "nodotbtree",
       "author_name": "lemonTree",
       "published_at": "2026-12-30T14:07:04+00:00",
-      "collected_at": "2026-12-30T23:30:56.870642+00:00",
+      "collected_at": "2026-12-31T01:43:48.757417+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2119,7 +2411,7 @@
         "like_count": 0,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 26
+        "view_count": 28
       },
       "flags": {
         "is_retweet": false,
@@ -2133,7 +2425,7 @@
       "author": "nodotbtree",
       "author_name": "lemonTree",
       "published_at": "2026-12-30T14:04:44+00:00",
-      "collected_at": "2026-12-30T23:30:56.870440+00:00",
+      "collected_at": "2026-12-31T01:43:48.757238+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2149,7 +2441,7 @@
         "like_count": 0,
         "retweet_count": 0,
         "reply_count": 1,
-        "view_count": 86
+        "view_count": 102
       },
       "flags": {
         "is_retweet": false,
@@ -2163,7 +2455,7 @@
       "author": "in19h",
       "author_name": "Kenan Sulayman",
       "published_at": "2026-12-30T14:01:07+00:00",
-      "collected_at": "2026-12-30T23:30:56.870811+00:00",
+      "collected_at": "2026-12-31T01:43:48.757613+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2179,7 +2471,7 @@
         "like_count": 14,
         "retweet_count": 1,
         "reply_count": 0,
-        "view_count": 878
+        "view_count": 939
       },
       "flags": {
         "is_retweet": false,
@@ -2193,7 +2485,7 @@
       "author": "_xpn_",
       "author_name": "Adam Chester 🏴‍☠️",
       "published_at": "2026-12-30T13:40:22+00:00",
-      "collected_at": "2026-12-30T23:30:56.870003+00:00",
+      "collected_at": "2026-12-31T01:43:48.755946+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2206,10 +2498,10 @@
         "videos": []
       },
       "metrics": {
-        "like_count": 56,
+        "like_count": 58,
         "retweet_count": 3,
         "reply_count": 5,
-        "view_count": 3683
+        "view_count": 3777
       },
       "flags": {
         "is_retweet": false,
@@ -2223,7 +2515,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T13:29:20+00:00",
-      "collected_at": "2026-12-30T23:30:56.871012+00:00",
+      "collected_at": "2026-12-31T01:43:53.147044+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2237,7 +2529,7 @@
         "like_count": 2,
         "retweet_count": 0,
         "reply_count": 1,
-        "view_count": 318
+        "view_count": 329
       },
       "flags": {
         "is_retweet": false,
@@ -2251,7 +2543,7 @@
       "author": "KitPloit",
       "author_name": "☣ KitPloit - Hacker Tools",
       "published_at": "2026-12-30T13:21:51+00:00",
-      "collected_at": "2026-12-30T23:30:56.871310+00:00",
+      "collected_at": "2026-12-31T01:43:53.147531+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2269,7 +2561,7 @@
         "like_count": 6,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 1657
+        "view_count": 1740
       },
       "flags": {
         "is_retweet": false,
@@ -2283,7 +2575,7 @@
       "author": "Teach2Breach",
       "author_name": "K̵i̵r̵k̵ ̵T̵r̵y̵c̵h̵e̵l̵ ☦︎",
       "published_at": "2026-12-30T13:12:12+00:00",
-      "collected_at": "2026-12-30T23:30:56.871533+00:00",
+      "collected_at": "2026-12-31T01:43:53.147815+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2295,9 +2587,9 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 1430,
+        "retweet_count": 1497,
         "reply_count": 0,
-        "view_count": 23
+        "view_count": 25
       },
       "flags": {
         "is_retweet": true,
@@ -2311,7 +2603,7 @@
       "author": "h4x0r_dz",
       "author_name": "H4x0r.DZ",
       "published_at": "2026-12-30T13:08:23+00:00",
-      "collected_at": "2026-12-30T23:30:56.871776+00:00",
+      "collected_at": "2026-12-31T01:43:53.148094+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2324,10 +2616,10 @@
         "videos": []
       },
       "metrics": {
-        "like_count": 342,
-        "retweet_count": 21,
+        "like_count": 359,
+        "retweet_count": 24,
         "reply_count": 13,
-        "view_count": 14346
+        "view_count": 15304
       },
       "flags": {
         "is_retweet": false,
@@ -2341,7 +2633,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T12:57:15+00:00",
-      "collected_at": "2026-12-30T23:31:04.211261+00:00",
+      "collected_at": "2026-12-31T01:43:53.151941+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2369,7 +2661,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T12:23:12+00:00",
-      "collected_at": "2026-12-30T23:30:56.872013+00:00",
+      "collected_at": "2026-12-31T01:43:53.148414+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2381,7 +2673,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 19,
+        "retweet_count": 21,
         "reply_count": 0,
         "view_count": 21
       },
@@ -2397,7 +2689,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T12:19:30+00:00",
-      "collected_at": "2026-12-30T23:30:56.872316+00:00",
+      "collected_at": "2026-12-31T01:43:53.148760+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2412,7 +2704,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 94,
+        "retweet_count": 96,
         "reply_count": 0,
         "view_count": 17
       },
@@ -2428,7 +2720,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T12:15:14+00:00",
-      "collected_at": "2026-12-30T23:30:56.872636+00:00",
+      "collected_at": "2026-12-31T01:43:53.149132+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2456,7 +2748,7 @@
       "author": "nodotbtree",
       "author_name": "lemonTree",
       "published_at": "2026-12-30T12:10:41+00:00",
-      "collected_at": "2026-12-30T23:30:56.872889+00:00",
+      "collected_at": "2026-12-31T01:43:53.149450+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2470,7 +2762,7 @@
         "like_count": 0,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 115
+        "view_count": 120
       },
       "flags": {
         "is_retweet": false,
@@ -2484,7 +2776,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T12:07:57+00:00",
-      "collected_at": "2026-12-30T23:31:04.205037+00:00",
+      "collected_at": "2026-12-31T01:43:53.149687+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2514,7 +2806,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T12:02:36+00:00",
-      "collected_at": "2026-12-30T23:31:04.205556+00:00",
+      "collected_at": "2026-12-31T01:43:53.150166+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2528,7 +2820,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 51,
+        "retweet_count": 52,
         "reply_count": 0,
         "view_count": 18
       },
@@ -2544,7 +2836,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T12:01:01+00:00",
-      "collected_at": "2026-12-30T23:31:04.205910+00:00",
+      "collected_at": "2026-12-31T01:43:53.842162+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2574,7 +2866,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T11:59:21+00:00",
-      "collected_at": "2026-12-30T23:31:04.206313+00:00",
+      "collected_at": "2026-12-31T01:43:53.842593+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2604,7 +2896,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T11:56:37+00:00",
-      "collected_at": "2026-12-30T23:31:04.206650+00:00",
+      "collected_at": "2026-12-31T01:43:53.843041+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2618,7 +2910,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 152,
+        "retweet_count": 153,
         "reply_count": 0,
         "view_count": 19
       },
@@ -2634,7 +2926,7 @@
       "author": "cyb3rops",
       "author_name": "Florian Roth ⚡️",
       "published_at": "2026-12-30T11:18:26+00:00",
-      "collected_at": "2026-12-30T23:31:04.207020+00:00",
+      "collected_at": "2026-12-31T01:43:53.843533+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2649,10 +2941,10 @@
         "videos": []
       },
       "metrics": {
-        "like_count": 54,
+        "like_count": 57,
         "retweet_count": 12,
         "reply_count": 8,
-        "view_count": 6929
+        "view_count": 7131
       },
       "flags": {
         "is_retweet": false,
@@ -2666,7 +2958,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T11:13:06+00:00",
-      "collected_at": "2026-12-30T23:31:04.207496+00:00",
+      "collected_at": "2026-12-31T01:43:53.844100+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2694,7 +2986,7 @@
       "author": "cyb3rops",
       "author_name": "Florian Roth ⚡️",
       "published_at": "2026-12-30T11:10:07+00:00",
-      "collected_at": "2026-12-30T23:31:04.207919+00:00",
+      "collected_at": "2026-12-31T01:43:57.591115+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2710,9 +3002,9 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 719,
+        "retweet_count": 734,
         "reply_count": 0,
-        "view_count": 956
+        "view_count": 979
       },
       "flags": {
         "is_retweet": true,
@@ -2726,7 +3018,7 @@
       "author": "cyb3rops",
       "author_name": "Florian Roth ⚡️",
       "published_at": "2026-12-30T11:05:46+00:00",
-      "collected_at": "2026-12-30T23:31:04.208379+00:00",
+      "collected_at": "2026-12-31T01:43:57.591889+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2740,7 +3032,7 @@
         "like_count": 0,
         "retweet_count": 10,
         "reply_count": 0,
-        "view_count": 952
+        "view_count": 975
       },
       "flags": {
         "is_retweet": true,
@@ -2754,7 +3046,7 @@
       "author": "LorenzoMeacci",
       "author_name": "kapla",
       "published_at": "2026-12-30T10:47:55+00:00",
-      "collected_at": "2026-12-30T23:31:04.208766+00:00",
+      "collected_at": "2026-12-31T01:43:57.592341+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2769,7 +3061,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 21053,
+        "retweet_count": 21054,
         "reply_count": 0,
         "view_count": 4
       },
@@ -2785,7 +3077,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T10:46:11+00:00",
-      "collected_at": "2026-12-30T23:31:04.209278+00:00",
+      "collected_at": "2026-12-31T01:43:57.592877+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2799,7 +3091,7 @@
         "like_count": 6,
         "retweet_count": 0,
         "reply_count": 1,
-        "view_count": 374
+        "view_count": 398
       },
       "flags": {
         "is_retweet": false,
@@ -2813,7 +3105,7 @@
       "author": "KitPloit",
       "author_name": "☣ KitPloit - Hacker Tools",
       "published_at": "2026-12-30T10:41:34+00:00",
-      "collected_at": "2026-12-30T23:31:04.209592+00:00",
+      "collected_at": "2026-12-31T01:43:57.593181+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2828,10 +3120,10 @@
         "videos": []
       },
       "metrics": {
-        "like_count": 20,
-        "retweet_count": 3,
+        "like_count": 22,
+        "retweet_count": 4,
         "reply_count": 0,
-        "view_count": 2749
+        "view_count": 3068
       },
       "flags": {
         "is_retweet": false,
@@ -2845,7 +3137,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T10:27:55+00:00",
-      "collected_at": "2026-12-30T23:31:04.209890+00:00",
+      "collected_at": "2026-12-31T01:43:57.593494+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2857,7 +3149,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 71,
+        "retweet_count": 75,
         "reply_count": 0,
         "view_count": 24
       },
@@ -2873,7 +3165,7 @@
       "author": "artem_i_baranov",
       "author_name": "Artem I. Baranov",
       "published_at": "2026-12-30T10:20:20+00:00",
-      "collected_at": "2026-12-30T23:31:05.017871+00:00",
+      "collected_at": "2026-12-31T01:43:57.593819+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2887,7 +3179,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 2637,
+        "retweet_count": 2783,
         "reply_count": 0,
         "view_count": 15
       },
@@ -2903,7 +3195,7 @@
       "author": "artem_i_baranov",
       "author_name": "Artem I. Baranov",
       "published_at": "2026-12-30T10:17:47+00:00",
-      "collected_at": "2026-12-30T23:31:05.018289+00:00",
+      "collected_at": "2026-12-31T01:43:57.594130+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2931,7 +3223,7 @@
       "author": "artem_i_baranov",
       "author_name": "Artem I. Baranov",
       "published_at": "2026-12-30T10:14:50+00:00",
-      "collected_at": "2026-12-30T23:31:11.613006+00:00",
+      "collected_at": "2026-12-31T01:43:57.594470+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2943,7 +3235,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 1432,
+        "retweet_count": 1497,
         "reply_count": 0,
         "view_count": 14
       },
@@ -2959,7 +3251,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T10:00:49+00:00",
-      "collected_at": "2026-12-30T23:31:11.613444+00:00",
+      "collected_at": "2026-12-31T01:43:57.594771+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -2976,7 +3268,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 149,
+        "retweet_count": 151,
         "reply_count": 0,
         "view_count": 20
       },
@@ -2992,7 +3284,7 @@
       "author": "0xpwnie",
       "author_name": "𝕣4𝕪_𝕡3𝕟𝕓3𝕣",
       "published_at": "2026-12-30T09:57:40+00:00",
-      "collected_at": "2026-12-30T23:31:11.613834+00:00",
+      "collected_at": "2026-12-31T01:43:57.595087+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3004,7 +3296,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 4075,
+        "retweet_count": 4177,
         "reply_count": 0,
         "view_count": 27
       },
@@ -3020,7 +3312,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T09:56:54+00:00",
-      "collected_at": "2026-12-30T23:31:11.614236+00:00",
+      "collected_at": "2026-12-31T01:43:57.595478+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3050,7 +3342,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T09:49:47+00:00",
-      "collected_at": "2026-12-30T23:31:11.614643+00:00",
+      "collected_at": "2026-12-31T01:43:57.596668+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3062,7 +3354,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 159,
+        "retweet_count": 162,
         "reply_count": 0,
         "view_count": 21
       },
@@ -3078,7 +3370,7 @@
       "author": "cxaqhq",
       "author_name": "CX",
       "published_at": "2026-12-30T09:25:32+00:00",
-      "collected_at": "2026-12-30T23:31:11.616288+00:00",
+      "collected_at": "2026-12-31T01:43:57.597156+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3094,7 +3386,7 @@
         "like_count": 0,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 610
+        "view_count": 622
       },
       "flags": {
         "is_retweet": false,
@@ -3108,7 +3400,7 @@
       "author": "pentest_swissky",
       "author_name": "Swissky",
       "published_at": "2026-12-30T09:16:47+00:00",
-      "collected_at": "2026-12-30T23:31:11.616565+00:00",
+      "collected_at": "2026-12-31T01:43:57.597397+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3123,9 +3415,9 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 153,
+        "retweet_count": 154,
         "reply_count": 0,
-        "view_count": 181
+        "view_count": 182
       },
       "flags": {
         "is_retweet": true,
@@ -3139,7 +3431,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T09:13:52+00:00",
-      "collected_at": "2026-12-30T23:31:11.616898+00:00",
+      "collected_at": "2026-12-31T01:43:57.597822+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3153,7 +3445,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 89,
+        "retweet_count": 91,
         "reply_count": 0,
         "view_count": 22
       },
@@ -3169,7 +3461,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T09:00:02+00:00",
-      "collected_at": "2026-12-30T23:31:11.617229+00:00",
+      "collected_at": "2026-12-31T01:43:57.598206+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3199,7 +3491,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T08:56:50+00:00",
-      "collected_at": "2026-12-30T23:31:11.617544+00:00",
+      "collected_at": "2026-12-31T01:43:57.598611+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3211,7 +3503,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 78,
+        "retweet_count": 79,
         "reply_count": 0,
         "view_count": 18
       },
@@ -3227,7 +3519,7 @@
       "author": "cyb3rops",
       "author_name": "Florian Roth ⚡️",
       "published_at": "2026-12-30T08:52:39+00:00",
-      "collected_at": "2026-12-30T23:31:11.617850+00:00",
+      "collected_at": "2026-12-31T01:43:57.598977+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3239,9 +3531,9 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 26,
+        "retweet_count": 27,
         "reply_count": 0,
-        "view_count": 1072
+        "view_count": 1091
       },
       "flags": {
         "is_retweet": true,
@@ -3255,7 +3547,7 @@
       "author": "merterpreter",
       "author_name": "mert",
       "published_at": "2026-12-30T08:32:28+00:00",
-      "collected_at": "2026-12-30T23:31:11.618253+00:00",
+      "collected_at": "2026-12-31T01:43:57.599429+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3269,7 +3561,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 119,
+        "retweet_count": 125,
         "reply_count": 0,
         "view_count": 2
       },
@@ -3285,7 +3577,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T08:28:55+00:00",
-      "collected_at": "2026-12-30T23:31:11.618582+00:00",
+      "collected_at": "2026-12-31T01:44:16.704578+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3315,7 +3607,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T08:07:08+00:00",
-      "collected_at": "2026-12-30T23:31:11.618883+00:00",
+      "collected_at": "2026-12-31T01:44:16.705008+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3345,7 +3637,7 @@
       "author": "KitPloit",
       "author_name": "☣ KitPloit - Hacker Tools",
       "published_at": "2026-12-30T08:01:17+00:00",
-      "collected_at": "2026-12-30T23:31:11.619114+00:00",
+      "collected_at": "2026-12-31T01:44:16.705324+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3361,9 +3653,9 @@
       },
       "metrics": {
         "like_count": 6,
-        "retweet_count": 0,
+        "retweet_count": 1,
         "reply_count": 0,
-        "view_count": 1829
+        "view_count": 1887
       },
       "flags": {
         "is_retweet": false,
@@ -3377,7 +3669,7 @@
       "author": "bb_hacks",
       "author_name": "0xBB",
       "published_at": "2026-12-30T07:58:31+00:00",
-      "collected_at": "2026-12-30T23:31:11.619353+00:00",
+      "collected_at": "2026-12-31T01:44:16.705696+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3389,7 +3681,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 259,
+        "retweet_count": 263,
         "reply_count": 0,
         "view_count": 5
       },
@@ -3405,7 +3697,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T07:38:45+00:00",
-      "collected_at": "2026-12-30T23:31:11.619922+00:00",
+      "collected_at": "2026-12-31T01:44:16.706327+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3438,7 +3730,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T07:33:37+00:00",
-      "collected_at": "2026-12-30T23:31:11.620423+00:00",
+      "collected_at": "2026-12-31T01:44:16.706901+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3466,7 +3758,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T07:24:11+00:00",
-      "collected_at": "2026-12-30T23:31:11.620740+00:00",
+      "collected_at": "2026-12-31T01:44:16.707269+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3494,7 +3786,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T07:24:01+00:00",
-      "collected_at": "2026-12-30T23:31:11.621032+00:00",
+      "collected_at": "2026-12-31T01:44:16.707611+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3508,7 +3800,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 9,
+        "retweet_count": 10,
         "reply_count": 0,
         "view_count": 25
       },
@@ -3524,7 +3816,7 @@
       "author": "chvancooten",
       "author_name": "Cas van Cooten",
       "published_at": "2026-12-30T07:11:03+00:00",
-      "collected_at": "2026-12-30T23:31:27.261715+00:00",
+      "collected_at": "2026-12-31T01:44:16.708096+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3540,7 +3832,7 @@
         "like_count": 4,
         "retweet_count": 1,
         "reply_count": 2,
-        "view_count": 328
+        "view_count": 339
       },
       "flags": {
         "is_retweet": false,
@@ -3554,7 +3846,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T07:00:02+00:00",
-      "collected_at": "2026-12-30T23:31:27.261946+00:00",
+      "collected_at": "2026-12-31T01:44:16.708345+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3568,7 +3860,7 @@
         "like_count": 7,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 591
+        "view_count": 605
       },
       "flags": {
         "is_retweet": false,
@@ -3582,7 +3874,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T06:42:48+00:00",
-      "collected_at": "2026-12-30T23:31:27.262288+00:00",
+      "collected_at": "2026-12-31T01:44:16.708703+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3613,7 +3905,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T06:39:38+00:00",
-      "collected_at": "2026-12-30T23:31:27.262571+00:00",
+      "collected_at": "2026-12-31T01:44:16.709024+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3641,7 +3933,7 @@
       "author": "Teach2Breach",
       "author_name": "K̵i̵r̵k̵ ̵T̵r̵y̵c̵h̵e̵l̵ ☦︎",
       "published_at": "2026-12-30T06:02:52+00:00",
-      "collected_at": "2026-12-30T23:31:27.262839+00:00",
+      "collected_at": "2026-12-31T01:44:16.709386+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3654,10 +3946,10 @@
         "videos": []
       },
       "metrics": {
-        "like_count": 5,
+        "like_count": 6,
         "retweet_count": 1,
         "reply_count": 0,
-        "view_count": 402
+        "view_count": 409
       },
       "flags": {
         "is_retweet": false,
@@ -3671,7 +3963,7 @@
       "author": "whokilleddb",
       "author_name": "db",
       "published_at": "2026-12-30T05:59:38+00:00",
-      "collected_at": "2026-12-30T23:31:27.263204+00:00",
+      "collected_at": "2026-12-31T01:44:16.709773+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3683,7 +3975,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 330,
+        "retweet_count": 333,
         "reply_count": 0,
         "view_count": 14
       },
@@ -3699,7 +3991,7 @@
       "author": "artem_i_baranov",
       "author_name": "Artem I. Baranov",
       "published_at": "2026-12-30T05:48:50+00:00",
-      "collected_at": "2026-12-30T23:31:27.263806+00:00",
+      "collected_at": "2026-12-31T01:44:16.710387+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3711,7 +4003,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 407,
+        "retweet_count": 416,
         "reply_count": 0,
         "view_count": 17
       },
@@ -3727,7 +4019,7 @@
       "author": "S1r1u5_",
       "author_name": "s1r1us",
       "published_at": "2026-12-30T05:33:40+00:00",
-      "collected_at": "2026-12-30T23:31:27.264332+00:00",
+      "collected_at": "2026-12-31T01:44:16.710949+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3741,7 +4033,7 @@
         "like_count": 53,
         "retweet_count": 3,
         "reply_count": 4,
-        "view_count": 3257
+        "view_count": 3411
       },
       "flags": {
         "is_retweet": false,
@@ -3755,7 +4047,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T05:31:24+00:00",
-      "collected_at": "2026-12-30T23:31:27.264647+00:00",
+      "collected_at": "2026-12-31T01:44:16.711304+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3770,7 +4062,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 383,
+        "retweet_count": 404,
         "reply_count": 0,
         "view_count": 26
       },
@@ -3786,7 +4078,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T05:30:04+00:00",
-      "collected_at": "2026-12-30T23:31:27.264938+00:00",
+      "collected_at": "2026-12-31T01:44:16.711628+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3814,7 +4106,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T05:24:23+00:00",
-      "collected_at": "2026-12-30T23:31:27.265253+00:00",
+      "collected_at": "2026-12-31T01:44:16.711946+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3845,7 +4137,7 @@
       "author": "KitPloit",
       "author_name": "☣ KitPloit - Hacker Tools",
       "published_at": "2026-12-30T05:21:09+00:00",
-      "collected_at": "2026-12-30T23:31:27.265500+00:00",
+      "collected_at": "2026-12-31T01:44:20.426476+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3863,7 +4155,7 @@
         "like_count": 3,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 1789
+        "view_count": 1815
       },
       "flags": {
         "is_retweet": false,
@@ -3877,7 +4169,7 @@
       "author": "0xTriboulet",
       "author_name": "Steve S.",
       "published_at": "2026-12-30T05:12:45+00:00",
-      "collected_at": "2026-12-30T23:31:27.265761+00:00",
+      "collected_at": "2026-12-31T01:44:20.426909+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3891,9 +4183,9 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 270,
+        "retweet_count": 272,
         "reply_count": 0,
-        "view_count": 40
+        "view_count": 42
       },
       "flags": {
         "is_retweet": true,
@@ -3907,7 +4199,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T05:12:40+00:00",
-      "collected_at": "2026-12-30T23:31:27.266230+00:00",
+      "collected_at": "2026-12-31T01:44:20.427825+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3922,7 +4214,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 868,
+        "retweet_count": 869,
         "reply_count": 0,
         "view_count": 28
       },
@@ -3938,7 +4230,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T04:59:28+00:00",
-      "collected_at": "2026-12-30T23:31:27.266574+00:00",
+      "collected_at": "2026-12-31T01:44:20.428379+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3969,7 +4261,7 @@
       "author": "cyb3rops",
       "author_name": "Florian Roth ⚡️",
       "published_at": "2026-12-30T04:12:14+00:00",
-      "collected_at": "2026-12-30T23:31:27.266896+00:00",
+      "collected_at": "2026-12-31T01:44:20.428875+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -3986,7 +4278,7 @@
         "like_count": 0,
         "retweet_count": 96,
         "reply_count": 0,
-        "view_count": 1028
+        "view_count": 1043
       },
       "flags": {
         "is_retweet": true,
@@ -4000,7 +4292,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T04:11:48+00:00",
-      "collected_at": "2026-12-30T23:31:27.267220+00:00",
+      "collected_at": "2026-12-31T01:44:20.429308+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4028,7 +4320,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T03:56:16+00:00",
-      "collected_at": "2026-12-30T23:31:27.267513+00:00",
+      "collected_at": "2026-12-31T01:44:20.429780+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4056,7 +4348,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T03:56:05+00:00",
-      "collected_at": "2026-12-30T23:31:27.267784+00:00",
+      "collected_at": "2026-12-31T01:44:20.430153+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4071,7 +4363,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 1758,
+        "retweet_count": 1787,
         "reply_count": 0,
         "view_count": 20
       },
@@ -4087,7 +4379,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T03:40:36+00:00",
-      "collected_at": "2026-12-30T23:31:34.146397+00:00",
+      "collected_at": "2026-12-31T01:44:20.430534+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4115,7 +4407,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T03:39:21+00:00",
-      "collected_at": "2026-12-30T23:31:34.146825+00:00",
+      "collected_at": "2026-12-31T01:44:20.430908+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4129,7 +4421,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 21,
+        "retweet_count": 22,
         "reply_count": 0,
         "view_count": 25
       },
@@ -4145,7 +4437,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T03:11:13+00:00",
-      "collected_at": "2026-12-30T23:31:34.147241+00:00",
+      "collected_at": "2026-12-31T01:44:20.431351+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4159,7 +4451,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 202,
+        "retweet_count": 208,
         "reply_count": 0,
         "view_count": 23
       },
@@ -4175,7 +4467,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T03:06:10+00:00",
-      "collected_at": "2026-12-30T23:31:34.147585+00:00",
+      "collected_at": "2026-12-31T01:44:20.431717+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4189,7 +4481,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 363,
+        "retweet_count": 370,
         "reply_count": 0,
         "view_count": 14
       },
@@ -4205,7 +4497,7 @@
       "author": "KitPloit",
       "author_name": "☣ KitPloit - Hacker Tools",
       "published_at": "2026-12-30T02:40:40+00:00",
-      "collected_at": "2026-12-30T23:31:34.147865+00:00",
+      "collected_at": "2026-12-31T01:44:20.432028+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4220,10 +4512,10 @@
         "videos": []
       },
       "metrics": {
-        "like_count": 37,
+        "like_count": 40,
         "retweet_count": 9,
         "reply_count": 0,
-        "view_count": 3574
+        "view_count": 3651
       },
       "flags": {
         "is_retweet": false,
@@ -4237,7 +4529,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T02:37:37+00:00",
-      "collected_at": "2026-12-30T23:31:34.148104+00:00",
+      "collected_at": "2026-12-31T01:44:20.432389+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4251,9 +4543,9 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 28,
+        "retweet_count": 30,
         "reply_count": 0,
-        "view_count": 192196
+        "view_count": 215437
       },
       "flags": {
         "is_retweet": true,
@@ -4267,7 +4559,7 @@
       "author": "J3rge",
       "author_name": "Claes Spett (.PrØÐiGy)",
       "published_at": "2026-12-30T02:28:57+00:00",
-      "collected_at": "2026-12-30T23:31:34.148406+00:00",
+      "collected_at": "2026-12-31T01:44:20.432729+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4283,7 +4575,7 @@
         "like_count": 7,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 410
+        "view_count": 416
       },
       "flags": {
         "is_retweet": false,
@@ -4297,7 +4589,7 @@
       "author": "Teach2Breach",
       "author_name": "K̵i̵r̵k̵ ̵T̵r̵y̵c̵h̵e̵l̵ ☦︎",
       "published_at": "2026-12-30T02:12:54+00:00",
-      "collected_at": "2026-12-30T23:31:34.148674+00:00",
+      "collected_at": "2026-12-31T01:44:20.433005+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4309,7 +4601,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 472,
+        "retweet_count": 473,
         "reply_count": 0,
         "view_count": 23
       },
@@ -4325,7 +4617,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T02:03:04+00:00",
-      "collected_at": "2026-12-30T23:31:34.148974+00:00",
+      "collected_at": "2026-12-31T01:44:20.433371+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4355,7 +4647,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T01:58:30+00:00",
-      "collected_at": "2026-12-30T23:31:34.149321+00:00",
+      "collected_at": "2026-12-31T01:44:20.433756+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4383,7 +4675,7 @@
       "author": "0xTriboulet",
       "author_name": "Steve S.",
       "published_at": "2026-12-30T01:57:32+00:00",
-      "collected_at": "2026-12-30T23:31:34.149622+00:00",
+      "collected_at": "2026-12-31T01:44:20.434109+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4397,7 +4689,7 @@
         "like_count": 1,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 252
+        "view_count": 262
       },
       "flags": {
         "is_retweet": false,
@@ -4411,7 +4703,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T01:53:25+00:00",
-      "collected_at": "2026-12-30T23:31:34.149960+00:00",
+      "collected_at": "2026-12-31T01:44:20.434518+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4423,7 +4715,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 83,
+        "retweet_count": 84,
         "reply_count": 0,
         "view_count": 23
       },
@@ -4439,7 +4731,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T01:47:37+00:00",
-      "collected_at": "2026-12-30T23:31:34.150307+00:00",
+      "collected_at": "2026-12-31T01:44:26.783511+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4469,7 +4761,7 @@
       "author": "NetAskari",
       "author_name": "NetAskari",
       "published_at": "2026-12-30T01:45:36+00:00",
-      "collected_at": "2026-12-30T23:31:34.150586+00:00",
+      "collected_at": "2026-12-31T01:44:26.783911+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4488,10 +4780,10 @@
         "videos": []
       },
       "metrics": {
-        "like_count": 64,
+        "like_count": 65,
         "retweet_count": 24,
         "reply_count": 0,
-        "view_count": 4239
+        "view_count": 4352
       },
       "flags": {
         "is_retweet": false,
@@ -4505,7 +4797,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T01:35:34+00:00",
-      "collected_at": "2026-12-30T23:31:34.150865+00:00",
+      "collected_at": "2026-12-31T01:44:26.784333+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4533,7 +4825,7 @@
       "author": "0xocdsec",
       "author_name": "︎",
       "published_at": "2026-12-30T01:34:59+00:00",
-      "collected_at": "2026-12-30T23:31:34.151205+00:00",
+      "collected_at": "2026-12-31T01:44:26.784720+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4545,7 +4837,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 183,
+        "retweet_count": 187,
         "reply_count": 0,
         "view_count": 20
       },
@@ -4561,7 +4853,7 @@
       "author": "Teach2Breach",
       "author_name": "K̵i̵r̵k̵ ̵T̵r̵y̵c̵h̵e̵l̵ ☦︎",
       "published_at": "2026-12-30T01:00:49+00:00",
-      "collected_at": "2026-12-30T23:31:34.151507+00:00",
+      "collected_at": "2026-12-31T01:44:26.785096+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4576,7 +4868,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 61,
+        "retweet_count": 67,
         "reply_count": 0,
         "view_count": 22
       },
@@ -4592,7 +4884,7 @@
       "author": "Teach2Breach",
       "author_name": "K̵i̵r̵k̵ ̵T̵r̵y̵c̵h̵e̵l̵ ☦︎",
       "published_at": "2026-12-30T00:59:30+00:00",
-      "collected_at": "2026-12-30T23:31:34.151828+00:00",
+      "collected_at": "2026-12-31T01:44:26.785541+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4620,7 +4912,7 @@
       "author": "Teach2Breach",
       "author_name": "K̵i̵r̵k̵ ̵T̵r̵y̵c̵h̵e̵l̵ ☦︎",
       "published_at": "2026-12-30T00:59:16+00:00",
-      "collected_at": "2026-12-30T23:31:34.152189+00:00",
+      "collected_at": "2026-12-31T01:44:26.785902+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4648,7 +4940,7 @@
       "author": "J3rge",
       "author_name": "Claes Spett (.PrØÐiGy)",
       "published_at": "2026-12-30T00:52:16+00:00",
-      "collected_at": "2026-12-30T23:31:34.152530+00:00",
+      "collected_at": "2026-12-31T01:44:26.786281+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4660,7 +4952,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 44,
+        "retweet_count": 47,
         "reply_count": 0,
         "view_count": 37
       },
@@ -4676,7 +4968,7 @@
       "author": "Teach2Breach",
       "author_name": "K̵i̵r̵k̵ ̵T̵r̵y̵c̵h̵e̵l̵ ☦︎",
       "published_at": "2026-12-30T00:41:09+00:00",
-      "collected_at": "2026-12-30T23:31:39.184525+00:00",
+      "collected_at": "2026-12-31T01:44:26.786663+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4688,7 +4980,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 237,
+        "retweet_count": 239,
         "reply_count": 0,
         "view_count": 18
       },
@@ -4704,7 +4996,7 @@
       "author": "Teach2Breach",
       "author_name": "K̵i̵r̵k̵ ̵T̵r̵y̵c̵h̵e̵l̵ ☦︎",
       "published_at": "2026-12-30T00:40:31+00:00",
-      "collected_at": "2026-12-30T23:31:39.184967+00:00",
+      "collected_at": "2026-12-31T01:44:26.786979+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4732,7 +5024,7 @@
       "author": "ilove2pwn_",
       "author_name": "Austin Hudson",
       "published_at": "2026-12-30T00:36:05+00:00",
-      "collected_at": "2026-12-30T23:31:39.185378+00:00",
+      "collected_at": "2026-12-31T01:44:26.787337+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4746,7 +5038,7 @@
         "like_count": 0,
         "retweet_count": 17,
         "reply_count": 0,
-        "view_count": 64
+        "view_count": 65
       },
       "flags": {
         "is_retweet": true,
@@ -4760,7 +5052,7 @@
       "author": "JRdefmain",
       "author_name": "Iterat0r",
       "published_at": "2026-12-30T00:32:39+00:00",
-      "collected_at": "2026-12-30T23:31:39.185821+00:00",
+      "collected_at": "2026-12-31T01:44:26.787828+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4788,7 +5080,7 @@
       "author": "JRdefmain",
       "author_name": "Iterat0r",
       "published_at": "2026-12-30T00:32:20+00:00",
-      "collected_at": "2026-12-30T23:31:39.185666+00:00",
+      "collected_at": "2026-12-31T01:44:26.787653+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4816,7 +5108,7 @@
       "author": "in19h",
       "author_name": "Kenan Sulayman",
       "published_at": "2026-12-30T00:08:06+00:00",
-      "collected_at": "2026-12-30T23:31:39.185989+00:00",
+      "collected_at": "2026-12-31T01:44:26.788026+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4831,10 +5123,10 @@
         "videos": []
       },
       "metrics": {
-        "like_count": 54,
-        "retweet_count": 5,
+        "like_count": 55,
+        "retweet_count": 6,
         "reply_count": 2,
-        "view_count": 3068
+        "view_count": 3155
       },
       "flags": {
         "is_retweet": false,
@@ -4848,7 +5140,7 @@
       "author": "KitPloit",
       "author_name": "☣ KitPloit - Hacker Tools",
       "published_at": "2026-12-30T00:00:25+00:00",
-      "collected_at": "2026-12-30T23:31:39.186145+00:00",
+      "collected_at": "2026-12-31T01:44:26.788215+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4866,7 +5158,7 @@
         "like_count": 12,
         "retweet_count": 1,
         "reply_count": 0,
-        "view_count": 3496
+        "view_count": 3528
       },
       "flags": {
         "is_retweet": false,
@@ -4880,7 +5172,7 @@
       "author": "morluto",
       "author_name": "morluto",
       "published_at": "2026-12-29T23:18:27+00:00",
-      "collected_at": "2026-12-30T23:31:39.186366+00:00",
+      "collected_at": "2026-12-31T01:44:26.788473+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4892,9 +5184,9 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 100,
+        "retweet_count": 101,
         "reply_count": 0,
-        "view_count": 177
+        "view_count": 178
       },
       "flags": {
         "is_retweet": true,
@@ -4908,7 +5200,7 @@
       "author": "alkalinesec",
       "author_name": "𝚊𝚕𝚔𝚊𝚕𝚒",
       "published_at": "2026-12-29T23:13:21+00:00",
-      "collected_at": "2026-12-30T23:31:39.186678+00:00",
+      "collected_at": "2026-12-31T01:44:26.788789+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4926,7 +5218,7 @@
         "like_count": 0,
         "retweet_count": 8,
         "reply_count": 0,
-        "view_count": 2911
+        "view_count": 2919
       },
       "flags": {
         "is_retweet": true,
@@ -4940,7 +5232,7 @@
       "author": "PentesterLab",
       "author_name": "PentesterLab",
       "published_at": "2026-12-29T23:06:42+00:00",
-      "collected_at": "2026-12-30T23:31:39.186997+00:00",
+      "collected_at": "2026-12-31T01:44:26.789161+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4970,7 +5262,7 @@
       "author": "PentesterLab",
       "author_name": "PentesterLab",
       "published_at": "2026-12-29T23:06:30+00:00",
-      "collected_at": "2026-12-30T23:31:39.187373+00:00",
+      "collected_at": "2026-12-31T01:44:26.789511+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -4998,7 +5290,7 @@
       "author": "artem_i_baranov",
       "author_name": "Artem I. Baranov",
       "published_at": "2026-12-29T23:01:06+00:00",
-      "collected_at": "2026-12-30T23:31:39.187711+00:00",
+      "collected_at": "2026-12-31T01:44:26.789893+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -5012,7 +5304,7 @@
       },
       "metrics": {
         "like_count": 0,
-        "retweet_count": 1466,
+        "retweet_count": 1481,
         "reply_count": 0,
         "view_count": 15
       },
@@ -5028,7 +5320,7 @@
       "author": "nas_bench",
       "author_name": "Nasreddine Bencherchali",
       "published_at": "2026-12-29T22:48:59+00:00",
-      "collected_at": "2026-12-30T23:31:39.187948+00:00",
+      "collected_at": "2026-12-31T01:44:46.050310+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -5040,9 +5332,9 @@
       },
       "metrics": {
         "like_count": 144,
-        "retweet_count": 28,
+        "retweet_count": 29,
         "reply_count": 11,
-        "view_count": 6392
+        "view_count": 6496
       },
       "flags": {
         "is_retweet": false,
@@ -5056,7 +5348,7 @@
       "author": "cyb3rops",
       "author_name": "Florian Roth ⚡️",
       "published_at": "2026-12-29T22:48:42+00:00",
-      "collected_at": "2026-12-30T23:31:39.188121+00:00",
+      "collected_at": "2026-12-31T01:44:46.050632+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -5067,10 +5359,10 @@
         "videos": []
       },
       "metrics": {
-        "like_count": 4,
+        "like_count": 5,
         "retweet_count": 0,
         "reply_count": 3,
-        "view_count": 2347
+        "view_count": 2379
       },
       "flags": {
         "is_retweet": false,
@@ -5084,7 +5376,7 @@
       "author": "GuidedHacking",
       "author_name": "GuidedHacking",
       "published_at": "2026-12-29T22:42:00+00:00",
-      "collected_at": "2026-12-30T23:31:56.419062+00:00",
+      "collected_at": "2026-12-31T01:44:46.052140+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -5100,7 +5392,7 @@
         "like_count": 33,
         "retweet_count": 3,
         "reply_count": 0,
-        "view_count": 1630
+        "view_count": 1645
       },
       "flags": {
         "is_retweet": false,
@@ -5114,7 +5406,7 @@
       "author": "0x64616e",
       "author_name": "Daniel",
       "published_at": "2026-12-29T22:38:29+00:00",
-      "collected_at": "2026-12-30T23:31:39.188381+00:00",
+      "collected_at": "2026-12-31T01:44:46.050973+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -5142,7 +5434,7 @@
       "author": "S1r1u5_",
       "author_name": "s1r1us",
       "published_at": "2026-12-29T22:22:31+00:00",
-      "collected_at": "2026-12-30T23:31:39.188789+00:00",
+      "collected_at": "2026-12-31T01:44:46.051486+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -5153,10 +5445,10 @@
         "videos": []
       },
       "metrics": {
-        "like_count": 155,
+        "like_count": 156,
         "retweet_count": 6,
-        "reply_count": 6,
-        "view_count": 9901
+        "reply_count": 7,
+        "view_count": 10248
       },
       "flags": {
         "is_retweet": false,
@@ -5170,7 +5462,7 @@
       "author": "domchell",
       "author_name": "Dominic Chell 👻",
       "published_at": "2026-12-29T22:19:42+00:00",
-      "collected_at": "2026-12-30T23:31:39.188989+00:00",
+      "collected_at": "2026-12-31T01:44:46.051764+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -5200,7 +5492,7 @@
       "author": "morluto",
       "author_name": "morluto",
       "published_at": "2026-12-29T22:01:24+00:00",
-      "collected_at": "2026-12-30T23:31:39.189317+00:00",
+      "collected_at": "2026-12-31T01:44:46.660076+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -5214,7 +5506,7 @@
         "like_count": 0,
         "retweet_count": 10,
         "reply_count": 0,
-        "view_count": 210
+        "view_count": 212
       },
       "flags": {
         "is_retweet": true,
@@ -5228,7 +5520,7 @@
       "author": "pentest_swissky",
       "author_name": "Swissky",
       "published_at": "2026-12-29T21:09:26+00:00",
-      "collected_at": "2026-12-30T23:31:39.189623+00:00",
+      "collected_at": "2026-12-31T01:44:46.660522+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -5252,13 +5544,44 @@
       }
     },
     {
+      "external_id": "2138016735815217154",
+      "url": "https://x.com/morluto/status/2138016735815217154",
+      "content": "RT @mahal0z: DecBench has had some updates! All decompilers have been updated to latest, with nearly every one gaining points on the benchmark since its release. \n\nWe also have new entries, from Codex (thank you @OpenAI for the credit sponsorship) to 4 new industry decompilers. 🧵👇 https://t.co/Crx0B933wd",
+      "author": "morluto",
+      "author_name": "morluto",
+      "published_at": "2026-12-29T20:58:06+00:00",
+      "collected_at": "2026-12-31T01:44:46.660908+00:00",
+      "tags": [
+        "list:sec_list"
+      ],
+      "hashtags": [],
+      "links": [],
+      "media": {
+        "photos": [
+          "https://pbs.twimg.com/media/HauoTHRWIAAKJAo.jpg",
+          "https://pbs.twimg.com/media/HauoTOoXIAA-Z6i.jpg"
+        ],
+        "videos": []
+      },
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 11,
+        "reply_count": 0,
+        "view_count": 209
+      },
+      "flags": {
+        "is_retweet": true,
+        "is_quote": false
+      }
+    },
+    {
       "external_id": "2138015551066894491",
       "url": "https://x.com/morluto/status/2138015551066894491",
       "content": "some og @lyft lore here",
       "author": "morluto",
       "author_name": "morluto",
       "published_at": "2026-12-29T20:53:24+00:00",
-      "collected_at": "2026-12-30T23:31:39.189897+00:00",
+      "collected_at": "2026-12-31T01:44:46.661340+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -5272,7 +5595,7 @@
         "like_count": 16,
         "retweet_count": 0,
         "reply_count": 2,
-        "view_count": 1668
+        "view_count": 1682
       },
       "flags": {
         "is_retweet": false,
@@ -5286,7 +5609,7 @@
       "author": "MarcOverIP",
       "author_name": "Marc Smeets",
       "published_at": "2026-12-29T20:34:02+00:00",
-      "collected_at": "2026-12-30T23:31:56.417694+00:00",
+      "collected_at": "2026-12-31T01:44:46.661932+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -5300,7 +5623,7 @@
         "like_count": 7,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 598
+        "view_count": 602
       },
       "flags": {
         "is_retweet": false,
@@ -5314,7 +5637,7 @@
       "author": "0xAsm0d3us",
       "author_name": "devansh ⚡️",
       "published_at": "2026-12-29T20:33:53+00:00",
-      "collected_at": "2026-12-30T23:31:56.417926+00:00",
+      "collected_at": "2026-12-31T01:44:46.662209+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -5328,7 +5651,7 @@
         "like_count": 16,
         "retweet_count": 2,
         "reply_count": 0,
-        "view_count": 2393
+        "view_count": 2407
       },
       "flags": {
         "is_retweet": false,
@@ -5342,7 +5665,7 @@
       "author": "morluto",
       "author_name": "morluto",
       "published_at": "2026-12-29T20:31:04+00:00",
-      "collected_at": "2026-12-30T23:31:56.418375+00:00",
+      "collected_at": "2026-12-31T01:44:46.662648+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -5356,7 +5679,7 @@
         "like_count": 0,
         "retweet_count": 12,
         "reply_count": 0,
-        "view_count": 186
+        "view_count": 187
       },
       "flags": {
         "is_retweet": true,
@@ -5370,7 +5693,7 @@
       "author": "domchell",
       "author_name": "Dominic Chell 👻",
       "published_at": "2026-12-29T20:22:48+00:00",
-      "collected_at": "2026-12-30T23:31:56.417414+00:00",
+      "collected_at": "2026-12-31T01:44:46.661721+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -5381,10 +5704,10 @@
         "videos": []
       },
       "metrics": {
-        "like_count": 132,
+        "like_count": 134,
         "retweet_count": 2,
         "reply_count": 8,
-        "view_count": 6703
+        "view_count": 6777
       },
       "flags": {
         "is_retweet": false,
@@ -5398,7 +5721,7 @@
       "author": "_RastaMouse",
       "author_name": "Rasta Mouse",
       "published_at": "2026-12-29T20:02:04+00:00",
-      "collected_at": "2026-12-30T23:31:56.418612+00:00",
+      "collected_at": "2026-12-31T01:44:46.662976+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -5412,7 +5735,7 @@
         "like_count": 6,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 1903
+        "view_count": 1917
       },
       "flags": {
         "is_retweet": false,
@@ -5426,7 +5749,7 @@
       "author": "0xAsm0d3us",
       "author_name": "devansh ⚡️",
       "published_at": "2026-12-29T19:51:28+00:00",
-      "collected_at": "2026-12-30T23:31:56.418905+00:00",
+      "collected_at": "2026-12-31T01:44:46.663411+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -5440,7 +5763,7 @@
         "like_count": 1,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 329
+        "view_count": 331
       },
       "flags": {
         "is_retweet": false,
@@ -5454,7 +5777,7 @@
       "author": "nas_bench",
       "author_name": "Nasreddine Bencherchali",
       "published_at": "2026-12-29T19:47:20+00:00",
-      "collected_at": "2026-12-30T23:31:57.114253+00:00",
+      "collected_at": "2026-12-31T01:44:46.663585+00:00",
       "tags": [
         "list:sec_list"
       ],
@@ -5468,7 +5791,7 @@
         "like_count": 10,
         "retweet_count": 2,
         "reply_count": 4,
-        "view_count": 1863
+        "view_count": 1881
       },
       "flags": {
         "is_retweet": false,
